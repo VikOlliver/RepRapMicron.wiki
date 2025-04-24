@@ -32,6 +32,8 @@ You will require:
 * Medium flat file
 * Fine awl or similar long pointy tool with blunt edges
 * Lighter or similar heat source
+* Thread locking adhesive
+* Cyanoacrylate adhesive ("Superglue")
 
 You may find useful:
 * Magnifying glasses
