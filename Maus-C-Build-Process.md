@@ -58,7 +58,7 @@ The gist of each section is to prepare any parts requiring hand tooling, insert 
 
 ## Axis Driver
 <img src="https://github.com/user-attachments/assets/18d02831-218c-4627-86eb-3ca79f1d507e" width="200" align="right">
-The 3D printed parts for an Axis Driver are all on one 3D print sheet. The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fit a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
+The 3D printed parts for an Axis Driver are all on one 3D print sheet. The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
 
 ### Part Preparation
 Two fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
@@ -68,10 +68,10 @@ Select the most pristine M3 x 50mm screw available. Wrap the thread with a non-g
 Fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. This nut will be used for the Bearing Block.
 
 <img src="https://github.com/user-attachments/assets/db5a4b5c-5956-4210-aea1-7e7c09f4d6c9" width="200" align="right">
-Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga wire, place it alongside the switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 8 times or so. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right).
+Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 8 times or so. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
 ### Assembly
-Drive the bottom (flat) end of the conical Flexible Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
+Drive the bottom (flat with maze-like patterning) end of the conical Flexible Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from squeezing with a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
 
 
 
