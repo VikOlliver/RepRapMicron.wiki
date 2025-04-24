@@ -1,8 +1,10 @@
 # Under Construction
 
 # Overview
-<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="200" alt="μRepRap Logo" align="right">
-This document covers the construction of the Maus C is a μRepRap design, featuring an XY Table based on complementary flexures hence the 'C'. It is intended to be controlled by any CNC Controller capable of being interactively operated, and other than fasteners and wire is mostly 3D printed. A Bill Of Materials is being created.
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
+This document covers the construction of the Maus C, a μRepRap design featuring an XY Table based on complementary flexures hence the 'C'. It is intended to be controlled by any CNC Controller capable of being interactively operated, and other than fasteners and wire is mostly 3D printed. A Bill Of Materials is being created.
+
+<br clear=all>
 
 # Assemblies
 Major components of the system are:
