@@ -41,7 +41,7 @@ You may find useful:
 * Tweezers
 * Haemostat
 * Dental tool with a hook and probe
-* Large clamp
+* Adjustable clamp
 * Portable bench vise
 * Soft-faced mallet
 * Caffeinated beverage
