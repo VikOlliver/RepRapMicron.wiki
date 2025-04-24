@@ -53,10 +53,14 @@ Parts are printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/b
 * Maus Complementary B
 * Maus Probe
 
+Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
+
 **Note:** The prints may be tidied, but if you see lose filaments around any of the flexures, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
 
 # Assembling The Modules
 The gist of each section is to prepare any parts requiring hand tooling, insert captive parts, then assemble.
+
+When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them first for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Needle-nosed pliers or a haemostat clamp are useful for starting these nuts into the slot, and the tip of the haemostat is good for pushing the nut to the bottom of the slot.
 
 ## Axis Driver
 <img src="https://github.com/user-attachments/assets/18d02831-218c-4627-86eb-3ca79f1d507e" width="200" align="right">
@@ -69,12 +73,31 @@ Select the most pristine M3 x 50mm screw available. Wrap the thread with a non-g
 
 Fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. This nut will be used for the Bearing Block.
 
-<img src="https://github.com/user-attachments/assets/db5a4b5c-5956-4210-aea1-7e7c09f4d6c9" width="200" align="right">
+<img src="https://github.com/user-attachments/assets/db5a4b5c-5956-4210-aea1-7e7c09f4d6c9" width="400">
+
+Limit switch wires
+
 Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 8 times or so. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
 ### Assembly
+<img src="https://github.com/user-attachments/assets/b60ab775-0c68-4204-93bc-d65c257daee3" width="400">
+
+Fitting Flexible Coupling to NEMA17
+
 Drive the bottom (flat with maze-like patterning) end of the conical Flexible Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from squeezing with a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
 
+<img src="https://github.com/user-attachments/assets/82e4a894-1a60-4880-ba5f-a0a7a5ceec57" width="400">
 
+Insert 6 captive nuts into Motor Pillar Assembly
+
+Insert 6 M3 nuts into the captive nut cavities in the Motor Pillar Assembly, shown in the image above.
+
+<img src="https://github.com/user-attachments/assets/1cefbdae-3ad1-4f15-bca3-06e6c852259c" width="400" >
+
+Insert 3 captive nuts into Platform Assembly
+
+Please **DO NOT** trim the small bits of filament on each side of the Drive Nut Holder. These stabilize the flexures during assembly.
+
+Insert one M3 nut into the captive nut slots on either side of the Platform Assembly. Select a pristine M3 nut and insert it into the cavity in the central Drive Nut Holder, taking care not to snap the small bits of filament on either side. This is best done by carefully inserting the nut, and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
 
 the author got this far, it's hard, give 'em a break
