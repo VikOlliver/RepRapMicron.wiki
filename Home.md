@@ -1,6 +1,6 @@
 # Summary
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="200" alt="μRepRap Logo" align="right">
-The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by [The OpenFlexure Project](https://openflexure.org). Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial prototype are to demonstrate repeatable positioning to better than 3µm on a work area 10mm across (accuracy is highest at the centre) and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
+The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across (accuracy is highest at the centre) and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
 
 <p>
 
