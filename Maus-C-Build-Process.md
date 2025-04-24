@@ -60,7 +60,7 @@ Names used in the assembly documentation will usually closely resemble the names
 # Assembling The Modules
 The gist of each section is to prepare any parts requiring hand tooling, insert captive parts, then assemble.
 
-When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them first for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Needle-nosed pliers or a haemostat clamp are useful for starting these nuts into the slot, and the tip of the haemostat is good for pushing the nut to the bottom of the slot.
+When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them first for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Push nuts into the slot, then poke a pointed object into the screw hole and use that to align the nut.
 
 ## Axis Driver
 <img src="https://github.com/user-attachments/assets/18d02831-218c-4627-86eb-3ca79f1d507e" width="200" align="right">
@@ -92,12 +92,14 @@ Insert 6 captive nuts into Motor Pillar Assembly
 
 Insert 6 M3 nuts into the captive nut cavities in the Motor Pillar Assembly, shown in the image above.
 
-<img src="https://github.com/user-attachments/assets/1cefbdae-3ad1-4f15-bca3-06e6c852259c" width="400" >
+<img src="https://github.com/user-attachments/assets/514b3ce7-b180-4668-8719-fa96357d7300" width="400" >
 
 Insert 3 captive nuts into Platform Assembly
 
 Please **DO NOT** trim the small bits of filament on each side of the Drive Nut Holder. These stabilize the flexures during assembly.
 
-Insert one M3 nut into the captive nut slots on either side of the Platform Assembly. Select a pristine M3 nut and insert it into the cavity in the central Drive Nut Holder, taking care not to snap the small bits of filament on either side. This is best done by carefully inserting the nut, and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
+Insert one M3 nut into the captive nut slots on either side of the Platform Assembly.
+
+Select a pristine M3 nut to insert into the cavity in the central Drive Nut Holder until the nut is fully enclosed. This hole has a very tight fit and a taper. Take care not to snap the small bits of filament on either side. This is best done by carefully but very firmly inserting the nut slightly (your mallet and an M3 x 50 screw may be needed), and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
 
 the author got this far, it's hard, give 'em a break
