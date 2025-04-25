@@ -80,7 +80,7 @@ To make the Bearing Nut, fit the 3mm drill bit to the drill. Hold an M3 nut in p
 
 ![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
-_Prepared limit switch wires_
+_Preparing limit switch wires_
 
 Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga stainless steel or nichrome wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 10 times or so - it is important that both wires twist, rather than just one wraps around the other. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
