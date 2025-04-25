@@ -69,7 +69,7 @@ The 3D printed parts for an Axis Driver are all on one 3D print sheet. The mecha
 ### Part Preparation
 Two fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
 
-<img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="right">
+<img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="left">
 
 Select the most pristine M3 x 50mm screw available. Wrap the thread with a non-gummy soft tape and secure in a drill chuck with the head sticking out. Run the drill and simultaneously file the side of the screw head. The objective is to reduce the diameter of the screw head to less than 5.5mm - the width of an M3 nut from flat to flat. Be very careful not to damage the thread. If you damage it, pick another screw and start again. This 50mm screw will be used for the Drive Screw. It is **VERY IMPORTANT** that the screw thread not be bent, scuffed, scratched, spindled, or mutilated in any way.
 
@@ -79,9 +79,9 @@ To make the Bearing Nut, fit the 3mm drill bit to the drill. Hold an M3 nut in p
 
 ![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
-Limit switch wires
+Prepared limit switch wires
 
-Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 8 times or so. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
+Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 10 times or so - it is important that both wires twist, rather than just one wraps around the other. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
 ### Assembly
 <img src="https://github.com/user-attachments/assets/b60ab775-0c68-4204-93bc-d65c257daee3" width="400">
@@ -118,8 +118,28 @@ Insert the drilled-out Bearing Nut into the Bearing block and push it in as far 
 
 ![image](https://github.com/user-attachments/assets/be1b87b5-f1a5-4b12-b214-020bc12b79e7)
 
-Make the Limit Switch
+Limit Switch's crossed wires (white Metriccano Strip used for clarity)
 
 Take the limit switch wires and thread them through the two widely-spaced holes in the Motor Pillar Assembly. Using a 2-hole Metriccano Strip and two M3 x 12mm screws, secure the wires so that the bare wire is level with the top of the panel in the Motor Pillar Assembly. The top of the Metriccano Strip should also be flush with this surface. Fold the two wires flat over the Metriccano Strip so that they cross but do not touch. Trim the wires flush with the exposed face of the Metriccano Strip.
+
+![image](https://github.com/user-attachments/assets/feb2a2e0-1c09-4ee5-adea-98d99d26a0a6)
+
+Completed Motor Pillar Assembly
+
+Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top of that. Secure in place with four M3 x 20mm screws and washers. If your NEMA17 motor's threaded holes are too shallow, you may need additional washers.
+
+![image](https://github.com/user-attachments/assets/893909c0-23cc-458e-9247-aaeabd6e91f0)
+
+Try-fitting the Drive Screw
+
+Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexible Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
+
+Remove the Drive Screw and screw it into the Drive Nut Holder until 15mm of thread remains. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexible Coupling and rotate the Flexible Coupling until the two assemblies meet without placing stress - up or down - on the Drive Nut Holder. Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm screws - you may need to rotate the Flexible Coupling again to relieve any stress added to the Drive Nut Holder when the screws were tightened. The Drive Screw should now be firmly held vertical.
+
+![image](https://github.com/user-attachments/assets/b9609945-ee64-4abe-ba68-af4ba25d71f7)
+
+Try-fitting the Bearing Block
+
+Screw two more M3 nuts onto the exposed Drive Screw leaving approximately 6mm of thread, and place two M3 washers on top. Temporarily fit the Bearing Block in place with two M3 x 16mm screws. Adjust the nuts below so that they are finger tight against the Bearing Block. Remove the Bearing Block.
 
 the author got this far, it's hard, give 'em a break
