@@ -7,10 +7,10 @@ This section covers the construction of the Maus C, a μRepRap design featuring 
 <br clear=all>
 
 # Assemblies
-Major components of the system are:
+Click the link below for construction details on the major components of the system:
 * Optics
 * CNC Control System
-* Axis Drivers
+* [[Axis Drivers|Maus-Axis-Driver-Construction]]
 * XY Flexures
 * Stage
 * Probe
