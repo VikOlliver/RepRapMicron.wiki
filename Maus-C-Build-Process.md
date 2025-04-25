@@ -63,7 +63,7 @@ The gist of each section is to prepare any parts requiring hand tooling, insert 
 When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them first for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Push nuts into the slot, then poke a pointed object into the screw hole and use that to align the nut.
 
 ## Axis Driver
-<img src="https://github.com/user-attachments/assets/18d02831-218c-4627-86eb-3ca79f1d507e" width="200" align="right">
+<img src="https://github.com/user-attachments/assets/63a26217-31fe-4bf6-8fd3-7c104693b2df" align="right">
 The 3D printed parts for an Axis Driver are all on one 3D print sheet. The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
 
 ### Part Preparation
@@ -71,14 +71,13 @@ Two fasteners need to be prepared, and these are the most complex machining oper
 
 <img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="right">
 
-
 Select the most pristine M3 x 50mm screw available. Wrap the thread with a non-gummy soft tape and secure in a drill chuck with the head sticking out. Run the drill and simultaneously file the side of the screw head. The objective is to reduce the diameter of the screw head to less than 5.5mm - the width of an M3 nut from flat to flat. Be very careful not to damage the thread. If you damage it, pick another screw and start again. This 50mm screw will be used for the Drive Screw. It is **VERY IMPORTANT** that the screw thread not be bent, scuffed, scratched, spindled, or mutilated in any way.
 
 Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantity of thread locking adhesive to the thread adjacent to the head. Turn the nut all the way down to the head and tighten. Wipe off any excess adhesive.
 
-Fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. Clean away any fragments of swarf. This nut will be used for the Bearing Block.
+To make the Bearing Nut, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. Clean away any fragments of swarf. This nut will be used for the Bearing Block.
 
-<img src="https://github.com/user-attachments/assets/db5a4b5c-5956-4210-aea1-7e7c09f4d6c9" width="400">
+![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
 Limit switch wires
 
@@ -113,8 +112,14 @@ Select a pristine M3 nut to insert into the cavity in the central Drive Nut Hold
 
 ![image](https://github.com/user-attachments/assets/78f167ba-93c4-4bb5-8035-6dc6bf2ffd82)
 
-Insert bearing nut into Bearing Block
+Insert Bearing Nut into Bearing Block
 
-Insert the drilled-out bearing nut into the Bearing block and push it in as far as it will go with the head of an M3 screw.
+Insert the drilled-out Bearing Nut into the Bearing block and push it in as far as it will go with the head of an M3 screw.
+
+![image](https://github.com/user-attachments/assets/be1b87b5-f1a5-4b12-b214-020bc12b79e7)
+
+Make the Limit Switch
+
+Take the limit switch wires and thread them through the two widely-spaced holes in the Motor Pillar Assembly. Using a 2-hole Metriccano Strip and two M3 x 12mm screws, secure the wires so that the bare wire is level with the top of the panel in the Motor Pillar Assembly. The top of the Metriccano Strip should also be flush with this surface. Fold the two wires flat over the Metriccano Strip so that they cross but do not touch. Trim the wires flush with the exposed face of the Metriccano Strip.
 
 the author got this far, it's hard, give 'em a break
