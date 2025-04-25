@@ -69,9 +69,14 @@ The 3D printed parts for an Axis Driver are all on one 3D print sheet. The mecha
 ### Part Preparation
 Two fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
 
+<img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="right">
+
+
 Select the most pristine M3 x 50mm screw available. Wrap the thread with a non-gummy soft tape and secure in a drill chuck with the head sticking out. Run the drill and simultaneously file the side of the screw head. The objective is to reduce the diameter of the screw head to less than 5.5mm - the width of an M3 nut from flat to flat. Be very careful not to damage the thread. If you damage it, pick another screw and start again. This 50mm screw will be used for the Drive Screw. It is **VERY IMPORTANT** that the screw thread not be bent, scuffed, scratched, spindled, or mutilated in any way.
 
-Fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. This nut will be used for the Bearing Block.
+Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantity of thread locking adhesive to the thread adjacent to the head. Turn the nut all the way down to the head and tighten. Wipe off any excess adhesive.
+
+Fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. Clean away any fragments of swarf. This nut will be used for the Bearing Block.
 
 <img src="https://github.com/user-attachments/assets/db5a4b5c-5956-4210-aea1-7e7c09f4d6c9" width="400">
 
@@ -100,6 +105,16 @@ Please **DO NOT** trim the small bits of filament on each side of the Drive Nut 
 
 Insert one M3 nut into the captive nut slots on either side of the Platform Assembly.
 
-Select a pristine M3 nut to insert into the cavity in the central Drive Nut Holder until the nut is fully enclosed. This hole has a very tight fit and a taper. Take care not to snap the small bits of filament on either side. This is best done by carefully but very firmly inserting the nut slightly (your mallet and an M3 x 50 screw may be needed), and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
+<img src="https://github.com/user-attachments/assets/8fc0f196-ec30-4a87-ae95-b3a6ee853323" width="400">
+
+Inserting a tight captive nut into the Drive Nut Holder
+
+Select a pristine M3 nut to insert into the cavity in the central Drive Nut Holder until the nut is fully enclosed. This hole has a very tight fit and a taper. Take care not to snap the small bits of filament on either side. This is best done by carefully but very firmly inserting the nut slightly (your mallet and an M3 x 50mm screw may be needed), and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
+
+![image](https://github.com/user-attachments/assets/78f167ba-93c4-4bb5-8035-6dc6bf2ffd82)
+
+Insert bearing nut into Bearing Block
+
+Insert the drilled-out bearing nut into the Bearing block and push it in as far as it will go with the head of an M3 screw.
 
 the author got this far, it's hard, give 'em a break
