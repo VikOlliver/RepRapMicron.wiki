@@ -12,7 +12,7 @@ Click the link below for construction details on the major components of the sys
 * [Optics](##Optics)
 * [CNC Control System](##-CNC-Control-System)
 * [[Axis Drivers|Maus-Axis-Driver-Construction]]
-* XY Flexures
+* [[XY Flexure Table]|Mau-XY-Flexure-Table-Construction]
 * Stage
 * Probe
 * Support And Enclosure
