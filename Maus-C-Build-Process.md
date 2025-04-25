@@ -25,6 +25,7 @@ The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diamet
 ## Required Tools
 You will require:
 * Screwdriver to fit chosen M3 fasteners
+* Pliers
 * Needle-nosed pliers
 * Small wire cutters
 * Fine **blunt** tweezers
