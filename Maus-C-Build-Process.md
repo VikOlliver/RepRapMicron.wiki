@@ -2,7 +2,7 @@
 
 # Overview
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-This document covers the construction of the Maus C, a μRepRap design featuring an XY Table based on complementary flexures hence the 'C'. It is intended to be controlled by any CNC Controller capable of being interactively operated, and other than fasteners and wire is mostly 3D printed. A Bill Of Materials is being created.
+This section covers the construction of the Maus C, a μRepRap design featuring an XY Table based on complementary flexures hence the 'C'. It is intended to be controlled by any CNC Controller capable of being interactively operated, and other than fasteners and wire is mostly 3D printed. A Bill Of Materials is being created.
 
 <br clear=all>
 
@@ -27,6 +27,7 @@ You will require:
 * Screwdriver to fit chosen M3 fasteners
 * Needle-nosed pliers
 * Small wire cutters
+* Fine **blunt** tweezers
 * Electric drill
 * 3mm HSS drill bit
 * Medium flat file
@@ -38,7 +39,6 @@ You will require:
 You may find useful:
 * Magnifying glasses
 * Wire stripper
-* Tweezers
 * Haemostat
 * Dental tool with a hook and probe
 * Adjustable clamp
@@ -142,4 +142,24 @@ Try-fitting the Bearing Block
 
 Screw two more M3 nuts onto the exposed Drive Screw leaving approximately 6mm of thread, and place two M3 washers on top. Temporarily fit the Bearing Block in place with two M3 x 16mm screws. Adjust the nuts below so that they are finger tight against the Bearing Block. Remove the Bearing Block.
 
-the author got this far, it's hard, give 'em a break
+Carefully remove the two M3 washers. Raise the top M3 nut by one-half a turn. Hold the nut from above with pliers. **Do not rotate this nut.** Using needle-nosed pliers (or heaven forbid, a 5.5mm spanner) lock the lower nut into the upper nut. With your fingers, check they are tight.
+
+Replace the two M3 washers on top of the locked nuts. With a small drop of oil each, lubricate the top washer, Drive Nut, and Bearing Nut. You may now clip away the fine pieces of PLA on each side of the Drive Nut Holder.
+
+![image](https://github.com/user-attachments/assets/83bb15c6-5f26-43fd-8131-0a2863b783fe)
+
+Loom Bands on the Bearing Block
+
+Loom Bands are weak elastic bands approximately 18mm in diameter, made from a non-latex material that does not readily degrade. They can be obtained online, or from toy and craft shops where they are used for making woven jewellery. They are used here to provide anti-backlash tension on the Drive Nut. It is helpful to use a variety of colours.
+
+Place five loom bands on each side of the bearing block. Re-attach the Bearing Block taking care not to trap any of the Loom Bands.
+
+Working from the centre bands, hook the bands under the hooks on the side of the Drive Nut Holder alternating left and right to reduce sideways stress. Use blunt tweezers or a dental tool for this, as a sharp object will damage the bands. This completes the Axis Driver assembly process.
+ 
+![image](https://github.com/user-attachments/assets/d210722e-4a14-4b74-a196-4c9045a31e8f)
+
+Completed Axis Driver
+
+### Testing
+
+Manually test the mechanism by rotating the Flexure Coupling and ensuring that rotation is smooth. Connect the motor and limit switch to the CNC Controller. Verify both work, movement is in the expected direction, and that adequate tension is applied on the Drive Nut and Flexure Coupling to ensure backlash-free movement. It may be necessary to bend the limit switch wires slightly. Smooth movement of the platform and lack of backlash can be verified by examination with a USB microscope. Approximate movement calibration can be achieved by counting the movement of the 3D printed layers on the platform's surface.
