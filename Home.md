@@ -5,14 +5,18 @@ The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millime
 <p>
 
 The current prototype "Maus C" is achieving approximately 5μm positioning over a 4mm square.  [[Maus-C-Build-Process]] instructions are currently being created.
-
 <br clear=all>
+![image](https://github.com/user-attachments/assets/c90612cf-21a4-4a7b-aa05-5a8bb65e541f)
+
+_A finished Maus 'C' V0.02 μRepRap. V0.03 is similar, image to follow._
 
 # Overview
 Microelectronics and Micro-electromechanical Systems (MEMS) are essential components of most of the electronic wizardry we use in our everyday lives, whether we realise it or not. In the way that RepRap brought Open 3D fabrication to the masses, the aim of the µRepRap Project is to bring users the same capabilities on a much smaller scale and allow those components to evolve in the same way. The solution is effectively a very precise and compact CNC machine.
 
 # Background
-<img src="https://github.com/user-attachments/assets/bc4ede0c-0736-4f9c-959d-cccc7b4a2087" width="200" alt="400μm high μRepRap logo scratched in Sharpie marker with a hypodermic tip positioned to 1μm height on 'Titch' prototype" align="right">
+![image](https://github.com/user-attachments/assets/1117fefc-e405-4ab7-bd2a-c1083ba4295a)
+
+_A 1.3mm "Hello World" mechanically etched in Sharpie Marker on glass slide_
 
 Precision manufacturing began somewhere in the 1700's, and the first micron scale electronic devices were fabricated from silicon in the 1960’s. The [Intel 4004](https://en.wikipedia.org/wiki/Intel_4004), for example, was made with a precision of 10μm. Ever since then the technology focused largely on silicon, with fabrication systems becoming ever more complex, esoteric, and costly. The techniques used are difficult for the average hobbyist to manage, and in many cases are downright dangerous.
 
