@@ -1,4 +1,3 @@
-## XY Flexure Table Construction
 <img src="https://github.com/user-attachments/assets/07f3ff25-468d-4fc1-bf67-1d5eedbc5320" align="right">
 The 3D printed parts for the Maus XY Table are all on one 3D print sheet (<i>maus_complementary_plate_A.stl</i>), though there are some slotted brackets on the sheet that will be used later. The mechanism's essentials are four pairs of rectangular complementary flexures, and a stack of perforated plates which form the Stage on which parts are printed. Two long, thin flexures are attached to this Stage, and these will connect the Stage to the Axis Drivers during final assembly.
 
