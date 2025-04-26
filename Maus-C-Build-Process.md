@@ -29,6 +29,7 @@ You will require:
 * Pliers
 * Needle-nosed pliers
 * Small wire cutters
+* Small, sharp scissors
 * Fine **blunt** tweezers
 * Electric drill
 * 3mm HSS drill bit
