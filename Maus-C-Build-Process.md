@@ -18,7 +18,7 @@ Click the link below for construction details on the major components of the sys
 * Support And Enclosure
 
 ## Optics
-The prototype as built requires two USB Microscopes, self-illuminating, 30mm dia. One of 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
+The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One of 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
 
 ## CNC Control System
 The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diameter output shafts approximately 23mm long. The shafts can be round or have a flat. For I/O the CNC Controller needs to support Z Touch, Normally Open max & min limit inputs, and have one spare output capable of driving a 20mA UV LED.
@@ -58,11 +58,11 @@ Parts are printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/b
 
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
 
-**Note:** The prints may be tidied, but be careful with the Axis Driver as it has fine detail that you may remove thinking it is a defect. If you see lose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
+**Note:** The prints may be tidied, but be careful with the Axis Driver as it has fine detail that you may remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
 
 ## General Notes On Assembly
 The gist of each section is to prepare any parts requiring hand tooling, insert captive parts, then assemble.
 
-When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them first for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Push nuts into the slot, then poke a pointed object into the screw hole and use that to align the nut.
+When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Push nuts into the slot, then poke a pointed object into the screw hole and use that to align the nut.
 
 Now you can go back to [the list of assemblies](#Assemblies) and start building.
