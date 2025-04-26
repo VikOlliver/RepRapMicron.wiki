@@ -4,7 +4,7 @@ The 3D printed parts for the Maus XY Table are all on one 3D print sheet (<i>mau
 ### Component Choices
 The Stage holds a UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what do to, feel free to improvise) . Choose one that can have the LEDs cut off individually - some have a minimum cut size and are not suitable.
 
-The LED used by this particular prototype runs off 5V, and the CNC Controller supplies 12V. Therefore a 680 Ohm resistor is needed in series, and the instructions will reflect this. Otherwise, choose an appropriate combination for your CNC Controller.
+The LED used by this particular prototype runs off 5V, and the CNC Controller supplies 12V. Therefore a 680 Ohm resistor is needed in series, not shown in these instructions. Otherwise, choose an appropriate combination for your CNC Controller.
 
 ### Part Preparation
 
