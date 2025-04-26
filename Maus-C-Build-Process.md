@@ -15,7 +15,7 @@ Click the link below for construction details on the major components of the sys
 * [[XY Flexure Table and Stage|Maus-XY-Flexure-Table-Construction]]
 * Probe
 * Support And Enclosure
-* Consumables
+* [Consumables (probe tips and slides)](##Consumables)
 
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One of 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
