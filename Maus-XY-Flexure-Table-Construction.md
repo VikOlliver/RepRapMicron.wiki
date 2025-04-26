@@ -19,7 +19,17 @@ _Where to cut the UV LED Strip_
 Take an 8mm section of LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
 
 #### Make the Ground Probe Wire
+![image](https://github.com/user-attachments/assets/13d8e51c-0344-4f56-aa0b-956c202dae64)
+
+_Forming the Ground Probe Wire's shape_
+
 The words are tricky, suggest looking at the picture to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out.
+
+![image](https://github.com/user-attachments/assets/2f563a44-8bb4-4ab2-a87d-314282705c8b)
+
+_Completed Ground Probe Wire_
+
+Tightly coil the wire four times around a former 1-2mm in diameter, and cut off the end leaving 5mm of straight wire. Solder a Dupont pin to the twisted segment. The Ground Probe Wire is complete.
 
 #### Make the Ground Probe Spring
 
