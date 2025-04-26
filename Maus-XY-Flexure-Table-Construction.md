@@ -22,7 +22,7 @@ Take an 8mm section of LED UV strip light, and cut off one segment long enough t
 
 _Forming the Ground Probe Wire's shape_
 
-The words are tricky, suggest looking at the picture to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out.
+The words are tricky, suggest looking at the pictures above to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out.
 
 ![image](https://github.com/user-attachments/assets/2f563a44-8bb4-4ab2-a87d-314282705c8b)
 
@@ -32,5 +32,18 @@ Tightly coil the wire four times around a former 1-2mm in diameter, and cut off 
 
 #### Make the Ground Probe Spring
 
+![image](https://github.com/user-attachments/assets/0eee67d5-beae-4102-a26a-d9064c4f11a7)
+
+_Finished Ground Probe Spring_
+
+Cut a flat strip of PET from a soda bottle approximately 9mm wide with scissors. Using a 3mm drill or awl (an awl is probably neater), put a hole in the centre of one end. Round off the two corners near the hole and trim the strip to 20mm long. Starting from the square corners, taper the edges by about 3mm. This plastic spring will press the Probe Wire into contact with the workpiece when using the μRepRap in Z Touch mode as the copper Ground Probe is not very elastic.
+
+#### Captive Nuts
+
+![image](https://github.com/user-attachments/assets/0b4a25c6-7583-4347-ba5c-af37788d3e3f)
+
+_Table Frame captive nut locations_
+
+Insert four M3 nuts into the matching cavities on the two smaller Table Frames.
 
 %AUTHOR OUT OF WORDS ERROR +++
