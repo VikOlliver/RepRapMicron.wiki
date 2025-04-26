@@ -8,8 +8,9 @@ The LED used by this particular prototype runs off 5V, and the CNC Controller su
 
 ### Part Preparation
 
-#### Wire Up The UV LED
 A UV LED needs to be wired on flexible leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from solid coper wire and a piece of flat PET soda bottle.
+
+#### Wire Up The UV LED
 
 ![image](https://github.com/user-attachments/assets/9cabd9c6-ad0c-4878-853c-f2dc126870a7)
 
