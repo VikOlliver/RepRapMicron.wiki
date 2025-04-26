@@ -9,7 +9,8 @@ The LED used by this particular prototype runs off 5V, and the CNC Controller su
 
 ### Part Preparation
 
-A UV LED needs to be wired on flexible leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from solid coper wire and a piece of PET soda bottle.
+#### Wire Up The UV LED
+A UV LED needs to be wired on flexible leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from solid coper wire and a piece of flat PET soda bottle.
 
 ![image](https://github.com/user-attachments/assets/9cabd9c6-ad0c-4878-853c-f2dc126870a7)
 
@@ -17,6 +18,10 @@ _Where to cut the UV LED Strip_
 
 Take an 8mm section of LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
 
-The words are tricky, suggest looking at the picture to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caughg in a tight loop, and a long length of wire poking out.
+#### Make the Ground Probe Wire
+The words are tricky, suggest looking at the picture to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out.
+
+#### Make the Ground Probe Spring
+
 
 %AUTHOR OUT OF WORDS ERROR +++
