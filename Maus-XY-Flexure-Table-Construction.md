@@ -18,6 +18,18 @@ _Where to cut the UV LED Strip_
 
 Take an 8mm section of LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
 
+Take each of the wires that will connect the UV LED to the CNC Controller and wind them closely 10 times around a small screwdriver shaft, leaving about 50mm of unwound excess at one end. Apply heat with flame or heat gun, and allow to cool for 30 second before slipping the wire off the shaft. They should maintain a coil. Using this coiled wire will place minimal force on the Stage when it moves.
+
+![image](https://github.com/user-attachments/assets/5a5bfc98-a699-402f-afc3-fc0321941a82)
+
+_Heating the coiled UV LED attachment wire_
+
+![image](https://github.com/user-attachments/assets/99f97016-15a5-426f-bf22-e2eb455c6731)
+
+_Finished coiled wire_
+
+Strip the short ends of the wires and solder them to the UV LED strip's positive and negative contact pads to complete the UV LED Wiring.
+
 #### Make the Ground Probe Wire
 ![image](https://github.com/user-attachments/assets/13d8e51c-0344-4f56-aa0b-956c202dae64)
 
@@ -46,5 +58,14 @@ Cut a flat strip of PET from a soda bottle approximately 9mm wide with scissors.
 _Table Frame captive nut locations_
 
 Insert four M3 nuts into the matching cavities on the two smaller Table Frames.
+
+## Flexure Table Assembly
+
+![image](https://github.com/user-attachments/assets/aef08881-50ab-44c7-8dd9-82d77c224329)
+
+_Joining a Table Frame to an Outer Frame with two M3 x12 screws and nuts_
+
+Secure the outer two holes on a Table Frame to the two end holes on the flexure beam of a larger Outer Frame using two M3 x 12mm screws and nuts. The protrusions on the Table Frame point in towards the centre of the Outer Frame. Try not to place stress on the flexures within the frames. Connect the second Table Frame to the second Outer Frame in exactly the same way.
+
 
 %AUTHOR OUT OF WORDS ERROR +++
