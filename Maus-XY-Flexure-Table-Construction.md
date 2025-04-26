@@ -20,9 +20,9 @@ Take an 8mm section of LED UV strip light, and cut off one segment long enough t
 #### Make the Ground Probe Wire
 ![image](https://github.com/user-attachments/assets/13d8e51c-0344-4f56-aa0b-956c202dae64)
 
-_Forming the Ground Probe Wire's shape_
+_Forming the Ground Probe Wire's loop_
 
-The words are tricky, suggest looking at the pictures above to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out.
+The words are tricky, suggest looking at the pictures above to see how easy it is, but here we go: Make an 8mm diameter loop in the end of a piece of bare solid copper wire at least 60mm long, with the live end going an extra half way around the loop. Place an M3 screw in the loop. Flatten the loop, and put the screw closest to the dead end. Twist the excess of the loop and the live end together. You should end up with a lump of twisted wire, a screw caught in a tight loop, and a long length of wire poking out. You can remove the screw.
 
 ![image](https://github.com/user-attachments/assets/2f563a44-8bb4-4ab2-a87d-314282705c8b)
 
