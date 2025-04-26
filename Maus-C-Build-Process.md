@@ -7,7 +7,7 @@ This section covers the construction of the Maus C, a μRepRap 3D printer design
 <br clear=all>
 
 # Constructing A Maus C Printer
-Click the link below for construction details on the major components of the system. Please read the [general construction notes](##General-Notes-On-Assembly), [tools required](##Required-Tools), and [3D printing notes](##3D-Printed-Components) below before starting:
+Click the links below for construction details on the major components of the system. Please read the [general construction notes](##General-Notes-On-Assembly), [tools required](##Required-Tools), and [3D printing notes](##3D-Printed-Components) below before starting:
 
 * [Optics](##Optics)
 * [CNC Control System](##-CNC-Control-System)
