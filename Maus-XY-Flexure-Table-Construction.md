@@ -36,7 +36,7 @@ Tightly coil the wire four times around a former 1-2mm in diameter, and cut off 
 
 _Finished Ground Probe Spring_
 
-Cut a flat strip of PET from a soda bottle approximately 9mm wide with scissors. Using a 3mm drill or awl (an awl is probably neater), put a hole in the centre of one end. Round off the two corners near the hole and trim the strip to 20mm long. Starting from the square corners, taper the edges by about 3mm. This plastic spring will press the Probe Wire into contact with the workpiece when using the μRepRap in Z Touch mode as the copper Ground Probe is not very elastic.
+Cut a flat strip of PET from a soda bottle approximately 9mm wide with scissors. Using a 3mm drill or awl (an awl is probably neater), put a hole in the centre of one end. Round off the two corners near the hole and trim the strip to 20mm long. Starting from the square corners, taper the edges by about 3mm. This plastic spring will press the Ground Probe Wire into contact with the workpiece when using the μRepRap in Z Touch mode as the copper wire is not very elastic.
 
 #### Captive Nuts
 
