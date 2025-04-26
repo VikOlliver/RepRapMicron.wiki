@@ -12,10 +12,10 @@ Click the link below for construction details on the major components of the sys
 * [Optics](##Optics)
 * [CNC Control System](##-CNC-Control-System)
 * [[Axis Drivers|Maus-Axis-Driver-Construction]]
-* [[XY Flexure Table|Maus-XY-Flexure-Table-Construction]]
-* Stage
+* [[XY Flexure Table and Stage|Maus-XY-Flexure-Table-Construction]]
 * Probe
 * Support And Enclosure
+* Consumables
 
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One of 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
@@ -48,6 +48,14 @@ You may find useful:
 * Portable bench vise
 * Soft-faced mallet
 * Caffeinated beverage
+
+## Consumables
+
+The probe tip and the prepared glass slide used by RepRap are considered consumable.
+
+Rough tips can be fabricated from hypodermic needles or acupuncture needles and are ideal for initial experience with the hardware when the chance of a probe being abused or accidentally destroyed is quite high. Fine tips are created by an amazingly simple electrolysis process.
+
+The glass slides are standard cheap soda glass microscope slides. Coated in Sharpie Marker they form a surface that can be scratched and easily reused during testing. For more precise work an aluminium foil resin reservoir is added to charge the probe tip like a dip pen. These are detailed on the RepRap blog, and will be properly documented later.
 
 ## 3D Printed Components
 Parts are printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill, no support or brim. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. Maus C print sheets required from the repository (TBA but can be compiled from Github source) are:
