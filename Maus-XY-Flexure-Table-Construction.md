@@ -16,7 +16,7 @@ A UV LED needs to be wired on flexible leads and mounted. A grounding probe for 
 
 _Where to cut the UV LED Strip_
 
-Take an 8mm section of LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
+Take a length of 8mm LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
 
 Take each of the wires that will connect the UV LED to the CNC Controller and wind them closely 10 times around a small screwdriver shaft, leaving about 50mm of unwound excess at one end. Apply heat with flame or heat gun, and allow to cool for 30 second before slipping the wire off the shaft. They should maintain a coil. Using this coiled wire will place minimal force on the Stage when it moves.
 
@@ -66,6 +66,26 @@ Insert four M3 nuts into the matching cavities on the two smaller Table Frames.
 _Joining a Table Frame to an Outer Frame with two M3 x12 screws and nuts_
 
 Secure the outer two holes on a Table Frame to the two end holes on the flexure beam of a larger Outer Frame using two M3 x 12mm screws and nuts. The protrusions on the Table Frame point in towards the centre of the Outer Frame. Try not to place stress on the flexures within the frames. Connect the second Table Frame to the second Outer Frame in exactly the same way.
+
+Connect the two pairs of assembled frames and join them into a cubic structure with four M3 x 12mm screws and nuts.
+
+The underside of the Stage Top has a trough and several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
+
+Locate the octagonal screw head cavity on the underside of the Stage Top and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
+
+Install the Wired UV LED into the trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level.
+
+Turn the Stage Top over and insert four M3 x 30mm screws into the centre two holes in each narrow end.
+
+Place the ???Stage Bottom onto the screws (orientation???).
+
+Onto one pair of screws (which???) stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block (Orientation???).
+ On the other pair stack 
+a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
+
+Carefully manoeuvre this into the assembled frame and screw it into the pairs of captive nuts.
+
+The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnets into each cavity. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
 
 
 %AUTHOR OUT OF WORDS ERROR +++
