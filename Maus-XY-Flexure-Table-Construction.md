@@ -72,19 +72,19 @@ Connect the two pairs of assembled frames and join them into a cubic structure w
 
 The underside of the Flexured Stage has several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
 
-Locate the octagonal screw head cavity on the underside of the Stage Top and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
+Locate the octagonal screw head cavity on the underside of the Stage Top and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe Wire (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
 
 Install the Wired UV LED into the trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level.
 
-Turn the Stage Top over and insert four M3 x 30mm screws into the centre two holes in each narrow end.
+Turn the Stage Top over and insert four M3 x 30mm screws into the centre two holes in each narrow end and stand it on the bench with the screw threads pointing up. Orient with the wires pointing towards you. We will now add the components with X and Y flexures on. These will both be placed with the X and Y legends facing down.
 
-Place the ???Stage Bottom onto the screws (orientation???).
+Place the Flexured Stage onto the screws with the flexure extending to the left.
 
-Onto one pair of screws (which???) stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block (Orientation???). On the other pair stack a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
+Onto the back pair of screws stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block. On the front pair stack a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
 
 Carefully manoeuvre this into the assembled frame and screw it into the pairs of captive nuts.
 
-The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnets into each cavity. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
+The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnets into each cavity - remember not to stress the flexures. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
 
 
 %AUTHOR OUT OF WORDS ERROR +++
