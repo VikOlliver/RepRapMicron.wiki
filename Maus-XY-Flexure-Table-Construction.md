@@ -84,6 +84,10 @@ _UV LED installed with a little hot glue_
 
 Install the Wired UV LED into the trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level. It may be easiest to hold it in place with paper tape, apply the glue, and remove the tape.
 
+![image](https://github.com/user-attachments/assets/ec573e3e-7523-4427-bec8-048b2bca8a28)
+
+_The inverted, stacked Stage. Orange 4 hole Metriccano Strips used for clarity_
+
 Turn the Stage Top over and insert four M3 x 30mm screws into the centre two holes in each narrow end and stand it on the bench with the screw threads pointing up. Orient with the wires pointing towards you. We will now add the components with X and Y flexures on. These will both be placed with the X and Y legends facing down.
 
 Place the Flexured Stage onto the screws with the flexure extending to the left.
