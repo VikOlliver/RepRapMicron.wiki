@@ -69,7 +69,7 @@ Secure the outer two holes on a Table Frame to the two end holes on the flexure 
 
 Connect the two pairs of assembled frames and join them into a cubic structure with four M3 x 12mm screws and nuts.
 
-The underside of the Stage Top has a trough and several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
+The underside of the Flexured Stage has several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
 
 Locate the octagonal screw head cavity on the underside of the Stage Top and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
 
@@ -79,9 +79,7 @@ Turn the Stage Top over and insert four M3 x 30mm screws into the centre two hol
 
 Place the ???Stage Bottom onto the screws (orientation???).
 
-Onto one pair of screws (which???) stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block (Orientation???).
- On the other pair stack 
-a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
+Onto one pair of screws (which???) stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block (Orientation???). On the other pair stack a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
 
 Carefully manoeuvre this into the assembled frame and screw it into the pairs of captive nuts.
 
