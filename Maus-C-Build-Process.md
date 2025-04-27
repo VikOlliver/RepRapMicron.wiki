@@ -36,6 +36,7 @@ You will require:
 * Medium flat file
 * Fine awl or similar long pointy tool with blunt edges
 * Lighter or similar heat source
+* Maskin tape
 * Thread locking adhesive
 * Cyanoacrylate adhesive ("Superglue")
 
@@ -46,6 +47,7 @@ You may find useful:
 * Dental tool with a hook and probe
 * Adjustable clamp
 * Portable bench vise
+* Hot glue
 * Soft-faced mallet
 * Caffeinated beverage
 
