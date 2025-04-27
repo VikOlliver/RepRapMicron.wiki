@@ -72,7 +72,7 @@ Connect the two pairs of assembled frames and join them into a cubic structure w
 
 The underside of the Flexured Stage has several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
 
-Locate the octagonal screw head cavity on the underside of the Stage Top and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe Wire (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
+Locate the octagonal screw head cavity on the underside of the Stage Top that is furthest from the Wired UV LED Trough and insert an M3 x 12mm screw. Secure the screw firmly with an M3 washer and nut. Onto the protruding screw put the Ground Probe Wire (oriented with the free wire end pointing at the stage), the Ground Probe Spring, and a loosely-fastened M3 nut.
 
 Install the Wired UV LED into the trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level.
 
