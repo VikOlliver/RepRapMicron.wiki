@@ -13,7 +13,7 @@ Click the links below for construction details on the major components of the sy
 * [CNC Control System](##-CNC-Control-System)
 * [[Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[XY Flexure Table and Stage|Maus-XY-Flexure-Table-Construction]]
-* Probe
+* Probe Z Axis
 * Support And Enclosure
 * [Consumables (probe tips and slides)](##Consumables)
 
