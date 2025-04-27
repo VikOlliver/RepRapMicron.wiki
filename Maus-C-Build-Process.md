@@ -16,6 +16,7 @@ Click the links below for construction details on the major components of the sy
 * Probe Z Axis
 * Support And Enclosure
 * [Consumables (probe tips and slides)](##Consumables)
+* [Metriccano parts](##Metriccano)
 
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One of 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
@@ -69,6 +70,9 @@ Parts are printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/b
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
 
 **Note:** The prints may be tidied, but be careful with the Axis Driver as it has fine detail that you may remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
+
+## Metriccano
+Metriccano is a system of generic 3D printed parts perforated by 3mm holes on a 10mm grid that can be used for rapid prototyping. This is used throughout the Maus design, and is similar in concept to the English 'Metriccano' and American 'Erector Set' construction toys. It allows parts to be easily added, shifted, and replaced when developing prototypes as well as making an educational toy for children. It is available in the 'library' directory in the Maus OpenSCAD source code should you wish to customise or steal parts.
 
 ## General Notes On Assembly
 The gist of each section is to prepare any parts requiring hand tooling, insert captive parts, then assemble.
