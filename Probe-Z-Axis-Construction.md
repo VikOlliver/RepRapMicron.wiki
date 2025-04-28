@@ -4,6 +4,8 @@ All the printed parts for the probe and probe holder are found on one 3D print s
 
 ### Part Preparation
 
+For the time being, instructions on how to fabricate a fine, electrochemically etched tip can be found [[here|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
+
 ### Assembly
 
 ### Testing
