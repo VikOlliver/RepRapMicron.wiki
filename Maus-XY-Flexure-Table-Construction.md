@@ -68,6 +68,10 @@ _Joining a Table Frame to an Outer Frame with two M3 x12 screws and nuts_
 
 Secure the outer two holes on a Table Frame to the two end holes on the flexure beam of a larger Outer Frame using two M3 x 12mm screws and nuts, finger tight. Ensure the frames are square on. The protrusions on the Table Frame point in towards the centre of the Outer Frame. Try not to place stress on the flexures within the frames. Connect the second Table Frame to the second Outer Frame in exactly the same way.
 
+![image](https://github.com/user-attachments/assets/2db504c1-a589-49d6-abb6-6556c91dba9d)
+
+_The assembled XY Flexures_
+
 Connect the two pairs of assembled frames and join them into a cubic structure with four M3 x 12mm screws and nuts. If it is truly square you should be able to stand the frame on its sides on a flat surface with no wobble. Fully tighten all eight screws.
 
 The underside of the Flexured Stage has several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
@@ -99,5 +103,3 @@ Carefully manoeuvre this into the assembled frame and screw it into the pairs of
 The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnet into each cavity - remember not to stress the flexures. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
 
 The XY Flexure Stage is now complete and ready to be integrated with the Axis Drivers.
-
-%AUTHOR OUT OF WORDS ERROR +++
