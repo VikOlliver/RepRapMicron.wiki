@@ -104,4 +104,10 @@ The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magn
 
 ![image](https://github.com/user-attachments/assets/3633cd27-f657-4956-a65d-887b73886a1b)
 
+### Testing
+
+With the frame flat on the bench, place one hand on the two outer parts of the frame and hold them down. Move each of the tabs marked "X" and "Y" back and forth by 10mm. The stage should move without the long flexures kinking, and there should be no sound of contact between any parts of the flexures and framework.
+
+Temporarily connect the UV LED to the output on the CNC Controller, and check that it can illuminate the LED.
+
 The XY Flexure Stage is now complete and ready to be integrated with the Axis Drivers.
