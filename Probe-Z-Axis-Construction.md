@@ -1,11 +1,35 @@
 ## Probe Z Axis
 <img src="https://github.com/user-attachments/assets/1bbf7ae7-4aaf-4944-b80b-107465101012" align="right">
-All the printed parts for the probe and probe holder are found on one 3D print sheet. The probe consists of two parts that slide together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two Probe Tip bodies are supplied, one for making a coarse tip, and one for a fine tip.
+All the printed parts for the probe and probe holder are found on one 3D print sheet. The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Tip bodies are supplied, one for making a coarse tip, and one for a fine tip.
 
 ### Part Preparation
 
+#### Axis Driver
+
+You will need to construct one [[Axis Driver|Maus-Axis-Driver-Construction]] for use with the Probe Z Axis.
+
+#### Probe Tip Points
+
+The Probe Tip requires a fine, conductive point. Suitable ready-made points for coarse tips include hypodermic needles and acupuncture needles. If using a hypodermic needle, carefully crush the plastic connector on it with pliers or a vise and remove all the fragments from the needle shaft. These are generally shorter than the Probe Arm. If so, take an approximately 60mm length of bare solid wire that will fit within the blunt end of the needle, and crimp it there with pliers.
+
 For the time being, instructions on how to fabricate a fine, electrochemically etched tip can be found [[here|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
 
+#### Insert Captive Nut
+
+![image](https://github.com/user-attachments/assets/c5f21e91-9f37-4559-ad9e-ac18d6332b98)
+
+_Probe Rail captive nut slot_
+
+Both Probe Rails have a cavity for an M3 nut. Only one is needed, but inserting both will allow the Thumbscrew to be mounted on either side, giving greater flexibility in workspace layout and the handedness of the operator.
+
 ### Assembly
+
+Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 12mm screws and M3 nuts. The nut cavities should face the plate, and the two slight ridges on the rails should face each other.
+
+**Note:** The holes in this plate are smaller than an M3 screw for reasons of trying to avoid nuts early in development. Retrospectively, this was a poor choice and may change. Feel free to enlarge them slightly with an awl, or drive the screws through regardless.
+
+Fit the Probe Holder between the Probe Rails with its bracket towards the motor end of the Axis Driver. Use this as a guide to firmly fasten the rails to the plate while allowing the Probe Holder to slide between them.
+
+8mm tip overhang
 
 ### Testing
