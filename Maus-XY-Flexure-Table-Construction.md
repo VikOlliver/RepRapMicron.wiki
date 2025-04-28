@@ -102,4 +102,6 @@ Carefully manoeuvre this into the assembled frame and loosely screw it into the 
 
 The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnet into each cavity - remember not to stress the flexures. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
 
+![image](https://github.com/user-attachments/assets/3633cd27-f657-4956-a65d-887b73886a1b)
+
 The XY Flexure Stage is now complete and ready to be integrated with the Axis Drivers.
