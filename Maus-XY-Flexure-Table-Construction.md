@@ -66,9 +66,9 @@ Insert four M3 nuts into the matching cavities on the two smaller Table Frames.
 
 _Joining a Table Frame to an Outer Frame with two M3 x12 screws and nuts_
 
-Secure the outer two holes on a Table Frame to the two end holes on the flexure beam of a larger Outer Frame using two M3 x 12mm screws and nuts. The protrusions on the Table Frame point in towards the centre of the Outer Frame. Try not to place stress on the flexures within the frames. Connect the second Table Frame to the second Outer Frame in exactly the same way.
+Secure the outer two holes on a Table Frame to the two end holes on the flexure beam of a larger Outer Frame using two M3 x 12mm screws and nuts, finger tight. Ensure the frames are square on. The protrusions on the Table Frame point in towards the centre of the Outer Frame. Try not to place stress on the flexures within the frames. Connect the second Table Frame to the second Outer Frame in exactly the same way.
 
-Connect the two pairs of assembled frames and join them into a cubic structure with four M3 x 12mm screws and nuts.
+Connect the two pairs of assembled frames and join them into a cubic structure with four M3 x 12mm screws and nuts. If it is truly square you should be able to stand the frame on its sides on a flat surface with no wobble. Fully tighten all eight screws.
 
 The underside of the Flexured Stage has several nut cavities in it. These nut cavities do not need normally to be populated as they are for attaching test articles to the stage.
 
