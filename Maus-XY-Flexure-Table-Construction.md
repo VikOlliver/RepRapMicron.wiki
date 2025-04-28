@@ -17,7 +17,7 @@ A UV LED needs to be wired on flexible leads and mounted. A grounding probe for 
 
 _Where to cut the UV LED Strip_
 
-Take a length of 8mm LED UV strip light, and cut off one segment long enough to ensure the LED therein will sit in the centre of the Light Well in the Stage Top.
+Take a length of 8mm LED UV strip light, and hold it up to the underside of the Stage Top. Cut off one segment long enough to ensure the LED therein will sit in the UV LED Trough in the centre of the Light Well.
 
 Take each of the wires that will connect the UV LED to the CNC Controller and wind them closely 10 times around a small screwdriver shaft, leaving about 50mm of unwound excess at one end. Apply heat with flame or heat gun, and allow to cool for 30 second before slipping the wire off the shaft. They should maintain a coil. Using this coiled wire will place minimal force on the Stage when it moves.
 
@@ -86,7 +86,7 @@ Locate the octagonal screw head cavity on the underside of the Stage Top that is
 
 _UV LED installed with a little hot glue_
 
-Install the Wired UV LED into the trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level. It may be easiest to hold it in place with paper tape, apply the glue, and remove the tape.
+Install the Wired UV LED into the UV LED Trough so that the LED points into the centre of the Light Well. If it is a little loose, add a small quantity of adhesive but take care that nothing protrudes above the surface of the Stage Top or it will not sit level. It may be easiest to hold it in place with paper tape, apply the glue, and remove the tape.
 
 ![image](https://github.com/user-attachments/assets/ec573e3e-7523-4427-bec8-048b2bca8a28)
 
@@ -98,7 +98,7 @@ Place the Flexured Stage onto the screws with the flexure extending to the left.
 
 Onto the back pair of screws stack a flat 4 hole Metriccano Strip and the Y Axis Flexure Block. On the front pair stack a flat 4 hole Metriccano Strip and a 4 hole Square Metriccano Strip.
 
-Carefully manoeuvre this into the assembled frame and screw it into the pairs of captive nuts.
+Carefully manoeuvre this into the assembled frame and loosely screw it into the pairs of captive nuts. Ensure the Stage is square with the XY Flexure frame and tighten the screws.
 
 The Stage Top has two rectangular cavities in it. Press a 30mm x 10mm x 3mm magnet into each cavity - remember not to stress the flexures. If they do not lock firmly in place, add a little hot melt adhesive. Do not leave any excess adhesive above the top surface of the part. Do not use a powerful adhesive such as epoxy as it may be necessary to remove the magnets for repairs or modifications.
 
