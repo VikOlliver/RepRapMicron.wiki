@@ -4,3 +4,6 @@ All the printed parts for the probe and probe holder are found on one 3D print s
 
 ### Part Preparation
 
+### Assembly
+
+### Testing
