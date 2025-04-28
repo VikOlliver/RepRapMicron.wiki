@@ -79,4 +79,6 @@ The gist of each section is to prepare any parts requiring hand tooling, insert 
 
 When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. Push nuts into the slot, then poke a pointed object into the screw hole and use that to align the nut.
 
+There is some inconsistency over the size of M3 nuts. If your nuts keep inconveniently falling out, apply a small quantity of adhesive to the edge of the nut.
+
 It is much faster but astonishingly easy to damage the flexures if you assemble the structure with an electric screwdriver. Ask me how I know.
