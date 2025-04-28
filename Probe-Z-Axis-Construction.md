@@ -24,9 +24,9 @@ Both Probe Rails have a cavity for an M3 nut. Only one is needed, but inserting 
 
 ### Assembly
 
-Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 12mm screws and M3 nuts. The nut cavities should face the plate, and the two slight ridges on the rails should face each other.
+Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 16mm screws. The nut cavities should face the plate, and the two slight recesses on the rails should face each other.
 
-**Note:** The holes in this plate are smaller than an M3 screw for reasons of trying to avoid nuts early in development. Retrospectively, this was a poor choice and may change. Feel free to enlarge them slightly with an awl, or drive the screws through regardless.
+**Note:** The holes in this plate are smaller than an M3 screw and do not need nuts. This is because in development it ran out of room between the flexures. Retrospectively, this was a poor choice and may change.
 
 Fit the Probe Holder between the Probe Rails with its bracket towards the motor end of the Axis Driver. Use this as a guide to firmly fasten the rails to the plate while allowing the Probe Holder to slide between them.
 
