@@ -24,6 +24,8 @@ The prototype as built requires two USB Microscopes, self-illuminating, 30mm dia
 ## CNC Control System
 The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diameter output shafts approximately 23mm long. The shafts can be round or have a flat. For I/O the CNC Controller needs to support Z Touch, Normally Open max & min limit inputs, and have one spare output capable of driving a 20mA UV LED.
 
+Note that the NEMA17 motors in the assembly instruction illustrations are somewhat over-specified, and smaller ones will suffice.
+
 ## Required Tools
 You will require:
 * Screwdriver to fit chosen M3 fasteners
