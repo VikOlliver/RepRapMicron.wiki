@@ -98,4 +98,10 @@ _Completed Axis Driver_
 
 ### Testing
 
-Manually test the mechanism by rotating the Flexure Coupling and ensuring that rotation is smooth. Connect the motor and limit switch to the CNC Controller. Verify both work, movement is in the expected direction, and that adequate tension is applied on the Drive Nut and Flexure Coupling to ensure backlash-free movement. It may be necessary to bend the limit switch wires slightly. Smooth movement of the platform and lack of backlash can be verified by examination with a USB microscope. Approximate movement calibration can be achieved by counting the movement of the 3D printed layers on the platform's surface.
+Manually test the mechanism by rotating the Flexure Coupling and ensuring that rotation is smooth. Connect the motor and limit switch to the CNC Controller. Verify both work, movement is in the expected direction, and that adequate tension is applied on the Drive Nut and Flexure Coupling to ensure backlash-free movement. The mechanism will initially be inconsistent and make occasional small cracking noises while all the flexures wear in. Run the mechanism back and forth four or five times using the CNC Controller's manual jog capability.
+
+When testing an axis for the first time, it is not uncommon to see the Drive Screw moving back and forth as it rotates. Use the CNC controls to rotate the Drive Screw so that the screw is moved closest to you, place a stout screwdriver or similar lever under the edge of the Flexure Coupling, and pry it away from you against the Motor Pillar Housing. Try a few test rotations. Repeat the process until Drive Screw eccentricity is minimal. Perfect centring is not necessary, but overall displacement should be less than 0.4mm
+
+It may be necessary to bend the limit switch wires slightly, so be observant on the first limit switch test.
+
+Smooth movement of the platform and lack of backlash can be verified by examination with a USB microscope. Approximate movement calibration can be achieved by observing the movement of the 3D printed layers on the platform's surface with a USB microscope and counting the 0.2mm layers as they pass a fixed point on the monitor.
