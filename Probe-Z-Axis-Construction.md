@@ -12,11 +12,11 @@ You will need to construct one [[Axis Driver|Maus-Axis-Driver-Construction]] for
 
 ![image](https://github.com/user-attachments/assets/c86ec458-81be-4c03-a224-e664225cbf28)
 
-_Electrochemically etched point (left) compared to a 0.5mm diameter hypodermic needle tip_
+_Electrochemically etched point (left) compared to a 0.5mm diameter hypodermic needle point_
 
 The Probe Tip requires a fine, conductive point. Suitable ready-made points for coarse tips include 0.5mm or finer hypodermic needles, and 40mm+ acupuncture needles. Be careful with it, 007. If using a hypodermic needle, carefully crush the plastic connector on it with pliers or a vise and rotate the needle to remove it from the crushed remains. Remove all the fragments from the needle shaft (scraping with the back of a scalpel blade works well). Fine hypodermic needles are generally shorter than the Probe Arm. If so, take an approximately 60mm length of bare solid wire that will fit within the blunt end of the needle, and very delicately crimp it there with wire cutters.
 
-Coarse tips are recommended while familiarity is developed with the μRepRap system. For the time being, instructions on how to fabricate a fine, electrochemically etched tip can be found on Printables [[here|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
+Coarse tips are recommended while familiarity is developed with the μRepRap system. For the time being, instructions on how to fabricate a fine, electrochemically etched point can be found on Printables [[here|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
 
 #### Insert Captive Nut
 
