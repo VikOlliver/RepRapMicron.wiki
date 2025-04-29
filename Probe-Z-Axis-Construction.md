@@ -10,7 +10,7 @@ You will need to construct one [[Axis Driver|Maus-Axis-Driver-Construction]] for
 
 #### Probe Tip Points
 
-The Probe Tip requires a fine, conductive point. Suitable ready-made points for coarse tips include 0.5mm or finer hypodermic needles, and acupuncture needles. Be careful with it, 007. If using a hypodermic needle, carefully crush the plastic connector on it with pliers or a vise and rotate the needle to remove it from the crushed remains. Remove all the fragments from the needle shaft (scraping with the back of a scalpel blade works well). Fine hypodermic needles are generally shorter than the Probe Arm. If so, take an approximately 60mm length of bare solid wire that will fit within the blunt end of the needle, and crimp it there with pliers.
+The Probe Tip requires a fine, conductive point. Suitable ready-made points for coarse tips include 0.5mm or finer hypodermic needles, and 40mm+ acupuncture needles. Be careful with it, 007. If using a hypodermic needle, carefully crush the plastic connector on it with pliers or a vise and rotate the needle to remove it from the crushed remains. Remove all the fragments from the needle shaft (scraping with the back of a scalpel blade works well). Fine hypodermic needles are generally shorter than the Probe Arm. If so, take an approximately 60mm length of bare solid wire that will fit within the blunt end of the needle, and very delicately crimp it there with wire cutters.
 
 For the time being, instructions on how to fabricate a fine, electrochemically etched tip can be found on Printables [[here|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
 
@@ -40,6 +40,12 @@ _Thumbscrew_
 
 Insert an M3 x 20mm screw into the cavity on the Thumbwheel. Secure it firmly in place with an M3 nut. Insert the shaft into one of the holes in the side of a Probe Rail and gently screw into place. This is used to lock the Probe Holder in place, and very little force is required to do this.
 
-8mm tip overhang
+![image](https://github.com/user-attachments/assets/4fd93d07-e9f2-4b4f-aa81-eeaaaba1c02f)
+
+_Crimped hypodermic needle in Probe Arm groove_
+
+Take the needle or wire you will use as a tip and lay it in the groove on the Probe Arm with 10mm of its tip overhanging. Lay a fine bead of cyanoacrylate adhesive along the groove and allow it to cure.
+
+Insert an M3 x 16mm screw into the hole in the Probe Arm from the smooth side. Wrap the wire from the hypodermic (or acupuncture needle etc.) once around the M3 screw shaft clockwise as viewed from the screw tip. Put an M3 nut on the screw and wind it down until it holds the wire in place. Tighten the screw, driving the nut into the captive nut cavity in the Probe Arm and firmly trapping the wire in place.
 
 ### Testing
