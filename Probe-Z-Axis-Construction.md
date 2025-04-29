@@ -62,6 +62,16 @@ To reduce vibration of the probe tip, cover the bend generously with hot melt ad
 
 Electrochemically etched tips will need careful storage, and plans for a suitable box are available on GitHub.
 
-??? Wiring Z touch to probe TBA
+![image](https://github.com/user-attachments/assets/e5168bb2-47c0-4704-8684-bb03803ac316)
+
+_Probe Tip and short Dupont cable connected to Probe Holder_
+
+Put the screw on the Probe Arm into the hole in the Probe Holder. Twist one end of the Z Touch probe wire from the CNC controller into a loop that will fit an M3 screw. Put this over the protruding end of the screw followed by a washer, and secure with an M3 nut.
+
+It is often useful to be able to disconnect the Z Touch probe wire to manually measure resistance on the tip, and the oft-used Dupont jumper wire is generally not very robust. Also, it is convenient to completely remove the Probe Holder from the Probe Rails when changing the Probe Tip. So it makes sense to make a short cable out of heavier wire with the loop on one end and a Dupont plug on the other, which can be readily connected and disconnected.
 
 ### Testing
+
+Ensure the Probe Arm is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip.
+
+The Probe Z Axis Assembly is now complete.
