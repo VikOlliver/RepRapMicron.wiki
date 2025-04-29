@@ -34,6 +34,12 @@ Loosely attach the two Probe Rails to the outermost holes on the front of the pe
 
 Fit the Probe Holder between the Probe Rails with its bracket towards the motor end of the Axis Driver. Use this as a guide, and squeeze the Probe Rails against it. Firmly fasten the rails to the plate while allowing just enough room for the Probe Holder to slide between them.
 
+![image](https://github.com/user-attachments/assets/42661475-7df6-4242-b986-79fa8760d107)
+
+_Thumbscrew_
+
+Insert an M3 x 20mm screw into the cavity on the Thumbwheel. Secure it firmly in place with an M3 nut. Insert the shaft into one of the holes in the side of a Probe Rail and gently screw into place. This is used to lock the Probe Holder in place, and very little force is required to do this.
+
 8mm tip overhang
 
 ### Testing
