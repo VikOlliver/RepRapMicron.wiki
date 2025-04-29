@@ -52,7 +52,7 @@ Insert an M3 x 16mm screw into the hole in the Probe Arm from the smooth side. W
 
 _Probe Arm fitted with a tip made from a hypodermic needle_
 
-Holding the Probe Arm at its tip with pliers, use needle-nosed pliers or a haemostat to bend the tip down away from the groove by about 60 degrees. The objective is to bend the point down so that it can probe a surface, but not bend it so much that the view of the tip is obscured from above.
+Holding the Probe Arm at its tip with pliers, use needle-nosed pliers or a haemostat to bend the protruding point down away from the groove by about 60 degrees. The objective is to bend the point down so that it can probe a surface, but not bend it so much that the view of the tip is obscured from above.
 
 To reduce vibration of the probe tip, cover the bend generously with hot melt adhesive above and below. Remove excess adhesive filaments with a flame.
 
