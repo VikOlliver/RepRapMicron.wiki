@@ -1,6 +1,6 @@
 ## Probe Z Axis
 <img src="https://github.com/user-attachments/assets/1bbf7ae7-4aaf-4944-b80b-107465101012" align="right">
-All the printed parts for the probe and probe holder are found on one 3D print sheet. The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Tip bodies are supplied, one for making a coarse tip, and one for a fine tip.
+All the printed parts for the probe and probe holder are found on one 3D print sheet. The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
 
 ### Part Preparation
 
@@ -66,12 +66,14 @@ Electrochemically etched tips will need careful storage, and plans for a suitabl
 
 _Probe Tip and short Dupont cable connected to Probe Holder_
 
-Put the screw on the Probe Arm into the hole in the Probe Holder. Twist one end of the Z Touch probe wire from the CNC controller into a loop that will fit an M3 screw. Put this over the protruding end of the screw followed by a washer, and secure with an M3 nut.
+Twist one end of the Z Touch probe wire from the CNC controller into a loop that will fit an M3 screw. Put the screw on the Probe Arm into the hole in the Probe Holder. Slip the loop of wire over the protruding end of the screw followed by a washer and secure with an M3 nut.
 
-It is often useful to be able to disconnect the Z Touch probe wire to manually measure resistance on the tip, and the oft-used Dupont jumper wire is generally not very robust. Also, it is convenient to completely remove the Probe Holder from the Probe Rails when changing the Probe Tip. So it makes sense to make a short cable out of heavier wire with the loop on one end and a Dupont plug on the other, which can be readily connected and disconnected.
+It is often useful to be able to disconnect the Z Touch probe wire to manually measure resistance on the tip, and the oft-used Dupont jumper wire is generally not very robust. Also, it is convenient to completely remove the Probe Holder from the Probe Rails when changing the Probe Arm. So it makes sense to make a short cable out of heavier wire with the loop on one end and a Dupont plug on the other, which can be readily connected and disconnected.
+
+It is convenient when fastening or undoing this nut to have a 5.5mm nut driver handy, but do not over-tighten or it will be difficult to make fine manual adjustments to the angle of the Probe Arm.
 
 ### Testing
 
-Ensure the Probe Arm is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip.
+Ensure the Probe Holder is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip.
 
 The Probe Z Axis Assembly is now complete.
