@@ -42,7 +42,7 @@ Fit the Probe Holder between the Probe Rails with its bracket towards the motor 
 
 _Thumbscrew_
 
-Insert an M3 x 20mm screw into the cavity on the Thumbwheel. Secure it firmly in place with an M3 nut. Insert the shaft into one of the holes in the side of a Probe Rail and gently screw into place. This is used to lock the Probe Holder in place, and very little force is required to do this.
+Insert an M3 x 20mm screw into the cavity on the Thumbwheel. Secure it firmly in place with an M3 nut. Insert the shaft into one of the holes in the side of a Probe Rail and gently screw into place. This is used to lock the Probe Holder in position, and very little force is required to do this.
 
 ![image](https://github.com/user-attachments/assets/4fd93d07-e9f2-4b4f-aa81-eeaaaba1c02f)
 
