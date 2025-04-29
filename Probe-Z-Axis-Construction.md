@@ -70,7 +70,7 @@ Twist one end of the Z Touch probe wire from the CNC controller into a loop that
 
 It is often useful to be able to disconnect the Z Touch probe wire to manually measure resistance on the tip, and the oft-used Dupont jumper wire is generally not very robust. Also, it is convenient to completely remove the Probe Holder from the Probe Rails when changing the Probe Arm. So it makes sense to make a short cable out of heavier wire with the loop on one end and a Dupont plug on the other, which can be readily connected and disconnected.
 
-It is convenient when fastening or undoing this nut to have a 5.5mm nut driver handy, but do not over-tighten or it will be difficult to make fine manual adjustments to the angle of the Probe Arm.
+A 5.5mm nut driver is handy for fastening or undoing this nut, but do not over-tighten or it will be difficult to make fine manual adjustments to the angle of the Probe Arm.
 
 ### Testing
 
