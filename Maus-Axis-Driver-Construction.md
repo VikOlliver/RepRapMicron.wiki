@@ -72,7 +72,9 @@ _Checking initial Drive Screw and Flexure Coupling alignment_
 
 Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling, while avoiding impaling yourself on the Limit Switch wires. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
 
-Remove the Drive Screw and screw it into the Drive Nut Holder until 15mm of thread remains. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet without placing stress - up or down - on the Drive Nut Holder. Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm screws - you may need to rotate the Flexure Coupling again to relieve any stress added to the Drive Nut Holder when the screws were tightened. The Drive Screw should now be firmly held vertical.
+Remove the Drive Screw and screw it into the Drive Nut Holder until 16mm of thread remains between the Drive Nut Holder and the head of the Drive Screw. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet without placing upward stress on the Drive Nut Holder. The Drive Screw should be held firmly in the top of the Flexure Coupling at this point.
+
+Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm screws - you may need to rotate the Flexure Coupling again to relieve any stress added to the Drive Nut Holder when the screws were tightened. When this is done the Drive Screw should be firmly held vertical.
 
 ![image](https://github.com/user-attachments/assets/b9609945-ee64-4abe-ba68-af4ba25d71f7)
 
