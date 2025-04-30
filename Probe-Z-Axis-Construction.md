@@ -1,6 +1,6 @@
 ## Probe Z Axis
 <img src="https://github.com/user-attachments/assets/1bbf7ae7-4aaf-4944-b80b-107465101012" align="right">
-All the printed parts for the probe and probe holder are found on one 3D print sheet (''Maus_probe.stl''). The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
+All the printed parts for the probe and probe holder are found on one 3D print sheet (<i>Maus_probe.stl</i>). The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
 
 ### Part Preparation
 
