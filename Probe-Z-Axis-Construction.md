@@ -32,7 +32,7 @@ Both Probe Rails have a cavity for an M3 nut. Only one is needed, but inserting 
 
 _Fitting the Probe Rails and Probe Holder to the Z Axis Driver_
 
-Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 16mm screws. The nut cavities should face the plate, and the two slight recesses on the rails should face each other.
+Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 15mm screws. The nut cavities should face the plate, and the two slight recesses on the rails should face each other.
 
 **Note:** The holes in this plate are smaller than an M3 screw and do not need nuts. This is because in development it ran out of room between the flexures. Retrospectively, this was a poor choice and may change.
 
@@ -50,7 +50,7 @@ _Crimped hypodermic needle in Probe Arm groove_
 
 Take the needle or wire you will use as a tip and lay it in the groove on the Probe Arm with 10mm of its tip overhanging. Lay a fine bead of cyanoacrylate adhesive along the groove and allow it to cure.
 
-Insert an M3 x 16mm screw into the hole in the Probe Arm from the smooth side. Wrap the wire from the hypodermic (or acupuncture needle etc.) once around the M3 screw shaft clockwise as viewed from the screw tip. Put an M3 nut on the screw and wind it down until it holds the wire in place. Tighten the screw, driving the nut into the captive nut cavity in the Probe Arm and firmly trapping the wire in place. Trim excess wire. This provides a conductive path from the probe tip to the protruding screw.
+Insert an M3 x 15mm screw into the hole in the Probe Arm from the smooth side. Wrap the wire from the hypodermic (or acupuncture needle etc.) once around the M3 screw shaft clockwise as viewed from the screw tip. Put an M3 nut on the screw and wind it down until it holds the wire in place. Tighten the screw, driving the nut into the captive nut cavity in the Probe Arm and firmly trapping the wire in place. Trim excess wire. This provides a conductive path from the probe tip to the protruding screw.
 
 ![image](https://github.com/user-attachments/assets/a705fb41-8752-4a79-8221-5899ea0e0398)
 
