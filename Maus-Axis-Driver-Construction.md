@@ -68,7 +68,7 @@ Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top 
 
 ![image](https://github.com/user-attachments/assets/893909c0-23cc-458e-9247-aaeabd6e91f0)
 
-_Try-fitting the Drive Screw_
+_Fitted Drive Screw_
 
 Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
 
