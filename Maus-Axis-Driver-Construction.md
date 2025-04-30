@@ -66,11 +66,8 @@ _Completed Motor Pillar Assembly_
 
 Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top of that. Secure in place with four M3 x 20mm screws and washers. If your NEMA17 motor's threaded holes are too shallow, you may need additional washers.
 
-![image](https://github.com/user-attachments/assets/893909c0-23cc-458e-9247-aaeabd6e91f0)
 
-_Fitted Drive Screw_
-
-Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
+Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling, while avoiding impaling yourself on the Limit Switch wires. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
 
 Remove the Drive Screw and screw it into the Drive Nut Holder until 15mm of thread remains. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet without placing stress - up or down - on the Drive Nut Holder. Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm screws - you may need to rotate the Flexure Coupling again to relieve any stress added to the Drive Nut Holder when the screws were tightened. The Drive Screw should now be firmly held vertical.
 
