@@ -22,9 +22,10 @@ _Preparing limit switch wires_
 Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga stainless steel or nichrome wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 10 times or so - it is important that both wires twist, rather than just one wraps around the other. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
 ### Assembly
-<img src="https://github.com/user-attachments/assets/b60ab775-0c68-4204-93bc-d65c257daee3" width="400">
 
-_Fitting Flexure Coupling to NEMA17_
+![image](https://github.com/user-attachments/assets/35edbe28-b1ca-4ebd-bc85-ceb42460af9d)
+
+_Fitting Flexure Coupling to NEMA17 - note coupling is held by static face of the clamp_
 
 Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from squeezing with a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
 
