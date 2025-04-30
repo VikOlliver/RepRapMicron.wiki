@@ -80,7 +80,7 @@ Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm s
 
 _Try-fitting the Bearing Block_
 
-Screw two more M3 nuts onto the exposed Drive Screw leaving approximately 6mm of thread, and place two M3 washers on top. Temporarily fit the Bearing Block in place with two M3 x 16mm screws. Adjust the nuts below so that they are finger tight against the Bearing Block. Remove the Bearing Block.
+Screw two M3 nuts onto the exposed Drive Screw leaving approximately 6mm of thread, and place two M3 washers on top. Temporarily fit the Bearing Block in place with two M3 x 16mm screws. Adjust the nuts below so that they are finger tight against the Bearing Block. Remove the Bearing Block.
 
 Carefully remove the two M3 washers. Raise the top M3 nut by one-half a turn. Hold the nut from above with pliers. **Do not rotate this nut.** Using needle-nosed pliers (or heaven forbid, a 5.5mm spanner) lock the lower nut into the upper nut. With your fingers, check they are tight.
 
