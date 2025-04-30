@@ -64,7 +64,7 @@ Electrochemically etched tips will need careful storage, and plans for a suitabl
 
 ![image](https://github.com/user-attachments/assets/e5168bb2-47c0-4704-8684-bb03803ac316)
 
-_Probe Tip and short Dupont cable connected to Probe Holder_
+_Probe Arm/Probe Tip and short Dupont cable connected to Probe Holder_
 
 Twist one end of the Z Touch probe wire from the CNC controller into a loop that will fit an M3 screw. Put the screw on the Probe Arm into the hole in the Probe Holder. Slip the loop of wire over the protruding end of the screw followed by a washer and secure with an M3 nut.
 
