@@ -72,8 +72,10 @@ It is often useful to be able to disconnect the Z Touch probe wire to manually m
 
 A 5.5mm nut driver is handy for fastening or undoing this nut, but do not over-tighten or it will be difficult to make fine manual adjustments to the angle of the Probe Arm.
 
+The Probe Z Axis Assembly is now complete.
+
 ### Testing
 
 Ensure the Probe Holder is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip. You may choose to remove the Probe Arm or the Probe Holder at this point to avoid stabbing yourself during later assembly.
 
-The Probe Z Axis Assembly itself is now complete.
+The Probe Z Axis Assembly is now ready to be integrated with the support structure.
