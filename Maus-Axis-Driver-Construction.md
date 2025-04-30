@@ -40,7 +40,7 @@ _Insert 3 captive nuts into Platform Assembly_
 
 Please **DO NOT** trim the small bits of filament on each side of the Drive Nut Holder. These stabilize the flexures during assembly.
 
-Insert one M3 nut into the captive nut slots on either side of the Platform Assembly.
+Take two M3 nuts and insert one into each captive nut slots on either side of the Platform Assembly.
 
 <img src="https://github.com/user-attachments/assets/8fc0f196-ec30-4a87-ae95-b3a6ee853323" width="400">
 
