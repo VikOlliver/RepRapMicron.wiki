@@ -9,9 +9,11 @@ The 3D printed parts are all on one print sheet (<i>maus_comlementary_plate_B.st
 
 ### Inserting Captive Nuts
 
-![image](https://github.com/user-attachments/assets/aad53d5b-7bda-4a1d-adb5-0713a5c9a424)
+**ADD IMAGE**
 
-Insert four M3 nuts into the cavities in the X Axis Mount as shown above.
+Insert eight M3 nuts into the cavities in the X Axis Mount as shown above.
+
+Using four M23 x 20mm screws with nuts and washers, loosely fasten the Top Pole Arm and the Bottom Pole Arm to the closed end of the X Axis Mount. The loops on the Pole Arms should face in the opposite direction to the hooked ends of the X Axis Mount. Note that the top and bottom Pole Arms are different. Their position will be adjusted later in construction. If you have larger M3 washers available this will make repositioning easier.
 
 lorem ipsum mumble
 
