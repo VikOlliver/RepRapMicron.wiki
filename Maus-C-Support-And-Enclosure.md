@@ -1,14 +1,13 @@
 # ... Erm, still working on this bit
 
-<img src="https://github.com/user-attachments/assets/d4c77a38-99b1-4222-a36e-528077614eb6" width="100" alt="μRepRap Logo" align="right">
-
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 # Support And Enclosure Components
 
 This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z Axis Probe in a rigid structure that also supports two USB microscopes and a base board. Two base boards may optionally be stacked to give a space in which to put the CNC Controller electronics. You will need to have already assembled two plain Axis Drivers and the Z Axis Probe.
 
 </p>
 
-![image](https://github.com/user-attachments/assets/f2fbb440-1cad-42ab-b187-dfaae793ef70)
+![image](https://github.com/user-attachments/assets/d4c77a38-99b1-4222-a36e-528077614eb6)
 
 The 3D printed parts are all on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
 
@@ -22,6 +21,10 @@ Maus C uses customised Metriccano-based parts to create a framework for mounting
 ![image](https://github.com/user-attachments/assets/275b439c-0fa9-4478-b908-2b0b408b4618)
 
 Insert eight M3 nuts into the cavities in the X Axis Mount as shown above.
+
+![image](https://github.com/user-attachments/assets/a8166288-4e59-4775-96d8-5244ee733830)
+
+_Top and Bottom Pole Arm fixed to the X Axis Mount_
 
 Using four M23 x 20mm screws with nuts and washers, loosely fasten the Top Pole Arm and the Bottom Pole Arm to the closed end of the X Axis Mount. The loops on the Pole Arms should face in the opposite direction to the hooked ends of the X Axis Mount. Note that the top and bottom Pole Arms are different. Their position will be adjusted later in construction. If you have larger M3 washers available this will make repositioning easier.
 
