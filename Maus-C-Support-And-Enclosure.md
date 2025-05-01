@@ -1,6 +1,7 @@
 # ... Erm, still working on this bit
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
+
 # Support And Enclosure Components
 
 This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z Axis Probe in a rigid structure that also supports two USB microscopes and a base board. Two base boards may optionally be stacked to give a space in which to put the CNC Controller electronics. You will need to have already assembled two plain Axis Drivers and the Z Axis Probe.
@@ -9,7 +10,7 @@ This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z 
 
 ![image](https://github.com/user-attachments/assets/f2fbb440-1cad-42ab-b187-dfaae793ef70)
 
-The 3D printed parts are all on one print sheet (<i>maus_comlementary_plate_B.stl)</i>.
+The 3D printed parts are all on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
 
 # Assembling X And Y axis Components
 
