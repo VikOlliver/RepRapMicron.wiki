@@ -14,7 +14,7 @@ Click the links below for construction details on the major components of the sy
 * [[Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[XY Flexure Table and Stage|Maus-XY-Flexure-Table-Construction]]
 * [[Probe Z Axis|Probe-Z-Axis-Construction]]
-* Support And Enclosure
+* [[Support And Enclosure|Maus-C-Support-And-Enclosure]]
 * [Consumables (probe tips and slides)](##Consumables)
 * [Metriccano parts](##Metriccano)
 
