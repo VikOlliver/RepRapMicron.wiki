@@ -1,6 +1,6 @@
 # ... Erm, still working on this bit
 
-<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
+<img src="https://github.com/user-attachments/assets/d4c77a38-99b1-4222-a36e-528077614eb6" width="100" alt="μRepRap Logo" align="right">
 
 # Support And Enclosure Components
 
