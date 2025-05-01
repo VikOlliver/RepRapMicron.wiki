@@ -19,5 +19,9 @@ lorem ipsum mumble
 
 After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in both directions on both the X and Y axes. Ensure that there are no screws protruding that will contact the flexures. If you find one and do not have a suitable shorter screw, put a washer or three under the head of the screw until the screw no longer protrudes into the flexures.
 
+## Microscope Clamp Assembly
+
+The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this is not available, 3D print an octagonal bar 14.6mm wide laid flat on the print bed. This will give maximum strength and print without support.
+
 
 ... erm, working on it.
