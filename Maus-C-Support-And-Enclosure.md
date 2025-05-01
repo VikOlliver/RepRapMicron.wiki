@@ -13,6 +13,11 @@ The 3D printed parts are all on one print sheet (<i>maus_comlementary_plate_B.st
 
 Insert four M3 nuts into the cavities in the X Axis Mount as shown above.
 
+lorem ipsum mumble
+
+## Testing X And Y Axis Driver Movement
+
+After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in both directions on both the X and Y axes. Ensure that there are no screws protruding that will contact the flexures. If you find one and do not have a suitable shorter screw, put a washer or three under the head of the screw until the screw no longer protrudes into the flexures.
 
 
 ... erm, working on it.
