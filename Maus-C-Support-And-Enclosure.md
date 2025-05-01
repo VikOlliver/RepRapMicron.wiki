@@ -19,7 +19,7 @@ Maus C uses customised Metriccano-based parts to create a framework for mounting
 
 ### Inserting Captive Nuts
 
-**ADD IMAGE**
+![image](https://github.com/user-attachments/assets/275b439c-0fa9-4478-b908-2b0b408b4618)
 
 Insert eight M3 nuts into the cavities in the X Axis Mount as shown above.
 
