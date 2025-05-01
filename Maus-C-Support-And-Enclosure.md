@@ -1,7 +1,15 @@
-## X And Y Axis Support
+# ... Erm, still working on this bit
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-Maus C uses customised Metriccano-based parts to create a framework for mounting the X and Y Axis Drivers, and the Microscope Clamp. This assembly is attached to a base board for structural stability that can be made on a laser cutter or manually constructed. A separate framework then connects the Z Axis and probe to the same base board.
+# Support And Enclosure Components
+
+This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z Axis Probe in a rigid structure that also supports two USB microscopes and a base board. Two base boards may optionally be stacked to give a space in which to put the CNC Controller electronics. You will need to have already assembled two plain Axis Drivers and the Z Axis Probe.
+
 </p>
+
+# Assembling X And Y axis Components
+
+## X And Y Axis Support
+Maus C uses customised Metriccano-based parts to create a framework for mounting the X and Y Axis Drivers, and the Microscope Clamps.
 
 ![image](https://github.com/user-attachments/assets/f2fbb440-1cad-42ab-b187-dfaae793ef70)
 
@@ -25,5 +33,7 @@ After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in 
 
 The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this is not available, 3D print an octagonal bar 14.6mm wide laid flat on the print bed. This will give maximum strength and print without support.
 
+# Base Board
 
-... erm, working on it.
+The base board is required for structural stability, both to the XY Flexure Frame and the structure supporting the Z Axis Probe. It can be made on a laser cutter or manually constructed.
+
