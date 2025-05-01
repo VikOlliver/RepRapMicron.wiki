@@ -1,4 +1,5 @@
 # ... Erm, still working on this bit
+
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 # Support And Enclosure Components
 
@@ -6,14 +7,14 @@ This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z 
 
 </p>
 
+![image](https://github.com/user-attachments/assets/f2fbb440-1cad-42ab-b187-dfaae793ef70)
+
+The 3D printed parts are all on one print sheet (<i>maus_comlementary_plate_B.stl)</i>.
+
 # Assembling X And Y axis Components
 
 ## X And Y Axis Support
 Maus C uses customised Metriccano-based parts to create a framework for mounting the X and Y Axis Drivers, and the Microscope Clamps.
-
-![image](https://github.com/user-attachments/assets/f2fbb440-1cad-42ab-b187-dfaae793ef70)
-
-The 3D printed parts are all on one print sheet (<i>maus_comlementary_plate_B.stl)</i>.
 
 ### Inserting Captive Nuts
 
