@@ -35,6 +35,8 @@ After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in 
 
 The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this is not available, 3D print an octagonal bar 14.6mm wide laid flat on the print bed. This will give maximum strength and print without support.
 
+The two poseable clamps are designed to hold USB microscopes with a cylindrical body 30mm-32mm in diameter.
+
 # Base Board
 
 The base board is required for structural stability, both to the XY Flexure Frame and the structure supporting the Z Axis Probe. It can be made on a laser cutter or manually constructed.
