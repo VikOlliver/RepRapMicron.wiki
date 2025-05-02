@@ -44,6 +44,8 @@ _Y Axis Mount secured to the flexure frame_
 
 Turn the assembled frame around so that the Y flexure is pointed towards you. Fit the Y Axis Mount to the left edge of the front of the frame with two M3 x 12mm screws and nuts. These go through the thinner parts of the mount. Note that the Y Axis Mount is positioned one hole down from the top hole in the frame
 
+Take a plain Axis Driver and insert two M3 x 25mm screws into the second holes back from the platform. Use these to secure the Axis Driver to the last holes in the left side of the Y Axis Mount with two M3 nuts. This should anchor the driver and mount to the flexure frame.
+
 lorem ipsum mumble
 
 ## Testing X And Y Axis Driver Movement
