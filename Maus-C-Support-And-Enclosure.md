@@ -58,11 +58,12 @@ _Screws holding X Axis Driver to X Motor Mount_
 
 Turn the assembly around so that the Y flexure is pointing away from you. Take the remaining plain Axis Driver and secure it to the two sets of captive nuts in the ends of the X Axis Mount. Use the same two pairs of holes as per Y axis but with two M3 x 25mm screws in the inner holes, and two M3 x 15 screws in the end holes.
 
-lorem ipsum mumble
-
 ## Testing X And Y Axis Driver Movement
 
 After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in both directions on both the X and Y axes. Ensure that there are no screws protruding that will contact the flexures. If you find one and do not have a suitable shorter screw, put a washer or three under the head of the screw until the screw no longer protrudes into the flexures.
+
+To att ach the axes driver to the axis flexures, angled slotted brackets are used.
+
 
 ## Microscope Clamp Assembly
 
