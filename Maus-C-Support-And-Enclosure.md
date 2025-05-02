@@ -16,6 +16,8 @@ The 3D printed parts are all on one print sheet (<i>maus_complementary_plate_B.s
 ## X And Y Axis Support
 Maus C uses customised Metriccano-based parts to create a framework for mounting the X and Y Axis Drivers, and the Microscope Clamps.
 
+**NOTE:** When attaching parts to the XY Flexure Frame, be very careful not to damage the long, thin, fragile flexures.
+
 ### Inserting Captive Nuts
 
 ![image](https://github.com/user-attachments/assets/275b439c-0fa9-4478-b908-2b0b408b4618)
@@ -27,6 +29,14 @@ Insert eight M3 nuts into the cavities in the X Axis Mount as shown above.
 _Top and Bottom Pole Arm fixed to the X Axis Mount_
 
 Using four M23 x 20mm screws with nuts and washers, loosely fasten the Top Pole Arm and the Bottom Pole Arm to the closed end of the X Axis Mount. The loops on the Pole Arms should face in the opposite direction to the hooked ends of the X Axis Mount. Note that the top and bottom Pole Arms are different. Their position will be adjusted later in construction. If you have larger M3 washers available this will make repositioning easier.
+
+![image](https://github.com/user-attachments/assets/4e42260d-7b1b-4f93-a9b5-a2ac4aa72d17)
+
+_X Axis Mount fitted to the XY Flexure Stage_
+
+Using four M3 x 20mm screws fitted with spring washers and flat washers, and four M3 nuts attach the X Axis Mount to the top of the side of the XY Flexure Stage, on the face with the wires hanging out of it. The clips on the Pole Arms should face away from the Flexure Stage. There should be a gap of a couple of mm between the protrusions on the X Axis Mount and the Flexure frame.
+
+Note that the spring washers are there to space the ends of the screws away from the flexures. You can instead use a thicker stack of ordinary washers.
 
 lorem ipsum mumble
 
