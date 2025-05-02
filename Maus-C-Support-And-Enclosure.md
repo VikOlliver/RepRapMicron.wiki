@@ -7,6 +7,8 @@ This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z 
 
 </p>
 
+![image](https://github.com/user-attachments/assets/7de160f7-df91-4229-b8ad-6da8a580b0ab)
+
 The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
 
 ![image](https://github.com/user-attachments/assets/c6d1a11d-6d03-4325-8f88-47c064b2e97b)
@@ -64,8 +66,13 @@ Turn the assembly around so that the Y flexure is pointing away from you. Take t
 
 After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in both directions on both the X and Y axes. Ensure that there are no screws protruding that will contact the flexures. If you find one and do not have a suitable shorter screw, put a washer or three under the head of the screw until the screw no longer protrudes into the flexures.
 
-To att ach the axes driver to the axis flexures, angled slotted brackets are used.
+## Attaching X and Y Axis Drivers to Drive Flexures
 
+To attach the axes drivers to the drive flexures, angled slotted brackets are used. These allow drivers to be changed while prototyping and still achieve alignment. If you have used a later driver revision, you may need to change the anchor locations but the principle is the same.
+
+Secure an Adjustable Bracket by two slots to the rear of the X Axis Driver's plate such that the single slot overlaps with the slot in the tab on the X Drive Flexure. Use two M3 x 12mm screws and two M3 nuts with M3 washers under the nuts. For now, leave the screws loose enough that the bracket can be repositioned.
+
+Raise the bracket until it touches the axis flexure's tab and is perfectly parallel. The parts should only make light contact. Carefully secure the two screws without altering this alignment. Take an M3 x 15mm screw and put an M3 washer on it insert it into the flexure tab's slot such that it passes through the slot in the Adjustable Bracket. Wind on an M3 nut. Check that the drive flexure is still in a neutral position, and carefully tighten the screw without torquing or shifting the flexure.
 
 ## Microscope Clamp Assembly
 
