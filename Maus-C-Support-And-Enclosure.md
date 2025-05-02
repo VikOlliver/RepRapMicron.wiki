@@ -38,6 +38,12 @@ Using four M3 x 20mm screws fitted with spring washers and flat washers, and fou
 
 Note that the spring washers are there to space the ends of the screws away from the flexures. You can instead use a thicker stack of ordinary washers.
 
+![image](https://github.com/user-attachments/assets/a41d3bbc-485a-4eb7-a23e-2e63ff5d5abe)
+
+_Y Axis Mount secured to the flexure frame_
+
+Turn the assembled frame around so that the Y flexure is pointed towards you. Fit the Y Axis Mount to the left edge of the front of the frame with two M3 x 12mm screws and nuts. These go through the thinner parts of the mount. Note that the Y Axis Mount is positioned one hole down from the top hole in the frame
+
 lorem ipsum mumble
 
 ## Testing X And Y Axis Driver Movement
