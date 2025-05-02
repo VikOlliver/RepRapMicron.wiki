@@ -9,7 +9,11 @@ This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z 
 
 ![image](https://github.com/user-attachments/assets/d4c77a38-99b1-4222-a36e-528077614eb6)
 
-The 3D printed parts are all on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
+The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
+
+![image](https://github.com/user-attachments/assets/c6d1a11d-6d03-4325-8f88-47c064b2e97b)
+
+You will also need these Slotted Brackets from Plate A.
 
 # Assembling X And Y axis Components
 
