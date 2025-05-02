@@ -13,7 +13,7 @@ The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate
 
 ![image](https://github.com/user-attachments/assets/c6d1a11d-6d03-4325-8f88-47c064b2e97b)
 
-You will also need these Slotted Brackets from Plate A.
+You will also need these Adjustable Brackets from Plate A.
 
 # Assembling X And Y axis Components
 
