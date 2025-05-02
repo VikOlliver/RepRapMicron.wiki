@@ -52,7 +52,7 @@ We do the Y first because nut access is a bit tricky. Take a plain Axis Driver a
 
 Further secure the Axis Driver to the Y Motor Mount with two M3 x 20mm screws and two nuts through the adjacent holes.
 
-![image](https://github.com/user-attachments/assets/0b98a029-e6a5-4054-b359-fb5d571af468)
+![image](https://github.com/user-attachments/assets/bca1c97e-0697-4c97-80cf-22e600378366)
 
 _Screws holding X Axis Driver to X Motor Mount_
 
