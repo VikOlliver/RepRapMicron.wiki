@@ -6,7 +6,6 @@
 This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z Axis Probe in a rigid structure that also supports two USB microscopes and a base board. Two base boards may optionally be stacked to give a space in which to put the CNC Controller electronics. You will need to have already assembled two plain Axis Drivers and the Z Axis Probe.
 
 </p>
-![image](https://github.com/user-attachments/assets/4d191e7f-0a9b-4f01-a95d-4d1d555a3a4d)
 
 The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
 
