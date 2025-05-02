@@ -38,7 +38,7 @@ Using four M3 x 20mm screws fitted with spring washers and flat washers, and fou
 
 Note that the spring washers are there to space the ends of the screws away from the flexures. You can instead use a thicker stack of ordinary washers.
 
-![image](https://github.com/user-attachments/assets/a41d3bbc-485a-4eb7-a23e-2e63ff5d5abe)
+![image](https://github.com/user-attachments/assets/69ffd31c-3079-45e0-8577-14e13bb41489)
 
 _Y Axis Mount secured to the flexure frame_
 
