@@ -68,6 +68,8 @@ After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in 
 
 ## Attaching X and Y Axis Drivers to Drive Flexures
 
+**IMPORTANT:** First make sure the X and Y Axis Drivers are set so that the Drive Screw Holder is in the middle of the Drive Screw
+
 To attach the axes drivers to the drive flexures, angled slotted brackets are used. These allow drivers to be changed while prototyping and still achieve alignment. If you have used a later driver revision, you may need to change the anchor locations but the principle is the same.
 
 ![image](https://github.com/user-attachments/assets/d0482053-9122-4ff4-a574-42154d127187)
@@ -76,7 +78,23 @@ _Connecting the X Axis Driver to the X Drive Flexure_
 
 Secure an Adjustable Bracket by two slots to the rear of the X Axis Driver's plate such that the single slot overlaps with the slot in the tab on the X Drive Flexure. Use two M3 x 12mm screws and two M3 nuts with M3 washers under the nuts. For now, leave the screws loose enough that the bracket can be repositioned.
 
-Raise the bracket until it touches the axis flexure's tab and is perfectly parallel. The parts should only make light contact. Carefully secure the two screws without altering this alignment. Take an M3 x 15mm screw and put an M3 washer on it insert it into the flexure tab's slot such that it passes through the slot in the Adjustable Bracket. Wind on an M3 nut. Check that the drive flexure is still in a neutral position, and carefully tighten the screw without torquing or shifting the flexure.
+Raise the bracket until it touches the axis flexure's tab and is perfectly parallel. The parts should only make light contact. Carefully secure the two screws without altering this alignment (it helps to first fasten one screw a little bit, then the other, and alternate until they seem sufficiently tight).
+
+Take an M3 x 15mm screw and put an M3 washer on it insert it into the flexure tab's slot such that it passes through the slot in the Adjustable Bracket. Wind on an M3 nut. Check that the drive flexure is still in a neutral position, and carefully tighten the screw without torquing or shifting the flexure. It helps to pull down slightly on the nut as you tighten the screw.
+
+![image](https://github.com/user-attachments/assets/1051023a-4b6b-424f-b347-8323048f628c)
+
+_Connecting the Y Axis Driver to the Y Drive Flexure_
+
+Connecting the Y Axis Driver to the Y flexure is similar, except that the Adjustable Bracket is mounted on the inside of the driver's plate and points the other way. Again, lightly fasten the bracket to the plate with two M3 x 12mm screws and M3 nuts, with a washer under each nut.
+
+However, the Y axis illustrates an issue to look out for: If the flexure tab is bolted directly to the bracket, the flexure will rub on the top of the bracket and this will cause errors in movement. Therefore, put an M3 washer between the tab and the bracket before aligning them. Then fasten them all with an M3 x 15 screw with a washer under the head and M3 nut.
+
+From this point on, do not attempt to move the stage around by hand or you may damage one (possibly all) of the flexures.
+
+## Mounting The Axis Driver With Z Probe
+
+???
 
 ## Microscope Clamp Assembly
 
