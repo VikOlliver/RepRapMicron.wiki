@@ -94,7 +94,13 @@ From this point on, do not attempt to move the stage around by hand or you may d
 
 ## Mounting The Axis Driver With Z Probe
 
-???
+The Z axis support structure is admittedly a little flimsy and will definitely be improved in later versions. It is up to the job, however, and has been documented as-built.
+
+### Inserting Captive Nuts
+
+Take three M3 nuts and insert one into a nut cavity at one end of each of the three 10-hole Metriccano Square Strips. These ends will be uppermost, and will attach to the Z Axis Driver.
+
+... and I'll continue writing after I've been fed.
 
 ## Microscope Clamp Assembly
 
