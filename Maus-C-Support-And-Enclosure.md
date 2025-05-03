@@ -70,6 +70,10 @@ After attaching the X and Y Axis Drivers, move the Stage around manually 8mm in 
 
 To attach the axes drivers to the drive flexures, angled slotted brackets are used. These allow drivers to be changed while prototyping and still achieve alignment. If you have used a later driver revision, you may need to change the anchor locations but the principle is the same.
 
+![image](https://github.com/user-attachments/assets/d0482053-9122-4ff4-a574-42154d127187)
+
+_Connecting the X Axis Driver to the X Drive Flexure_
+
 Secure an Adjustable Bracket by two slots to the rear of the X Axis Driver's plate such that the single slot overlaps with the slot in the tab on the X Drive Flexure. Use two M3 x 12mm screws and two M3 nuts with M3 washers under the nuts. For now, leave the screws loose enough that the bracket can be repositioned.
 
 Raise the bracket until it touches the axis flexure's tab and is perfectly parallel. The parts should only make light contact. Carefully secure the two screws without altering this alignment. Take an M3 x 15mm screw and put an M3 washer on it insert it into the flexure tab's slot such that it passes through the slot in the Adjustable Bracket. Wind on an M3 nut. Check that the drive flexure is still in a neutral position, and carefully tighten the screw without torquing or shifting the flexure.
