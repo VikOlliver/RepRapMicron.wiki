@@ -1,7 +1,5 @@
-# ... Erm, still working on this bit
-
-<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 # Support And Enclosure Components
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z Axis Probe in a rigid structure that also supports two USB microscopes and a base board. Two base boards may optionally be stacked to give a space in which to put the CNC Controller electronics. You will need to have already assembled two plain Axis Drivers and the Z Axis Probe.
 
@@ -144,7 +142,7 @@ The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this
 
 16mm is a common size of pole for USB microscope stands. If your microscope already comes with a convenient adjustable mount that fits the pole, you can use its pole and mount. The Pole Arms may be adjusted to suit different lengths of mount.
 
-Maus C requires two poseable clamp assemblies, each holding a USB microscope with a cylindrical body 30mm-32mm in diameter.
+Maus C requires two poseable clamp assemblies, each holding a USB microscope. Two different clamp sizes are provided to hold microscopes with  with a cylindrical body 30mm-32mm and 32-37mm in diameter.
 
 ### Insert Captive Nuts
 
