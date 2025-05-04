@@ -9,14 +9,14 @@ This section covers the construction of the Maus C, a μRepRap 3D printer design
 # Constructing A Maus C Printer
 Click the links below for construction details on the major components of the system. Please read the [general construction notes](##General-Notes-On-Assembly), [tools required](##Required-Tools), and [3D printing notes](##3D-Printed-Components) below before starting:
 
-* [Optics](##Optics)
-* [CNC Control System](##-CNC-Control-System)
+* [Optics](#Optics)
+* [CNC Control System](#CNC-Control-System)
 * [[Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[XY Flexure Table and Stage|Maus-XY-Flexure-Table-Construction]]
 * [[Probe Z Axis|Probe-Z-Axis-Construction]]
 * [[Support And Enclosure|Maus-C-Support-And-Enclosure]]
-* [Consumables (probe tips and slides)](##Consumables)
-* [Metriccano parts](##Metriccano)
+* [Consumables (probe tips and slides)](#Consumables)
+* [Metriccano parts](#Metriccano)
 
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One should ideally have at least 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
