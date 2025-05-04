@@ -124,7 +124,9 @@ _Attaching side of Z Tower to the Y Motor Mount_
 
 With two more M3 x 20mm screws, secure the twisted pillar of the Z Tower to the captive nuts in the Y Motor Mount.
 
-... and I'll continue writing after I've been fed.
+The Z Axis Probe assembly can now be secured to the top of the Z Tower with four M3 x 15mm screws, driven into the captive nuts on the tops of its pillars.
+
+... and I'll continue writing in the morning.
 
 ## Microscope Clamp Assembly
 
