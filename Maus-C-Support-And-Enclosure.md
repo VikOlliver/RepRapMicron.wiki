@@ -142,6 +142,8 @@ As the motor here is quite large and would otherwise collide with the base of th
 
 The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this is not available, 3D print an octagonal bar 14.6mm wide laid flat on the print bed. This will give maximum strength and print without support.
 
+16mm is a common size of pole for USB microscope stands. If your microscope already comes with a convenient adjustable mount that fits the pole, you can use its pole and mount. The Pole Arms may be adjusted to suit different lengths of mount.
+
 Maus C requires two poseable clamp assemblies, each holding a USB microscope with a cylindrical body 30mm-32mm in diameter.
 
 ### Insert Captive Nuts
@@ -168,9 +170,28 @@ Take four M3 washers and put one on the shaft of each Thumbscrew to prevent them
 
 Take the longest Thumbscrew and use it to secure the hinge to the segment with the smallest split clamp as shown above.
 
+![image](https://github.com/user-attachments/assets/209cf240-f6bb-47f8-aa3c-02f52d023931)
 
+_Split clamp fitted with Thumbscrew_
+
+Fit a Thumbscrew to the small split clamp. This does not need to exert very much force to be clamped - do not over-tighten.
+
+![image](https://github.com/user-attachments/assets/e2f1f8c9-cfeb-4001-8a3b-f165b8cc7cc3)
+
+_Microscope Clamp fitted to the Hinge_
+
+Attach the Microscope Clamp to the Hinge using the captive screw in the Microscope Clamp's shaft.
+
+Fit a Thumbscrew to the captive nut in the split end of the Microscope Clamp. This should allow the clamping of most cylindrical USB microscopes with a barrel of 32-30mm. For other sizes, pass the value of the microscope radius to microscope_clamp() in maus_complementary.scad .
+
+Repeat the process for the second Clamp Arm.
+
+Take the 16mm diameter pole and insert it into the Pole Arms mounted to the Flexure Frame. The position of these may be adjusted depending on the size and focal length of the microscopes used, but they should secure the pole vertically. When you are satisfied with their position, tighten the four screws on the Pole Arms into their captive nuts.
+
+Slacken the Thumbscrews on the small split clamps and push the two Clamp Arms onto the pole. The microscopes can now be fitted and posed. By rotating the pole, both microscopes can be moved clear of the stage simultaneously for easy access.
 
 # Base Board
 
-The base board is required for structural stability, both to the XY Flexure Frame and the structure supporting the Z Axis Probe. It can be made on a laser cutter or manually constructed.
+The Base Board is required for structural stability, both to the XY Flexure Frame and the Z Tower. It can be made on a laser cutter, cut from a section of 10mm pitch perforated board, or manually constructed. Using M3 screws to suit the thickness of the board and nuts, secure two locations on the Z Tower, and two locations on each side of the Flexure Frame to the Base Boad.
 
+Mechanical assembly of the μRepRap is now complete. It now needs to be calibrated and tested.
