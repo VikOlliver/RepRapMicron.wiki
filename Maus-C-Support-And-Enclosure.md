@@ -124,6 +124,16 @@ Each clamp assembly requires four Thumbwheels. Three of these are made with M3 x
 
 Assemble the Thumbwheel by inserting the screw so that the screw head is in the octagonal cavity. Tighten an M3 nut on the other side.
 
+### Connect Clamp Arm Segments
+
+Take four M3 washers and put one on the shaft of each Thumbscrew to prevent them from digging into the plastic when tightened. Larger washers are better for this purpose, but not essential.
+
+![image](https://github.com/user-attachments/assets/d39fc177-b808-4416-953c-d5e188ee5c7a)
+
+Take the longest Thumbscrew and use it to secure the hinge to the segment with the smallest split clamp as shown above.
+
+
+
 # Base Board
 
 The base board is required for structural stability, both to the XY Flexure Frame and the structure supporting the Z Axis Probe. It can be made on a laser cutter or manually constructed.
