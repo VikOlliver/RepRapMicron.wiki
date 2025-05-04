@@ -106,7 +106,23 @@ Take three M3 nuts and insert one into a nut cavity at one end of each of the th
 
 The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this is not available, 3D print an octagonal bar 14.6mm wide laid flat on the print bed. This will give maximum strength and print without support.
 
-The two poseable clamps are designed to hold USB microscopes with a cylindrical body 30mm-32mm in diameter.
+Maus C requires two poseable clamp assemblies, each holding a USB microscope with a cylindrical body 30mm-32mm in diameter.
+
+### Insert Captive Nuts
+
+![image](https://github.com/user-attachments/assets/12db2c9e-2869-4ec6-a9e1-475622c47999)
+
+Insert four M3 nuts into the set of parts for each Microscope Clamp as shown in the image above.
+
+### Assemble Thumbwheels
+
+![image](https://github.com/user-attachments/assets/c9cbb84f-e1ef-40c8-859f-a03de84df998)
+
+_Assembled Thumbwheels showing alternative double-stacked method for M3 x 30mm screws_
+
+Each clamp assembly requires four Thumbwheels. Three of these are made with M3 x 20mm screw, and one with an M3 x 25mm screw. As M3 x 25 are not common, you can use an M3 x 30 and stack two Thumbwheels on the same shaft to effectively shorten the screw (there are spares on the print sheets).
+
+Assemble the Thumbwheel by inserting the screw so that the screw head is in the octagonal cavity. Tighten an M3 nut on the other side.
 
 # Base Board
 
