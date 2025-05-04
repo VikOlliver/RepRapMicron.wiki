@@ -13,7 +13,11 @@ The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate
 
 ![image](https://github.com/user-attachments/assets/9240443c-ce86-478a-ac14-8e6b1be7e423)
 
-You will also need these Adjustable Brackets from Plate A.
+You will also need these Adjustable Brackets from Plate A,
+
+![image](https://github.com/user-attachments/assets/6727cb06-1ca9-4f6c-ae18-d48eb3de1b48)
+
+and the Z Tower from maus_z_tower.stl.
 
 # Assembling X And Y axis Components
 
@@ -100,11 +104,25 @@ From this point on, do not attempt to move the stage around by hand or you may d
 
 ## Mounting The Axis Driver With Z Probe
 
-The Z axis support structure is admittedly a little flimsy and will definitely be improved in later versions. It is up to the job, however, and has been documented as-built.
+The Z axis support structure, while reasonably sturdy, requires the Base Board to be fitted for full stability, so don't panic if it feels a bit wobbly.
 
 ### Inserting Captive Nuts
 
-Take three M3 nuts and insert one into a nut cavity at one end of each of the three 10-hole Metriccano Square Strips. These ends will be uppermost, and will attach to the Z Axis Driver.
+![image](https://github.com/user-attachments/assets/bf4a0843-69e0-4371-8736-32698560ae5f)
+
+Take four M3 nuts and insert them into the nut slots in the sides of the four pillars on the Z Tower as shown above.
+
+![image](https://github.com/user-attachments/assets/08172f61-16a4-4596-bcaa-013275b41a52)
+
+_Screw cavity hidden underneath the Z Tower_
+
+Secure the base of the Z Tower to the lower corner of the Y Motor Mount with an M3 x 20mm screw through the hole in the bottom of its base plate.
+
+![image](https://github.com/user-attachments/assets/3e99be84-c7b6-4cb9-819d-7dcbedcfc607)
+
+_Attaching side of Z Tower to the Y Motor Mount_
+
+With two more M3 x 20mm screws, secure the twisted pillar of the Z Tower to the captive nuts in the Y Motor Mount.
 
 ... and I'll continue writing after I've been fed.
 
