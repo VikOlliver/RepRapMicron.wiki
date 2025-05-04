@@ -102,7 +102,7 @@ However, the Y axis illustrates an issue to look out for: If the flexure tab is 
 
 From this point on, do not attempt to move the stage around by hand or you may damage one (possibly all) of the flexures.
 
-## Mounting The Axis Driver With Z Probe
+## Mounting The Z Axis Probe Driver 
 
 The Z axis support structure, while reasonably sturdy, requires the Base Board to be fitted for full stability, so don't panic if it feels a bit wobbly.
 
@@ -124,7 +124,17 @@ _Attaching side of Z Tower to the Y Motor Mount_
 
 With two more M3 x 20mm screws, secure the twisted pillar of the Z Tower to the captive nuts in the Y Motor Mount.
 
+![image](https://github.com/user-attachments/assets/023b5a36-45ec-4c86-ad4d-1e7d47dd3805)
+
+_ Securing Z Axis Probe Driver to Z Tower_
+
 The Z Axis Probe assembly can now be secured to the top of the Z Tower with four M3 x 15mm screws, driven into the captive nuts on the tops of its pillars.
+
+![image](https://github.com/user-attachments/assets/30328e7a-a013-4bb0-8fa6-a2998ccb2967)
+
+_Spacers used on Z Tower due to particularly large body of this NEMA17_
+
+As the motor here is quite large and would otherwise collide with the base of the Z Motor Tower, 3-hole Metriccano Strips are being used as spacers between the probe assembly and tower, secured with 20mm screws.
 
 ... and I'll continue writing in the morning.
 
