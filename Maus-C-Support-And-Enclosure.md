@@ -28,6 +28,10 @@ Maus C uses customised Metriccano-based parts to create a framework for mounting
 
 Insert eight M3 nuts into the cavities in the X Axis Mount as shown above.
 
+![image](https://github.com/user-attachments/assets/31a0b2ad-7476-4594-9b92-ebd3a7c1955a)
+
+Insert two M3 nuts into the hexagonal recesses in the Y Motor Mount as shown above.
+
 ![image](https://github.com/user-attachments/assets/a8166288-4e59-4775-96d8-5244ee733830)
 
 _Top and Bottom Pole Arm fixed to the X Axis Mount_
