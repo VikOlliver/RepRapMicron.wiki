@@ -5,7 +5,7 @@ This section describes how to connect the Axis Drivers, XY Flexure Stage, and Z 
 
 </p>
 
-![image](https://github.com/user-attachments/assets/7de160f7-df91-4229-b8ad-6da8a580b0ab)
+![image](https://github.com/user-attachments/assets/3f19fe38-baa7-49e7-8f77-33c4debd422f)
 
 The most of 3D printed parts are on one print sheet (<i>maus_complementary_plate_B.stl)</i>.
 
