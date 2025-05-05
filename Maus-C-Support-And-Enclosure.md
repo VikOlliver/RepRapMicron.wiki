@@ -142,7 +142,7 @@ The microscopes are attached to a 220mm length of pipe 16mm in diameter. If this
 
 16mm is a common size of pole for USB microscope stands. If your microscope already comes with a convenient adjustable mount that fits the pole, you can use its pole and mount. The Pole Arms may be adjusted to suit different lengths of mount.
 
-Maus C requires two poseable clamp assemblies, each holding a USB microscope. Two different clamp sizes are provided to hold microscopes with  with a cylindrical body 30mm-32mm and 32-37mm in diameter.
+Maus C requires two poseable clamp assemblies, each holding a USB microscope. Two different clamp sizes are provided to hold microscopes with  with a cylindrical body 30mm-32mm and 32-34mm in diameter.
 
 ### Insert Captive Nuts
 
