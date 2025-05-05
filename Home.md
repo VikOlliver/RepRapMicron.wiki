@@ -4,7 +4,7 @@ The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millime
 
 <p>
 
-The current prototype "Maus C" is achieving approximately 5μm positioning over a 4mm square.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer).
+The current prototype "Maus C" is achieving approximately 5μm positioning over a 4mm square.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
 
 <br clear=all>
 
