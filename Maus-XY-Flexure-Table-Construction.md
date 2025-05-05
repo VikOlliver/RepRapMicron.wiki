@@ -1,6 +1,14 @@
-<img src="https://github.com/user-attachments/assets/e870bc23-decf-4f84-8399-41ac1d7026a1" align="right">
+# Overview
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-The 3D printed parts for the Maus XY Table are all on one 3D print sheet (<i>maus_complementary_plate_A.stl</i>), though there are some slotted brackets on the sheet that will be used later. The mechanism's essentials are four pairs of rectangular complementary flexures, and a stack of perforated plates which form the Stage on which micron-scale parts are eventually printed. Two long, thin flexures are attached to this Stage, and these will connect the Stage to the Axis Drivers during final assembly.
+The Maus V0.03 XY Flexure Table is a 3D printable stage that can move freely by up to 8mm in the X and Y axes without moving significantly - even on the micron scale - in the Z axis. The mechanism's essentials are four pairs of rectangular complementary flexures, and a stack of perforated plates which form the Stage on which micron-scale parts are eventually printed. Two long, thin flexures are attached to this Stage, and these will connect the Stage to the Axis Drivers during final assembly.
+
+<br clear="all">
+
+![image](https://github.com/user-attachments/assets/e870bc23-decf-4f84-8399-41ac1d7026a1)
+![image](https://github.com/user-attachments/assets/3633cd27-f657-4956-a65d-887b73886a1b)
+
+The 3D printed parts for the Maus XY Table are all on one 3D print sheet (<i>maus_complementary_plate_A.stl</i>), though there are some slotted brackets on the sheet that will be used later.
 
 ### Component Choices
 The Stage holds a UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what do to, feel free to improvise) . Choose one that can have the LEDs cut off individually - some have a minimum cut size and are not suitable.
