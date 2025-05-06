@@ -1,6 +1,11 @@
 ## Axis Driver
-<img src="https://github.com/user-attachments/assets/63a26217-31fe-4bf6-8fd3-7c104693b2df" align="right">
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 The 3D printed parts for an Axis Driver are all on one 3D print sheet (<i>maus_axis_driver.stl</i>). The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
+
+<br clear="all">
+
+![image](https://github.com/user-attachments/assets/63a26217-31fe-4bf6-8fd3-7c104693b2df)
+![image](https://github.com/user-attachments/assets/26641f5b-52e5-4f63-9146-19fdaaca2a42)
 
 ### Part Preparation
 Two fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
