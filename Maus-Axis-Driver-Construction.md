@@ -76,9 +76,9 @@ Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top 
 
 ![image](https://github.com/user-attachments/assets/3ce2aeb6-5ebf-491d-95c1-48d9a575a34a)
 
-_Checking initial Drive Screw and Flexure Coupling alignment_
+_Checking initial Drive Screw and Flexure Coupling alignment (Note: nut should fit inside coupling)_
 
-Press the Drive Screw securely into the hexagonal hole in the top of the Flexure Coupling, while avoiding impaling yourself on the Limit Switch wires. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
+Press the Drive Screw vertically into the hexagonal hole in the top of the Flexure Coupling so that it does not wobble, while avoiding impaling yourself on the Limit Switch wires. Most of the nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, even when its position is corrected, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
 
 Remove the Drive Screw and screw it into the Drive Nut Holder until 16mm of thread remains between the Drive Nut Holder and the head of the Drive Screw. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet, barely pushing the Drive Nut Holder up. When you rotate the Flexure Coupling back and forth by half a turn, the downward pressure should be only just sufficient to keep the Drive Screw locked inside the Flexure Coupling.
 
