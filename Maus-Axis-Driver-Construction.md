@@ -1,6 +1,6 @@
 ## Axis Driver
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The 3D printed parts for an Axis Driver are all on one 3D print sheet (<i>maus_axis_driver.stl</i>). The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
+The 3D printed parts for an Axis Driver are on two 3D print sheet (<i>maus_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
 
 <br clear="all">
 
@@ -33,6 +33,8 @@ Take the limit switch wires you will be using on the CNC Controller for this axi
 _Fitting Flexure Coupling to NEMA17 - note coupling is held by static face of the clamp_
 
 Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from squeezing with a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
+
+Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It may be necessary to push down on one side or the other to achieve this if the initial fitting was not perfectly square on.
 
 <img src="https://github.com/user-attachments/assets/82e4a894-1a60-4880-ba5f-a0a7a5ceec57" width="400">
 
@@ -76,7 +78,7 @@ Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top 
 
 _Checking initial Drive Screw and Flexure Coupling alignment_
 
-Press the Drive Screw firmly into the hexagonal hole in the top of the Flexure Coupling, while avoiding impaling yourself on the Limit Switch wires. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
+Press the Drive Screw securely into the hexagonal hole in the top of the Flexure Coupling, while avoiding impaling yourself on the Limit Switch wires. Only a small part of its nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
 
 Remove the Drive Screw and screw it into the Drive Nut Holder until 16mm of thread remains between the Drive Nut Holder and the head of the Drive Screw. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet, barely pushing the Drive Nut Holder up. When you rotate the Flexure Coupling back and forth by half a turn, the downward pressure should be only just sufficient to keep the Drive Screw locked inside the Flexure Coupling.
 
