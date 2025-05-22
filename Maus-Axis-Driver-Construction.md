@@ -104,7 +104,7 @@ Place five loom bands on each side of the bearing block. Re-attach the Bearing B
 
 Working from the centre bands, hook the bands under the hooks on the side of the Drive Nut Holder alternating left and right to reduce sideways stress. Use blunt tweezers or a dental tool for this, as a sharp object will damage the bands. This completes the Axis Driver assembly process.
  
-![image](https://github.com/user-attachments/assets/d210722e-4a14-4b74-a196-4c9045a31e8f)
+![image](https://github.com/user-attachments/assets/4a4a9ecf-7615-420c-a620-5ce5c138c442)
 
 _Completed Axis Driver_
 
