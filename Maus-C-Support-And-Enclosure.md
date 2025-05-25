@@ -190,6 +190,12 @@ Slacken the Thumbscrews on the small split clamps and push the two Clamp Arms on
 
 # Base Board
 
-The Base Board is required for structural stability, both to the XY Flexure Frame and the Z Tower. It can be made on a laser cutter, cut from a section of 10mm pitch perforated board, or manually constructed. Using M3 screws to suit the thickness of the board and nuts, secure two locations on the Z Tower, and two locations on each side of the Flexure Frame to the Base Boad.
+![image](https://github.com/user-attachments/assets/2cee8cc0-6c0d-429b-ae66-5f0605bd1930)
+
+_Two Baseboards stacked with mounts_
+
+The Base Board is required for structural stability, both to the XY Flexure Frame and the Z Tower. It can be made on a laser cutter, cut from a section of 10mm pitch perforated board, or manually constructed. Using M3 screws to suit the thickness of the board and nuts (typically 20mm), secure two locations on the Z Tower, and two locations on each side of the Flexure Frame to the Base Board. Shown here one Baseboard is made from acrylic allowing a view into the circuitry below, and the lower one is made from cheaper MDF.
+
+Optionally, two Baseboads can be used as pictured above, separated with four sets of Baseboard Mounts from _maus_baseboard_mounts.stl_ . Each end of the pillars holds three M3 nuts captive. These hold the top Baseboard, and feet are provided for the lower Baseboad to prevent screw heads from scratching the bench.
 
 Mechanical assembly of the μRepRap is now complete. It now needs to be calibrated and tested.
