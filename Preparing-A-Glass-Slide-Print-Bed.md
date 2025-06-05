@@ -1,4 +1,4 @@
-# Overview
+# Overview <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 The RepRapMicron currently works by depositing dots of UV resin approximately 10μm-20μm diameter on a prepared glass microscope slide using a very fine probe. The reservoir for the resin is a piece of carefully folded aluminium foil stuck to one end of the slide. This also serves as a ground contact for calibrating the height of the probe before printing.
 
