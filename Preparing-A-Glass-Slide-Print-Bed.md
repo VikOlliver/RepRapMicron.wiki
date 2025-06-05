@@ -21,7 +21,7 @@ You might as well make a few in one go so you will need:
 
 # Procedure
 
-First, wash and dry your hands (or wear gloves, your call). Start by tearing or cutting a strip of aluminium foil as wide as your slide. I do this by placing a slide on top of the foil and tearing along the square edge of the glass. If you can't manage that, use scissors.
+First, wash and dry your hands (or wear gloves, your call) as all materials must be kept clean and grease-free. Start by tearing or cutting a strip of aluminium foil as wide as your slide. I do this by placing a slide on top of the foil and tearing along the square edge of the glass. If you can't manage that, use scissors.
 
 ![image](https://github.com/user-attachments/assets/a1b0324e-58fd-49e4-9b56-2cb0cef90b8b)
 
