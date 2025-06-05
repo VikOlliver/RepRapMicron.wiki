@@ -1,25 +1,25 @@
-* Overview
+# Overview
 
 The RepRapMicron currently works by depositing dots of UV resin approximately 10μm-20μm diameter on a prepared glass microscope slide using a very fine probe. The reservoir for the resin is a piece of carefully folded aluminium foil stuck to one end of the slide. This also serves as a ground contact for calibrating the height of the probe before printing.
 
-* Materials
+# Materials
 
 ![image](https://github.com/user-attachments/assets/2348c2f0-e01a-485b-8e3e-06481056697c)
 
 You might as well make a few in one go so you will need:
 
-    Clean glass microscope slides
-    Aluminium cooking foil
-    3D UV Printer resin (I have clear standard eSun)
-    Metal probe or wire
-    Cotton swabs
-    Jar lid with smooth corners
-    Sheet of printer paper (not shown)
-    UV Light to cure resin in some kind of stand
-    Tissues to clean any mess
-    Scissors, depending on how well you can tear foil
+*    Clean glass microscope slides
+*    Aluminium cooking foil
+*    3D UV Printer resin (I have clear standard eSun)
+*    Metal probe or wire
+*    Cotton swabs
+*    Jar lid with smooth corners
+*    Sheet of printer paper (not shown)
+*    UV Light to cure resin in some kind of stand
+*    Tissues to clean any mess
+*    Scissors, depending on how well you can tear foil
 
-* Procedure
+# Procedure
 
 First, wash and dry your hands (or wear gloves, your call). Start by tearing or cutting a strip of aluminium foil as wide as your slide. I do this by placing a slide on top of the foil and tearing along the square edge of the glass. If you can't manage that, use scissors.
 
@@ -71,6 +71,6 @@ Finally, cure the resin by placing the slide over a UV lamp, illuminating the re
 
 Store the finished slides in a clean protective container. Should last indefinitely.
 
-* Use
+# Use
 
 In use a tiny droplet of resin is placed on the foil away from the folded edge, and then carefully smeared towards it until the resin just contacts the edge. This ensures that a very thin layer of resin is presented to the probe, and prevents the resin from flooding the slide.
