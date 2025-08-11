@@ -44,7 +44,7 @@ In addition there is the practical aspect that humans are unable to directly man
 * Conduct micron scale maintenance tasks
 * Operate and interface with items
 
-## Optics
+# Optics
 
 While conventional optics are readily available to allow humans to initiate and inspect the fabrication processes, it is likely that some customisation of the optics will be desirable.
 
