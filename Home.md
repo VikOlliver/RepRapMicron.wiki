@@ -44,4 +44,34 @@ In addition there is the practical aspect that humans are unable to directly man
 * Conduct micron scale maintenance tasks
 * Operate and interface with items
 
+## Optics
+
 While conventional optics are readily available to allow humans to initiate and inspect the fabrication processes, it is likely that some customisation of the optics will be desirable.
+
+For the moment USB microscopes are sufficient to observe the initial Z probe height during setup, and the XY positioning of the probe when commencing a print. A 2Mpixel microscope will suffice for the Z axis, but a minimum of 8Mpixels is recommended for the XY. Additionally a conventional bench microscope of 100x to 200x will be needed to examine the output.
+
+# 3-Axis Control
+
+The axes are driven by 400-step NEMA17 stepper motors. The driving hardware and firmware is left to user preference, though existimg developments assume interactive control using GCODE on a serial connection. Arduino GRBL is adequate.
+
+# Probe Print Head
+
+The probe is used as a Z touch sensor, engraving tool, and deposition head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently robust to use subtractively on resist-covered surfaces such as Sharpie marker on a glass slide..
+
+For fine deposition an electrochemically etched wire point is recommended. Instructions for fabrication with minimal equipment are in the Probe documentation.
+
+# Building Materials
+
+Additive fabrication is currently implemented by transferring minute quantities of UV printer resin with the probe. The reservoir is a smeared layer of resin. The probe accepts this resin by capillary action. When depositing, capillary action forms relatively consistent droplets. The number of consecutively deposited droplets and their consistency depend on the qualities of the resin and probe, but 15μm droplets are achievable.
+
+Other resins and ionic gels may also be used. A UV LED in the print bed operated by the hardware controller sets the resin.
+
+Other substances may be tranferred. They key limitation is that their solvent should not evaporate during deposition.
+
+Materials that readily adhere to the resin (which may be partially cured first) such as gold leaf may be added.
+
+# Summary
+
+The current μRepRap 3D printer is intended to provide a platform for further hardware and software development on the micron scale.
+
+It is hoped that μRepRap may be used to eventually construct useful devices in its own right, and an ecosystem of fabrication utilities that operate on a yet smaller scale.
