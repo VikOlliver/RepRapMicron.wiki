@@ -3,6 +3,8 @@
 
 The Maus V0.03 XY Flexure Table is a 3D printable stage that can move freely by up to 8mm in the X and Y axes without moving significantly - even on the micron scale - in the Z axis. The mechanism's essentials are four pairs of rectangular complementary flexures, and a stack of perforated plates which form the Stage on which micron-scale parts are eventually printed. Two long, thin flexures are attached to this Stage, and these will connect the Stage to the Axis Drivers during final assembly.
 
+**Note:** The XY Flexure Table flexures have been [[redesigned in V0.04|V0.04-Upgrades]] and their use is highly recommended. 
+
 <br clear="all">
 
 ![image](https://github.com/user-attachments/assets/e870bc23-decf-4f84-8399-41ac1d7026a1)
