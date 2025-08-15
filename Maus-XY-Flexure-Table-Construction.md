@@ -64,7 +64,7 @@ Cut a flat strip of PET from a soda bottle approximately 9mm wide with scissors.
 
 #### Captive Nuts
 
-** Note: ** There is an upgrade for this section. [[Details here.|V0.04-Upgrades]]
+**Note:** There is an upgrade for this section. [[Details here.|V0.04-Upgrades]]
 
 ![image](https://github.com/user-attachments/assets/0b4a25c6-7583-4347-ba5c-af37788d3e3f)
 
