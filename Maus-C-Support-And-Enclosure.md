@@ -124,7 +124,7 @@ With two more M3 x 20mm screws, secure the twisted pillar of the Z Tower to the 
 
 ![image](https://github.com/user-attachments/assets/023b5a36-45ec-4c86-ad4d-1e7d47dd3805)
 
-_ Securing Z Axis Probe Driver to Z Tower_
+_Securing Z Axis Probe Driver to Z Tower_
 
 The Z Axis Probe assembly can now be secured to the top of the Z Tower with four M3 x 15mm screws, driven into the captive nuts on the tops of its pillars.
 
@@ -133,6 +133,8 @@ The Z Axis Probe assembly can now be secured to the top of the Z Tower with four
 _Spacers used on Z Tower due to particularly large body of this NEMA17_
 
 As the motor here is quite large and would otherwise collide with the base of the Z Motor Tower, 3-hole Metriccano Strips are being used as spacers between the probe assembly and tower, secured with 20mm screws.
+
+**Note:** V0.04 no longer needs these spacers.
 
 ... and I'll continue writing in the morning.
 
