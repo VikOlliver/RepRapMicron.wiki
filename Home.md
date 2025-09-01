@@ -15,6 +15,8 @@ _A finished Maus 'C' V0.02 μRepRap. V0.03 is similar, image to follow._
 # Overview
 Microelectronics and Micro-electromechanical Systems (MEMS) are essential components of most of the electronic wizardry we use in our everyday lives, whether we realise it or not. In the way that RepRap brought Open 3D fabrication to the masses, the aim of the µRepRap Project is to bring users the same capabilities on a much smaller scale and allow those components to evolve in the same way. The solution is effectively a very precise and compact CNC machine.
 
+The objective has two related parts: To create a macro scale 3D printed micron fabrication and manipulation system, and while doing this develop the techniques needed to reproduce a similar system printed at the micron scale.
+
 # Background
 ![image](https://github.com/user-attachments/assets/1117fefc-e405-4ab7-bd2a-c1083ba4295a)
 
@@ -26,7 +28,7 @@ In biology and medicine, equipment to measure and manipulate objects on the micr
 
 If micron scale manufacturing can be achieved by RepRap-like technology, it is likely that these fields will be advanced in the same way that manufacturing was by the RepRap. The biological sciences will gain from inexpensive, rapidly-evolving equipment. The microelectronics field will regain the potential for independent communities develop on the micron scale, and break away from its fixation on silicon as its main platform. As with 3D printing, there will certainly be new developments in fields that do not currently even exist.
 
-There is also the possibility that this technology could replicate in the future, and do so at a yet smaller scale.
+There is also the possibility (and intent) that this technology could replicate in the future at a yet smaller scale.
 
 # Requirements
 
@@ -43,6 +45,8 @@ In addition there is the practical aspect that humans are unable to directly man
 * Rotate and position items
 * Conduct micron scale maintenance tasks
 * Operate and interface with items
+
+Similar issues will exist if and when a micron scale system is developed.
 
 # Optics
 
