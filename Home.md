@@ -3,8 +3,9 @@
 The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across (accuracy is highest at the centre) and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
 
 <p>
+Current "Maus L" V0.05 hardware in early testing is producing 10μm or better positioning in an approximately 8mm cubic volume, though this is still being quantified. Vertical motion measurements and the accuracy of resin deposition are yet to be determined but are likely to be similar due to commonality of hardware.
 
-The current prototype "Maus C" is achieving approximately 5μm positioning over a 4mm square.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
+The best documented prototype "Maus C" V0.04 has achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
 
 <br clear=all>
 
