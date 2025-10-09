@@ -16,8 +16,12 @@ Click the links below for construction details on the major components of the sy
 * [Consumables (probe tips and slides)](#Consumables)
 * [Metriccano parts](#Metriccano)
 
+**Note:** The V0.03 release is fully documented. The (preferable) V0.04 release is broadly compatible with V0.03, with the differences documented in the [[V0.04 Upgrade section|V0.04-Upgrades]]. It is recommended that you become familiar with the basics of the changes in V0.04 before reading the V0.03 assembly documentation. For V0.05 there is no documentation as yet, but development notes and images may be seen on [the blog](http://blog.reprap.org) and interaction is welcomed.
+
 ## Optics
-The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One should ideally have at least 10Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential.
+The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One should ideally have at least 8Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential. Test and measurements of output will require a bench microscope.
+
+To view the video output of the microscopes, using the [mpv video player](https://mpv.io/) was found more convenient than the vendor's app. One instance is run for each video device, and mpv supports keyboard macros for zoom/pan etc. It is uncluttered, free, Open Source, runs on multiple platforms, and integrates well with user-developed software.
 
 ## CNC Control System
 The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diameter output shafts approximately 23mm long. The shafts can be round or have a flat. If motors with a different shaft length are used, the 5mm thick NEMA Plate can be omitted, a different length Drive Screw used, the thickness of the Motor Pillar Mount's base changed in OpenSCAD (motor_base_thick, maus_axis_driver.scad) or a combination of those. Note that some adjustment of screw lengths will be required.
