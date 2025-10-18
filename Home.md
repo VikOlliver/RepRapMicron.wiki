@@ -72,7 +72,9 @@ Additive fabrication is currently implemented by transferring minute quantities 
 
 Other resins and ionic gels may also be used. A UV LED in the print bed operated by the hardware controller sets the resin.
 
-Other substances may be tranferred. They key limitation is that their solvent should not evaporate during deposition.
+Note that thin layers of 3D printer UV resin do not readily set in air as oxygen neutralises the activated photoinitiator. There are additional curing agents that may be used, a shielding gas or water will prevent deactivation, or the resin object may be fully cured with heat.
+
+Other substances may be transferred. They key limitation is that their solvent should not evaporate during deposition.
 
 Materials that readily adhere to the resin (which may be partially cured first) such as gold leaf may be added.
 
