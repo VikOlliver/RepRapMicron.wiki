@@ -37,7 +37,7 @@ Another improvement is the addition of simple hardware bed levelling. This is ac
 
 ![Screenshot_20260118-135823~2](https://github.com/user-attachments/assets/dee47f89-5169-4b4e-aad8-829d499fa50e)
 
-The Stage assembly has been sigificantly simplified, and combined with a Complementary Flexure for the X Axis Driver allowing X and Y to mive independently. The Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
+The Stage assembly has been sigificantly simplified, and combined with a Complementary Flexure for the X Axis Driver allowing X and Y to move independently. The Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
 
 It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
 
