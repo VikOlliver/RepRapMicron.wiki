@@ -14,7 +14,14 @@ The benefits of this system are:
 
 ## Pantograph Flexures
 
-The flexures used are in an arrangement similar to a pantograph. As this allows motion in two axes, the Z Axis Driver is fitted with complementary flexures to limit motion to only the Z direction. This also substantially reduces vibration on the Z Probe and results in greater precision.
+![Screenshot_20260118-132739~2](https://github.com/user-attachments/assets/65da2312-f2e4-4026-b3bd-63694487c5e5)
+
+The flexures used are in an arrangement similar to a 
+pantograph. 
+
+
+
+As this allows motion in two axes, the Z Axis Driver is fitted with complementary flexures to limit motion to only the Z direction. This also substantially reduces vibration on the Z Probe and results in greater precision.
 
 Because of the rigid link to the Y axis, a complementary flexure is now needed to link the Axis Driver to the X axis.
 
