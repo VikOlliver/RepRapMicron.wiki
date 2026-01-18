@@ -53,4 +53,8 @@ The filter used to turn PrusaSlicer gcode into printable voxels has been upgrade
 
 It was found that an oxidizing electrolyte such a dilute nitric acid would roughen the probe body, if the wire were immersed ~15mm. This retains significantly more resin than a smooth probe allowing over 100 voxels to be deposited in one pass.
 
-The probe point could then be sharpened by briefly touching it to the meniscus until the desired point size was achieved. An ogival point offered a convenient compromise between precusion and durability.
+![Screenshot_20260118-141126~2](https://github.com/user-attachments/assets/a1346ed0-106c-4aab-a4cf-2178652f2252)
+
+The probe point could then be sharpened by briefly touching it to the meniscus until the desired point size was achieved. An ogival point offered a convenient compromise between precision and durability.
+
+Angling the probe tip such that it makes perpendicular contact to the slide gave a more consistent width to deposited lines.
