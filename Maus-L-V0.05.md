@@ -41,6 +41,11 @@ The Stage assembly has been sigificantly simplified, and combined with a Complem
 
 It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
 
+## X & Y Driver Supports And Z Tower
+
+![Screenshot_20260118-143042~2](https://github.com/user-attachments/assets/ce6dd947-e8b4-4a12-80c8-2e19977266ac)
+
+
 ## Change of Resin Type
 
 While V0.04 demonstrated the principle of depositing 3D printer resin, this comes with the problem of oxygen inhibition. Thin films of resin absorb atmospheric oxygen which reacts with the catalyst before it can completely solidify the resin. UV Curing nail art resin is designed to solidify in air in thin films and may be a more suitable material. Experiments have already shown that curing standard deposited resin in a box of oxygen-free gas will not prevent absorbtion of oxygen sufficiently to reliably cure the resin without exotic additives.  "Jelly" and "Top Coat" nail art resins have been tested. Top Coat forms sufficiently robust sheets when deposited approximately 40μm thick. Attempts to stack  roughly 10μm layers are ongoing.
