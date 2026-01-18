@@ -33,7 +33,7 @@ While the Axis Drivers are theoretically capable of 8mm of movement, this is lim
 
 Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
 
-The Stage assembly has been sigificantly simplified, and the Ground Probe has been replaced with a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
+The Stage assembly has been sigificantly simplified, and the Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
 
 It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
 
@@ -44,7 +44,3 @@ While V0.04 demonstrated the principle of depositing 3D printer resin, this come
 ## Slicer Filter
 
 The filter used to turn PrusaSlicer gcode into printable voxels is being upgraded to move faster, link voxels more smoothly, automatically manage UV curing, and most importantly attempt 3D layered prints.
-
-## Z Touch Probe
-
-The grounding probe is inconveniently located and its sprung contact is difficult to connect up to the touch plate. It may be possible to combine this with the magnetic clamps that hold the glass slide print bed in place.
