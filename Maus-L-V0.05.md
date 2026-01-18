@@ -19,7 +19,7 @@ The benefits of this system are:
 The flexures used are in an arrangement similar to a 
 pantograph. 
 
-
+![Screenshot_20260118-133407~2](https://github.com/user-attachments/assets/21c68b53-c18c-4bef-b22b-f88a6c731ed7)
 
 As this allows motion in two axes, the Z Axis Driver is fitted with complementary flexures to limit motion to only the Z direction. This also substantially reduces vibration on the Z Probe and results in greater precision.
 
@@ -27,11 +27,15 @@ Because of the rigid link to the Y axis, a complementary flexure is now needed t
 
 ## Improvements to XY Table
 
-While the Axis Drivers are theoretically capable of 8mm of movement, this is limited by the dimensions of the V0.04 XY Table. This handily provides the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation. Modifications to fit a larger stage with greater frame rigidity and reduce rotationare ongoing.
+While the Axis Drivers are theoretically capable of 8mm of movement, this is limited by the dimensions of the V0.04 XY Table. This handily provides the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are ongoing.
 
 ## Bed Levelling
 
-Another improvement is the addition of hardware bed levelling. Again, reducing the requirements to allow existing CNC software to be used. This will require a series of improvements to the XY Table design. These include a wider stage, more clearance on the Z Touch Ground Probe, and attempts to reduce the number of components that need to be assembled. It is hoped to produce the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
+Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
+
+The Stage assembly has been sigificantly simplified, and the Ground Probe has been replaced with a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
+
+It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
 
 ## Change of Resin Type
 
