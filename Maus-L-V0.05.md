@@ -27,13 +27,17 @@ Because of the rigid link to the Y axis, a complementary flexure is now needed t
 
 ## Improvements to XY Table
 
-While the Axis Drivers are theoretically capable of 8mm of movement, this is limited by the dimensions of the V0.04 XY Table. This handily provides the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are ongoing.
+While the Axis Drivers are theoretically capable of 8mm of movement, this was limited by the dimensions of the V0.04 XY Table. This has been improved, and relevant clearance on other parts added.
+
+These changes handily provide the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation,though this is not a major issue. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are ongoing.
 
 ## Bed Levelling
 
 Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
 
-The Stage assembly has been sigificantly simplified, and the Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
+![Screenshot_20260118-135823~2](https://github.com/user-attachments/assets/dee47f89-5169-4b4e-aad8-829d499fa50e)
+
+The Stage assembly has been sigificantly simplified, and combined with a Complementary Flexure for the X Axis Driver allowing X and Y to mive independently. The Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
 
 It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
 
@@ -43,4 +47,10 @@ While V0.04 demonstrated the principle of depositing 3D printer resin, this come
 
 ## Slicer Filter
 
-The filter used to turn PrusaSlicer gcode into printable voxels is being upgraded to move faster, link voxels more smoothly, automatically manage UV curing, and most importantly attempt 3D layered prints.
+The filter used to turn PrusaSlicer gcode into printable voxels has been upgraded to move faster, link voxels more smoothly, automatically manage UV curing, and most importantly deposit 3D layered prints.
+
+## Probe Design
+
+It was found that an oxidizing electrolyte such a dilute nitric acid would roughen the probe body, if the wire were immersed ~15mm. This retains significantly more resin than a smooth probe allowing over 100 voxels to be deposited in one pass.
+
+The probe point could then be sharpened by briefly touching it to the meniscus until the desired point size was achieved. An ogival point offered a convenient compromise between precusion and durability.
