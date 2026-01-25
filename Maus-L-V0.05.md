@@ -43,7 +43,7 @@ It is hoped to produce a version of the frame as a single piece print, or perhap
 
 ## X & Y Driver Supports And Z Tower
 
-The X and Y Driver Supports have been moved up the XY Table Frame. Because of the new Axis Driver geometry.
+The X and Y Driver Supports have been moved 10mm up the XY Table Frame because of the new Axis Driver geometry.
 
 ![Screenshot_20260118-143042~2](https://github.com/user-attachments/assets/ce6dd947-e8b4-4a12-80c8-2e19977266ac)
 
