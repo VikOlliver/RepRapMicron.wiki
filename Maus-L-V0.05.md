@@ -51,7 +51,13 @@ The Z Tower also needed a redesign, and its stability was increased. Note that t
 
 ## Change of Resin Type
 
-While V0.04 demonstrated the principle of depositing 3D printer resin, this comes with the problem of oxygen inhibition. Thin films of resin absorb atmospheric oxygen which reacts with the catalyst before it can completely solidify the resin. UV Curing nail art resin is designed to solidify in air in thin films and may be a more suitable material. Experiments have already shown that curing standard deposited resin in a box of oxygen-free gas will not prevent absorbtion of oxygen sufficiently to reliably cure the resin without exotic additives.  "Jelly" and "Top Coat" nail art resins have been tested. Top Coat forms sufficiently robust sheets when deposited approximately 40μm thick. Attempts to stack  roughly 10μm layers are ongoing.
+While V0.04 demonstrated the principle of depositing 3D printer resin, this comes with the problem of oxygen inhibition. Thin films of resin absorb atmospheric oxygen which reacts with the catalyst before it can completely solidify the resin. UV Curing nail art resin is designed to solidify in air in thin films and appears to be a more suitable material. Experiments have already shown that curing standard deposited resin in a box of oxygen-free gas will not prevent absorbtion of oxygen sufficiently to reliably cure the resin without exotic additives.
+
+"Jelly" and "Top Coat" nail art resins have been tested. Top Coat forms sheets that are sufficiently robust to be manually manipulated with a probe tip when deposited approximately 30-40μm thick.
+
+Jelly appears to be extremely viscous and is difficult to place accurately with current hardware.
+
+Attempts to stack layers ranging from 1-3μm are ongoing and have had some success.
 
 ## Slicer Filter
 
