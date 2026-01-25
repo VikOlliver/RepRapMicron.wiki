@@ -16,8 +16,7 @@ The benefits of this system are:
 
 ![Screenshot_20260118-132739~2](https://github.com/user-attachments/assets/65da2312-f2e4-4026-b3bd-63694487c5e5)
 
-The flexures used are in an arrangement similar to a 
-pantograph. 
+The flexures used are in an arrangement similar to an artist's pantograph, but with three points of contact on the driven and driving ends to keep them parallel.
 
 ![Screenshot_20260118-133407~2](https://github.com/user-attachments/assets/21c68b53-c18c-4bef-b22b-f88a6c731ed7)
 
@@ -47,7 +46,7 @@ The X and Y Driver Supports have been moved 10mm up the XY Table Frame because o
 
 ![Screenshot_20260118-143042~2](https://github.com/user-attachments/assets/ce6dd947-e8b4-4a12-80c8-2e19977266ac)
 
-The Z Tower also needed a redesign, and its stability was increased. Note that the acrylic baseplate used was too flexible, and a 10-unit square Metriccano beam was bolted on to add rigidity as a temporary measure.
+The Z Tower also needed a redesign, and its stability was increased. Note that the 3mm acrylic baseplate used was too flexible, and a 10-unit square Metriccano beam was bolted on to add rigidity as a temporary measure.
 
 ## Change of Resin Type
 
