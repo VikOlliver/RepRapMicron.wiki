@@ -83,9 +83,14 @@ Take two M3 nuts and insert them into the slots indicated above. Place them in w
 
 
 <img width="654" height="487" alt="image" src="https://github.com/user-attachments/assets/055a55e9-02cb-4b7d-95df-f11e832e77df" />
+
 _Insert Bearing Nuts into Nut Bars_
 
 Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go with the head of an M3 screw.
+
+<img width="1031" height="515" alt="image" src="https://github.com/user-attachments/assets/8231a20e-b279-4c31-b89c-1339b5ee1733" />
+
+Take a bunch of 3 or 4 silicone "Loom Bands" or a thin 'O' ring approximately 25mm-30mm diameter. Thin silicone bracelet string loops may be used. **Do not** use ordinary rubber bands or rubber string. Stretching the bunch gently, slip them under the hooks near the Drive Nut on the Frame Trio. Then temporarily use a long M3 screw to hold them out of the way. Repeat with more bands and hook on the other side of the Drive Nut.
 
 **I only got this far**
 
