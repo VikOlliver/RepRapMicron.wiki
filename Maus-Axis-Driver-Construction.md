@@ -118,7 +118,7 @@ Take the Upper Nut Bar and lightly lubricate the Bearing Nut. Insert two M3 x 50
 
 _Lifting the Loom Bands and positioning the top lock nut_
 
-While maintaining some tension on the Loom Bands to prevent them slipping out of their hooks, lift the Bands onto the rounded areas of the Top Nut Bar. Ensure the Bands are not trapped under the Nut Bar's pillars. Loosely fasten the Nut Bars' 50mm M3 screws so that some movement of the pillars against the Frame Trio is possible. Pull the head to the Drive Screw approximately 1mm away from the Lower Nut bar. Spin the top nut on the drive screw until it contacts the Top Nut Bar (a small screwdriver is useful for this).
+While maintaining some tension on the Loom Bands to prevent them slipping out of their hooks, lift the Bands onto the rounded areas of the Top Nut Bar. Ensure the Bands are not trapped under the Nut Bar's pillars. Loosely fasten the Nut Bars' 50mm M3 screws so that some movement of the pillars against the Frame Trio is possible. Pull the head of the Drive Screw approximately 1mm away from the Lower Nut bar. Spin the top nut on the drive screw until it contacts the Top Nut Bar (a small screwdriver is useful for this).
 
 <img width="580" height="498" alt="image" src="https://github.com/user-attachments/assets/3e62541b-661b-409a-a373-2c1b16fe5df4" />
 
