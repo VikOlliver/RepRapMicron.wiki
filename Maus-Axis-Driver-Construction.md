@@ -1,6 +1,8 @@
 ## Axis Driver
+## Note: Under Construction
+## V0.04 Axis Driver Instructions still available on wiki
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The 3D printed parts for an Axis Driver are on two 3D print sheet (<i>maus_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are a spacer and mount for a NEMA17 stepper, a coupling and drive screw that fits a lever arm and bearing block, and a structural box with a parallelogram-like flexure on the end. Three of these completed assemblies are needed, and they are identical.
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, supported drive screw bearing blocks, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
 
 <br clear="all">
 
@@ -8,7 +10,7 @@ The 3D printed parts for an Axis Driver are on two 3D print sheet (<i>maus_axis_
 ![image](https://github.com/user-attachments/assets/26641f5b-52e5-4f63-9146-19fdaaca2a42)
 
 ### Part Preparation
-Two fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
+Three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
 
 <img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="left">
 
