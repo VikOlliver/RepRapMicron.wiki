@@ -55,9 +55,27 @@ _Securing Motor and Spacers to Motor Pillar Assembly_
 
 Adding any necessary Spacers, secure the Motor to the Motor Pillar Assembly with four M3 screws. Keep the Motor centred as well as practicably possible. The exact length of the screws will vary depending on the Spacers used. In this case 29mm M3 screws were required, as the threaded holes in the Motor were too shallow to accept a 30mm M3 screw. Rather than shorten the screw, washers were added under the screw heads.
 
-_Insert Bearing Nut into Bearing Block_
+<img width="629" height="489" alt="image" src="https://github.com/user-attachments/assets/4ad397f8-ae67-4e33-8168-9bd14230e3cc" />
 
-Insert the drilled-out Bearing Nut into the Bearing block and push it in as far as it will go with the head of an M3 screw.
+_Removing built-in support from Nut Bars and Frame Trio_
+
+Remove the support material from the five captive nut cavities on the Frame Trio and from the pairs of holes on the Upper and Lower Nut Bar. Note that the Upper Nut Bar has octagonal holes. This is deliberate. Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio, and two M3 nuts into the two hexagonal cavities in the Lower Nut Bar. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
+
+<img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/c4090fa2-9a2d-4abd-859e-ff18e6b7767f" />
+
+_Insertion of nuts into the top side of the Frame Trio_
+
+At the other end of the Frame Trio is a cross-shaped structure. This contains a nut cavity. This contains the Drive Nut, and it is important to select an M3 nut that is free from defects. Insert this nut taking care not to damage the thread and to insert it as fully and evenly as possible.
+
+Take two M3 nuts and insert them into the slots indicated above. Place them in with pliers, tweezers, or forceps to ensure they present flat sides to the edges of the cavity when they go in. Tap them smartly home with a small screwdriver. They should click into place, and when fully seated it should be possible to access their internal thread through the holes at the end of the framework. If not, hit them again with a little more enthusiasm.
+
+<img width="556" height="490" alt="image" src="https://github.com/user-attachments/assets/efb48ba8-277f-40a8-baca-b0deed1e6700" />
+
+_Insert Bearing Nuts into Nut Bars_
+
+Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go with the head of an M3 screw.
+
+**I only got this far**
 
 ![image](https://github.com/user-attachments/assets/be1b87b5-f1a5-4b12-b214-020bc12b79e7)
 
