@@ -2,7 +2,11 @@
 ## Note: Under Construction
 ## V0.04 Axis Driver Instructions still available on wiki
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>).
+
+If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
+
+Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
@@ -92,49 +96,27 @@ Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and p
 
 Take a bunch of 3 or 4 silicone "Loom Bands" or a thin 'O' ring approximately 25mm-30mm diameter. Thin silicone bracelet string loops may be used. **Do not** use ordinary rubber bands or rubber string. Stretching the bunch gently, slip them under the hooks near the Drive Nut on the Frame Trio. Then temporarily use a long M3 screw to hold them out of the way. Repeat with more bands and hook on the other side of the Drive Nut.
 
+<img width="602" height="498" alt="image" src="https://github.com/user-attachments/assets/c037ebbc-b1f3-433f-9f26-fc0a6826e6a3" />
+
+_Screwing Lower Nut Bar into Drive Nut_
+
+Using as little oil as possible, lightly lubricate the Drive Screw. Thread it on to the Lower Nut Bar as shown. Loosely screw this into the Drive Nut from the underside of the Frame Trio.
+
+<img width="641" height="494" alt="image" src="https://github.com/user-attachments/assets/ebe76274-6a9a-491e-9521-65110ff8d0d4" />
+
+_Stacking nuts and washers on the Drive Screw_
+
+Onto the protruding screw thread two M3 nuts approximately 10mm down the shaft. Lightly lubricate two 7mm or 8mm M3 flat washers and also put these on the shaft. (The Drive Screw and washers shown in the image have previously seen significant use in another Axis Driver).
+
+<img width="636" height="494" alt="image" src="https://github.com/user-attachments/assets/84f00ca4-20e6-46d4-ba37-4a77d3fd13fe" />
+
+_Fitting the Upper Nut Bar to the Axis Driver_
+
+Take the Upper Nut Bar and lightly lubricate the Bearing Nut. Insert two M3 x 50mm screws via the octagonal cavities. Insert the screw shafts through the Frame Trio into the Lower Nut Bar pillars such that the Upper Nut Bar pillars are inside the loops formed by the bundled Loom Bands. Do not tighten the screws yet.
+
 **I only got this far**
 
-![image](https://github.com/user-attachments/assets/be1b87b5-f1a5-4b12-b214-020bc12b79e7)
 
-_Limit Switch's crossed wires (white Metriccano Strip used for clarity)_
-
-Take the limit switch wires and thread them through the two widely-spaced holes in the Motor Pillar Assembly. Using a 2-hole Metriccano Strip and two M3 x 12mm screws, secure the wires so that the bare wire is level with the top of the panel in the Motor Pillar Assembly. The top of the Metriccano Strip should also be flush with this surface. Fold the two wires flat over the Metriccano Strip so that they cross but do not touch. Trim the wires flush with the exposed face of the Metriccano Strip.
-
-![image](https://github.com/user-attachments/assets/feb2a2e0-1c09-4ee5-adea-98d99d26a0a6)
-
-_Completed Motor Pillar Assembly_
-
-Place the NEMA Plate on the stepper motor, and the Motor Pillar Assembly on top of that. Secure in place with four M3 x 20mm screws and washers. If your NEMA17 motor's threaded holes are too shallow, you may need additional washers.
-
-![image](https://github.com/user-attachments/assets/3ce2aeb6-5ebf-491d-95c1-48d9a575a34a)
-
-_Checking initial Drive Screw and Flexure Coupling alignment (Note: nut should fit inside coupling)_
-
-Press the Drive Screw vertically into the hexagonal hole in the top of the Flexure Coupling so that it does not wobble, while avoiding impaling yourself on the Limit Switch wires. Most of the nut will go into the coupling. Rotate the coupling by hand and make sure the Drive Screw can rotate vertically and has not been accidentally bent. If it does not remain vertical when rotated, even when its position is corrected, chances are that the Flexure Coupling is not properly fitted to the motor shaft. Press down hard on the coupling away from the direction of lean to fix this.
-
-Remove the Drive Screw and screw it into the Drive Nut Holder until 16mm of thread remains between the Drive Nut Holder and the head of the Drive Screw. Place the Platform Assembly on the Motor Pillar Assembly, push the Drive Screw firmly back into the Flexure Coupling and rotate the Flexure Coupling until the two assemblies meet, barely pushing the Drive Nut Holder up. When you rotate the Flexure Coupling back and forth by half a turn, the downward pressure should be only just sufficient to keep the Drive Screw locked inside the Flexure Coupling.
-
-Connect the Platform Assembly to the Motor Pillar Assembly with four M3 x 50mm screws - you may need to rotate the Flexure Coupling again to relieve any stress added to the Drive Nut Holder when the screws were tightened. When this is done the Drive Screw should be firmly held vertical.
-
-![image](https://github.com/user-attachments/assets/b9609945-ee64-4abe-ba68-af4ba25d71f7)
-
-_Try-fitting the Bearing Block_
-
-Screw two M3 nuts onto the exposed Drive Screw leaving approximately 6mm of thread, and place two M3 washers on top. Avoid rotating the Driver Screw at this point. Temporarily fit the Bearing Block in place with two M3 x 15mm screws. Adjust the nuts below so that they are finger tight against the Bearing Block. Remove the Bearing Block.
-
-Carefully remove the two M3 washers. Raise the top M3 nut by one-half a turn. Hold the nut from above with pliers. **Do not rotate this nut again.** Using needle-nosed pliers (or heaven forbid, a proper 5.5mm spanner) lock the lower nut into the upper nut. With your fingers, check they are tight.
-
-Replace the two M3 washers on top of the locked nuts. With a small drop of oil each, lubricate the top washer, Drive Nut, and Bearing Nut. You may now clip away the fine pieces of PLA on each side of the Drive Nut Holder.
-
-![image](https://github.com/user-attachments/assets/83bb15c6-5f26-43fd-8131-0a2863b783fe)
-
-_Loom Bands on the Bearing Block_
-
-Loom Bands are weak elastic bands approximately 18mm in diameter, made from a non-latex material that does not readily degrade. They can be obtained online, or from toy and craft shops where they are used for making woven jewellery. They are used here to provide anti-backlash tension on the Drive Nut. It is helpful to use a variety of colours.
-
-Place five loom bands on each side of the bearing block. Re-attach the Bearing Block taking care not to trap any of the Loom Bands.
-
-Working from the centre bands, hook the bands under the hooks on the side of the Drive Nut Holder alternating left and right to reduce sideways stress. Use blunt tweezers or a dental tool for this, as a sharp object will damage the bands. This completes the Axis Driver assembly process.
  
 ![image](https://github.com/user-attachments/assets/4a4a9ecf-7615-420c-a620-5ce5c138c442)
 
