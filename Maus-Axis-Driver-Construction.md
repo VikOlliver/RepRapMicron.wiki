@@ -2,12 +2,11 @@
 ## Note: Under Construction
 ## V0.04 Axis Driver Instructions still available on wiki
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, supported drive screw bearing blocks, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>). Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
 
 <br clear="all">
-
-![image](https://github.com/user-attachments/assets/63a26217-31fe-4bf6-8fd3-7c104693b2df)
-![image](https://github.com/user-attachments/assets/26641f5b-52e5-4f63-9146-19fdaaca2a42)
+<img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
+<img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
 
 ### Part Preparation
 Three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
@@ -20,7 +19,7 @@ Remove the tape and clean the thread.
 
 Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantity of thread locking adhesive to the thread adjacent to the head. Turn the nut all the way down to the head and tighten. Wipe off any excess adhesive.
 
-To make the Bearing Nut, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. Clean away any fragments of swarf. This nut will be used for the Bearing Block.
+To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. A little oil will help prevent the drill bit binding. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
 
 ![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
@@ -38,27 +37,23 @@ Drive the bottom (flat with maze-like patterning) end of the conical Flexure Cou
 
 Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It may be necessary to push down on one side or the other to achieve this if the initial fitting was not perfectly square on.
 
-<img src="https://github.com/user-attachments/assets/82e4a894-1a60-4880-ba5f-a0a7a5ceec57" width="400">
+<img width="625" height="486" alt="image" src="https://github.com/user-attachments/assets/0f69c6f0-f7ec-4afb-960b-9ab87428a0fa" />
 
-_Insert 6 captive nuts into Motor Pillar Assembly_
+_Motor with coupling, Motor Pillar Assembly, and optional Spacers_
 
-Insert 6 M3 nuts into the captive nut cavities in the Motor Pillar Assembly, shown in the image above.
+The Motor needs to fit into the Motor Pillar Assembly such that the Coupling is recessed into the central circular hole by approximately 1mm. The number and size of Spacers required to achieve this will depend on the length of the Motor's shaft. It may be necessary to print additional Spacers, or scale vertically to suit your Motor. In this example a 4mm and 5mm Spacer were required for a Motor with a shaft length of 22mm.
 
-<img src="https://github.com/user-attachments/assets/514b3ce7-b180-4668-8719-fa96357d7300" width="400" >
+<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/82bfad05-4106-461d-918a-1ee0b10ade64" />
 
-_Insert 3 captive nuts into Platform Assembly_
+_Clearing nut cavities and installing nuts in the Motor Pillar Assembly_
 
-Please **DO NOT** trim the small bits of filament on each side of the Drive Nut Holder. These stabilize the flexures during assembly.
+Each captive nut cavity in the Motor Pillar Assembly has a built-in support which will need to be picked out with a pointed tool before the nuts can be installed. Once cleared, insert 4 M3 nuts into the captive nut cavities in the Motor Pillar Assembly, shown in the image above.
 
-Take two M3 nuts and insert one into each captive nut slots on either side of the Platform Assembly.
+<img width="375" height="502" alt="image" src="https://github.com/user-attachments/assets/1b6fefcd-6086-4353-b34b-5d381ec8bb4e" />
 
-<img src="https://github.com/user-attachments/assets/8fc0f196-ec30-4a87-ae95-b3a6ee853323" width="400">
+_Securing Motor and Spacers to Motor Pillar Assembly_
 
-_Inserting a tight captive nut into the Drive Nut Holder_
-
-Select a pristine M3 nut to insert into the cavity in the central Drive Nut Holder until the nut is fully enclosed. This hole has a very tight fit and a taper. Take care not to snap the small bits of filament on either side. This is best done by carefully but very firmly inserting the nut slightly (your mallet and an M3 x 50mm screw may be needed), and then inserting an M3 screw and washer from underneath and tightening the screw to seat the nut. It is important to hold the Drive Nut Holder with pliers when doing this, as holding any other part of the Platform Assembly will cause excessive torque and damage the flexures.
-
-![image](https://github.com/user-attachments/assets/78f167ba-93c4-4bb5-8035-6dc6bf2ffd82)
+Adding any necessary Spacers, secure the Motor to the Motor Pillar Assembly with four M3 screws. Keep the Motor centred as well as practicably possible. The exact length of the screws will vary depending on the Spacers used. In this case 29mm M3 screws were required, as the threaded holes in the Motor were too shallow to accept a 30mm M3 screw. Rather than shorten the screw, washers were added under the screw heads.
 
 _Insert Bearing Nut into Bearing Block_
 
