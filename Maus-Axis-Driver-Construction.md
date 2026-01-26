@@ -59,7 +59,13 @@ Adding any necessary Spacers, secure the Motor to the Motor Pillar Assembly with
 
 _Removing built-in support from Nut Bars and Frame Trio_
 
-Remove the support material from the five captive nut cavities on the Frame Trio and from the pairs of holes on the Upper and Lower Nut Bar. Note that the Upper Nut Bar has octagonal holes. This is deliberate. Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio, and two M3 nuts into the two hexagonal cavities in the Lower Nut Bar. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
+Remove the support material from the five captive nut cavities on the Frame Trio and from the pairs of holes on the Upper and Lower Nut Bar. Note that the Upper Nut Bar has octagonal holes. This is intentional, and they do not hold nuts.
+
+<img width="614" height="496" alt="image" src="https://github.com/user-attachments/assets/35b6af4b-c46d-4b34-b6a5-1a7d7ba36e56" />
+
+_Inserting nuts into the underside of the Frame Trio_
+
+Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio, and two M3 nuts into the two hexagonal cavities in the Lower Nut Bar. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
 
 <img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/c4090fa2-9a2d-4abd-859e-ff18e6b7767f" />
 
