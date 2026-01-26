@@ -61,22 +61,28 @@ _Removing built-in support from Nut Bars and Frame Trio_
 
 Remove the support material from the five captive nut cavities on the Frame Trio and from the pairs of holes on the Upper and Lower Nut Bar. Note that the Upper Nut Bar has octagonal holes. This is intentional, and they do not hold nuts.
 
+<img width="474" height="477" alt="image" src="https://github.com/user-attachments/assets/8abe119b-8f66-4a72-8fb5-0a576ba91125" />
+
+_Inserting nuts in Lower Nut Bar_
+
+Insert two M3 nuts into the two hexagonal cavities in the Lower Nut Bar, and press them home with a 50mm M3 screw.
+
 <img width="614" height="496" alt="image" src="https://github.com/user-attachments/assets/35b6af4b-c46d-4b34-b6a5-1a7d7ba36e56" />
 
 _Inserting nuts into the underside of the Frame Trio_
 
-Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio, and two M3 nuts into the two hexagonal cavities in the Lower Nut Bar. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
+Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
 
 <img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/c4090fa2-9a2d-4abd-859e-ff18e6b7767f" />
 
 _Insertion of nuts into the top side of the Frame Trio_
 
-At the other end of the Frame Trio is a cross-shaped structure. This contains a nut cavity. This contains the Drive Nut, and it is important to select an M3 nut that is free from defects. Insert this nut taking care not to damage the thread and to insert it as fully and evenly as possible.
+At the other end of the Frame Trio is a cross-shaped structure. This contains a nut cavity which holds the Drive Nut, and it is important to select an M3 nut that is free from defects for this purpose. Insert this nut taking care not to damage the thread (i.e. screw a 50mm M3 screw all the way through the nut for leverage) and to insert it as fully and evenly as possible. Note that this cavity is particularly tight by design and significant force will be required.
 
 Take two M3 nuts and insert them into the slots indicated above. Place them in with pliers, tweezers, or forceps to ensure they present flat sides to the edges of the cavity when they go in. Tap them smartly home with a small screwdriver. They should click into place, and when fully seated it should be possible to access their internal thread through the holes at the end of the framework. If not, hit them again with a little more enthusiasm.
 
-<img width="556" height="490" alt="image" src="https://github.com/user-attachments/assets/efb48ba8-277f-40a8-baca-b0deed1e6700" />
 
+<img width="654" height="487" alt="image" src="https://github.com/user-attachments/assets/055a55e9-02cb-4b7d-95df-f11e832e77df" />
 _Insert Bearing Nuts into Nut Bars_
 
 Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go with the head of an M3 screw.
