@@ -1,4 +1,4 @@
-## Axis Driver
+## V0.05 Axis Driver
 ## Note: Under Construction
 ## V0.04 Axis Driver Instructions still available on wiki
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
@@ -112,7 +112,31 @@ Onto the protruding screw thread two M3 nuts approximately 10mm down the shaft. 
 
 _Fitting the Upper Nut Bar to the Axis Driver_
 
-Take the Upper Nut Bar and lightly lubricate the Bearing Nut. Insert two M3 x 50mm screws via the octagonal cavities. Insert the screw shafts through the Frame Trio into the Lower Nut Bar pillars such that the Upper Nut Bar pillars are inside the loops formed by the bundled Loom Bands. Do not tighten the screws yet.
+Take the Upper Nut Bar and lightly lubricate the Bearing Nut. Insert two M3 x 50mm screws via the octagonal cavities. Insert the screw shafts through the Frame Trio into the Lower Nut Bar pillars such that the Upper Nut Bar pillars are inside the loops formed by the bundled Loom Bands. Do not tighten the screws yet. The end of the Drive Screw should be in the Bearing Nut at this point.
+
+<img width="521" height="473" alt="image" src="https://github.com/user-attachments/assets/a4536dac-fd03-4fa5-a037-6f862a11ad7e" />
+
+_Lifting the Loom Bands and positioning the top lock nut_
+
+While maintaining some tension on the Loom Bands to prevent them slipping out of their hooks, lift the Bands onto the rounded areas of the Top Nut Bar. Ensure the Bands are not trapped under the Nut Bar's pillars. Loosely fasten the Nut Bars' 50mm M3 screws so that some movement of the pillars against the Frame Trio is possible. Pull the head to the Drive Screw approximately 1mm away from the Lower Nut bar. Spin the top nut on the drive screw until it contacts the Top Nut Bar (a small screwdriver is useful for this).
+
+<img width="580" height="498" alt="image" src="https://github.com/user-attachments/assets/3e62541b-661b-409a-a373-2c1b16fe5df4" />
+
+_Try-fitting the Drive Screw into the Flexible Coupling_
+
+Hold the top nut steady and unscrew the Drive Screw a little. It should start to protrude a little from underneath the Lower Nut Bar. If you screw it in, less should protrude. Place the Frame Trio Assembly on top of the Motor Pillar Assembly and see if the head of the Drive Screw engages with the cavity in the Flexible Coupling. There is some compliance in the Flexible Coupling, but the amount of protruding Drive Screw should be adjusted so that it can only just be felt to engage fully with the Flexible Coupling.
+
+<img width="387" height="478" alt="image" src="https://github.com/user-attachments/assets/8035cbe3-8cc3-4d7d-8e68-950b46c23ebb" />
+
+_Securing Frame Trio Assembly To Motor Pillar Assembly_
+
+Secure the Frame Trio Assembly to the Motor Pillar Assembly with four 50mm M3 screws, then back each screw off 1/4 turn. Rotate the Flexible Coupling back and forth a few degrees to check that the Drive Screw head is fully captive and there is no excessive friction.
+
+???
+
+_Fastening the lock nut on the Drive Screw_
+
+From this point on, avoid rotating the top nut on the Drive Screw or the Drive Screw itself.
 
 **I only got this far**
 
