@@ -126,23 +126,29 @@ _Try-fitting the Drive Screw into the Flexible Coupling_
 
 Hold the top nut steady and unscrew the Drive Screw a little. It should start to protrude a little from underneath the Lower Nut Bar. If you screw it in, less should protrude. Place the Frame Trio Assembly on top of the Motor Pillar Assembly and see if the head of the Drive Screw engages with the cavity in the Flexible Coupling. There is some compliance in the Flexible Coupling, but the amount of protruding Drive Screw should be adjusted so that it can only just be felt to engage fully with the Flexible Coupling.
 
+There is some compliance in the Flexible Coupling so a little downward force in the completed assembly is acceptable.
+
 <img width="387" height="478" alt="image" src="https://github.com/user-attachments/assets/8035cbe3-8cc3-4d7d-8e68-950b46c23ebb" />
 
 _Securing Frame Trio Assembly To Motor Pillar Assembly_
 
 Secure the Frame Trio Assembly to the Motor Pillar Assembly with four 50mm M3 screws, then back each screw off 1/4 turn. Rotate the Flexible Coupling back and forth a few degrees to check that the Drive Screw head is fully captive and there is no excessive friction.
 
-???
+<img width="634" height="444" alt="image" src="https://github.com/user-attachments/assets/01fff1d7-b566-477f-b487-96ca84a66adc" />
 
 _Fastening the lock nut on the Drive Screw_
 
-From this point on, avoid rotating the top nut on the Drive Screw or the Drive Screw itself.
+Until the lock nuts are secured, avoid rotating the top nut on the Drive Screw or the Drive Screw itself.
+
+Using a small tool, rotate the lower lock nut up the Drive Screw until it is pressed against the upper nut. Using a pair of fine pliers, haemostats, or even 5.5mm spanners etc., tighten the two upper nuts together. When they are successfully tightened it should be possible to rotate the Drive Shaft back and forth by turning only the lower nut. If this causes the lower nut to come undone, the nuts were not tightened together sufficiently.
+
+Connect the Motor to a convenient controller and drive the Motor so that the Drive nut travels up and down the shaft a couple of millimetres. Repeat this two or three times. If the Drive Screw does not rotate evenly it may be necessary to re-centre the Nut Bars and/or the Frame Trio. Then carefully tighten the screws in the Nut Bars and Motor Pillar Assembly. Do this on alternate screws to ensure even loading.
 
 **I only got this far**
 
 
  
-![image](https://github.com/user-attachments/assets/4a4a9ecf-7615-420c-a620-5ce5c138c442)
+<img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
 
 _Completed Axis Driver_
 
@@ -150,10 +156,8 @@ _Completed Axis Driver_
 
 Manually test the mechanism by rotating the Flexure Coupling and ensuring that rotation is smooth. Connect the motor and limit switch to the CNC Controller. Verify both work, movement is in the expected direction, and that adequate tension is applied on the Drive Nut and Flexure Coupling to ensure backlash-free movement. The mechanism will initially be inconsistent and make occasional small cracking noises while all the flexures wear in. Run the mechanism back and forth for approximately 10mm on the Drive Screw four or five times using the CNC Controller's manual jog capability.
 
-When testing an axis for the first time, it is not uncommon to see the Drive Screw moving back and forth as it rotates. This indicates the Flexure Coupling is not quite seated and will cause retrograde movement of the platform. Use the CNC controls to rotate the Drive Screw so that the screw is moved closest to you in its orbit, place a stout screwdriver or similar lever under the edge of the Flexure Coupling, and pry it away from you against the Motor Pillar Housing. Try a few test rotations. Repeat the process until Drive Screw eccentricity is minimal. Perfect centring is not necessary, but overall displacement should be less than 0.4mm
-
 You may need to bend the limit switch wires slightly, so be observant on the first limit switch test.
 
-Smooth movement of the platform and lack of backlash can be verified by examination with a USB microscope. Approximate movement calibration can be achieved by observing the movement of the 3D printed layers on the platform's surface with a USB microscope and counting the 0.2mm layers as they pass a fixed point on the monitor.
+Smooth movement of the platform and lack of backlash can be verified by examination with a USB microscope. Approximate movement calibration can be achieved by observing the movement of the 3D printed layers on the platform's surface with a USB microscope and counting the 0.2mm layers as they pass a fixed point on the monitor. There may be some lateral movement, but this will be constrained once the Axis Driver is fitted to its axis on the μRepRap.
 
 Remember that you will need to complete three of these to build a μRepRap.
