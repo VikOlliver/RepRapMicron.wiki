@@ -145,7 +145,11 @@ Connect the Motor to a convenient controller and drive the Motor so that the Dri
 
 **I only got this far**
 
+<img width="514" height="419" alt="image" src="https://github.com/user-attachments/assets/3c753dd2-d35d-494d-a7f3-3292033c0990" />
 
+_Endstop components and captive nut holes_
+
+Turn the Limit Switch Support so that the two grooves beside the central hole are visible. These are where the Limit Switch wires will go. Insert two M3 nuts into the Limit Switch Clamp captive nut cavities as indicated above.
  
 <img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
 
