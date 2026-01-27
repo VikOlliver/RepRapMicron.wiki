@@ -97,7 +97,7 @@ Take a bunch of 3 or 4 silicone "Loom Bands" or a thin 'O' ring approximately 25
 
 <img width="602" height="498" alt="image" src="https://github.com/user-attachments/assets/c037ebbc-b1f3-433f-9f26-fc0a6826e6a3" />
 
-_Screwing Lower Nut Bar into Drive Nut_
+_Screwing Drive Screw and Lower Nut Bar into Drive Nut_
 
 Using as little oil as possible, lightly lubricate the Drive Screw. Thread it on to the Lower Nut Bar as shown. Loosely screw this into the Drive Nut from the underside of the Frame Trio.
 
