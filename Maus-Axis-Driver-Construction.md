@@ -29,7 +29,7 @@ To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut
 
 _Preparing limit switch wires_
 
-Take the limit switch wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga stainless steel or nichrome wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 10 times or so - it is important that both wires twist, rather than just one wraps around the other. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
+Take the Limit Switch Wires you will be using on the CNC Controller for this axis. Bare both ends approximately 10mm. Take a 50mm length of 28ga stainless steel or nichrome wire, place it alongside a switch wire so the ends are flush. Bend the switch wire and 28ga wire out at 45 degrees to ensure a tight twist, and twist together 10 times or so - it is important that both wires twist, rather than just one wraps around the other. Trim off any uneven ends on the twist. Fold the twist down against the insulation on the switch wire, point the 28ga wire forward, and shrink heatshrink over the twist to secure it to the insulated wire (image shows this process from left to right). Repeat for the other switch wire.
 
 ### Assembly
 
@@ -150,7 +150,26 @@ Connect the Motor to a convenient controller and drive the Motor so that the Dri
 _Endstop components and captive nut holes_
 
 Turn the Limit Switch Support so that the two grooves beside the central hole are visible. These are where the Limit Switch wires will go. Insert two M3 nuts into the Limit Switch Clamp captive nut cavities as indicated above.
- 
+
+
+<img width="569" height="452" alt="image" src="https://github.com/user-attachments/assets/073d4e24-a89f-4bc4-8799-0a20721f6e6e" />
+
+_Limit Switch Support showing correct placement of Limit Switch wires_
+
+Insert two 12mm M3 screws into the outer pair of round holes in the Limit Switch Support from the underside. Rest a pair of Limit Switch Wires in the grooves, such that the bare wires just protrude into the U-shaped central void. Try to maintain this alignment as you put the Limit Switch Clamp on the screws and securely tighten them.
+
+<img width="510" height="454" alt="image" src="https://github.com/user-attachments/assets/31d1aba3-11b2-4d96-9f89-5e3c17395b4e" />
+
+_Folded Limit Switch Wires_
+
+Fold the bare wires over the Limit Switch Clamp such that they cross. The lower wire should be as close as possible to the Limit Switch Clamp, the upper wire should be separated from the lower wire by approximately 1mm. Trim off any bare wire that goes beyond the Limit Switch Clamp.
+
+<img width="623" height="489" alt="image" src="https://github.com/user-attachments/assets/cd5c6313-6e46-46b7-921b-77cb70b6f921" />
+
+_Mounted Limit Switch_
+
+Using two 16mm M3 screws fitted with M3 washers attach the Limit Switch to the end of the Frame Trio as shown above. The limit switch should be level and positioned so that the lever protruding into the U-shape contacts the wires before the Drive Nut bottoms out on the Drive Screw. Be conservative at this point. Adjust it for maximum range of motion after testing.
+
 <img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
 
 _Completed Axis Driver_
