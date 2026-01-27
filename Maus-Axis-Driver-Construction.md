@@ -85,10 +85,9 @@ At the other end of the Frame Trio is a cross-shaped structure. This contains a 
 
 Take two M3 nuts and insert them into the slots indicated above. Place them in with pliers, tweezers, or forceps to ensure they present flat sides to the edges of the cavity when they go in. Tap them smartly home with a small screwdriver. They should click into place, and when fully seated it should be possible to access their internal thread through the holes at the end of the framework. If not, hit them again with a little more enthusiasm.
 
+<img width="521" height="494" alt="image" src="https://github.com/user-attachments/assets/ae0b7a05-45a3-4c39-805e-474ec2e310c3" />
 
-<img width="654" height="487" alt="image" src="https://github.com/user-attachments/assets/055a55e9-02cb-4b7d-95df-f11e832e77df" />
-
-_Insert Bearing Nuts into Nut Bars_
+_Insert Bearing Nuts into Nut Bars (drill bit is a reminder that these are the drilled-out nuts)_
 
 Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go with the head of an M3 screw.
 
