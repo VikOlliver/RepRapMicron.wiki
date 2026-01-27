@@ -125,8 +125,6 @@ _Try-fitting the Drive Screw into the Flexible Coupling_
 
 Hold the top nut steady and unscrew the Drive Screw a little. It should start to protrude a little from underneath the Lower Nut Bar. If you screw it in, less should protrude. Place the Frame Trio Assembly on top of the Motor Pillar Assembly and see if the head of the Drive Screw engages with the cavity in the Flexible Coupling. There is some compliance in the Flexible Coupling, but the amount of protruding Drive Screw should be adjusted so that it can only just be felt to engage fully with the Flexible Coupling.
 
-There is some compliance in the Flexible Coupling so a little downward force in the completed assembly is acceptable.
-
 <img width="387" height="478" alt="image" src="https://github.com/user-attachments/assets/8035cbe3-8cc3-4d7d-8e68-950b46c23ebb" />
 
 _Securing Frame Trio Assembly To Motor Pillar Assembly_
