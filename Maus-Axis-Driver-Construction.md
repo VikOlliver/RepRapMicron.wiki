@@ -89,7 +89,7 @@ Take two M3 nuts and insert them into the slots indicated above. Place them in w
 
 _Insert Bearing Nuts into Nut Bars (drill bit is a reminder that these are the drilled-out nuts)_
 
-Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go with the head of an M3 screw.
+Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and push them in as far as they will go. Temporarily thread an M3 nut onto a 50mm M3 screw to use as a punch for this purpose.
 
 <img width="1031" height="515" alt="image" src="https://github.com/user-attachments/assets/8231a20e-b279-4c31-b89c-1339b5ee1733" />
 
