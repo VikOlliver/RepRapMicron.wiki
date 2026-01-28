@@ -71,7 +71,7 @@ _Inserting nuts in Lower Nut Bar_
 
 Insert two M3 nuts into the two hexagonal cavities in the Lower Nut Bar, and press them home with a 50mm M3 screw.
 
-<img width="614" height="496" alt="image" src="https://github.com/user-attachments/assets/35b6af4b-c46d-4b34-b6a5-1a7d7ba36e56" />
+<img width="547" height="500" alt="image" src="https://github.com/user-attachments/assets/e8b90335-6d19-44b0-a019-adb2194271a0" />
 
 _Inserting nuts into the underside of the Frame Trio_
 
@@ -93,19 +93,21 @@ Insert the two drilled-out Bearing Nuts into the Upper and Lower Nut Bars, and p
 
 <img width="796" height="429" alt="image" src="https://github.com/user-attachments/assets/4cc58ab8-3c32-4428-add2-4b57aa2a1139" />
 
+_Fitting The "Loom Bands" for anti-backlash_
+
 Take a bunch of 3 or 4 silicone "Loom Bands" or a thin 'O' ring approximately 25mm-30mm diameter. Thin silicone bracelet string loops may be used. **Do not** use ordinary rubber bands or rubber string. Stretching the bunch gently, slip them under the hooks near the Drive Nut on the Frame Trio. Then temporarily use a long M3 screw to hold them out of the way. Repeat with more bands and hook on the other side of the Drive Nut.
 
-<img width="602" height="498" alt="image" src="https://github.com/user-attachments/assets/c037ebbc-b1f3-433f-9f26-fc0a6826e6a3" />
+<img width="545" height="497" alt="image" src="https://github.com/user-attachments/assets/6fe103f9-b768-4500-b06c-941db6d0029b" />
 
 _Screwing Drive Screw and Lower Nut Bar into Drive Nut_
 
 Using as little oil as possible, lightly lubricate the Drive Screw. Thread it on to the Lower Nut Bar as shown. Loosely screw this into the Drive Nut from the underside of the Frame Trio.
 
-<img width="641" height="494" alt="image" src="https://github.com/user-attachments/assets/ebe76274-6a9a-491e-9521-65110ff8d0d4" />
+<img width="650" height="487" alt="image" src="https://github.com/user-attachments/assets/64af6427-5338-438a-9b8b-20f3ce9aa8ea" />
 
 _Stacking nuts and washers on the Drive Screw_
 
-Onto the protruding screw thread two M3 nuts approximately 10mm down the shaft. Lightly lubricate two 7mm or 8mm M3 flat washers and also put these on the shaft. (The Drive Screw and washers shown in the image have previously seen significant use in another Axis Driver).
+Onto the protruding screw, thread two M3 nuts approximately 10mm down the shaft. Lightly lubricate two 7mm or 8mm M3 flat washers and also put these on the shaft. (The Drive Screw and washers shown in the image have previously seen significant use in another Axis Driver).
 
 <img width="636" height="494" alt="image" src="https://github.com/user-attachments/assets/84f00ca4-20e6-46d4-ba37-4a77d3fd13fe" />
 
