@@ -143,14 +143,11 @@ Using a small tool, rotate the lower lock nut up the Drive Screw until it is pre
 
 Connect the Motor to a convenient controller and drive the Motor so that the Drive nut travels up and down the shaft a couple of millimetres. Repeat this two or three times. If the Drive Screw does not rotate evenly it may be necessary to re-centre the Nut Bars and/or the Frame Trio. Then carefully tighten the screws in the Nut Bars and Motor Pillar Assembly. Do this on alternate screws to ensure even loading.
 
-**I only got this far**
-
 <img width="514" height="419" alt="image" src="https://github.com/user-attachments/assets/3c753dd2-d35d-494d-a7f3-3292033c0990" />
 
 _Endstop components and captive nut holes_
 
 Turn the Limit Switch Support so that the two grooves beside the central hole are visible. These are where the Limit Switch wires will go. Insert two M3 nuts into the Limit Switch Clamp captive nut cavities as indicated above.
-
 
 <img width="569" height="452" alt="image" src="https://github.com/user-attachments/assets/073d4e24-a89f-4bc4-8799-0a20721f6e6e" />
 
@@ -169,6 +166,9 @@ Fold the bare wires over the Limit Switch Clamp such that they cross. The lower 
 _Mounted Limit Switch_
 
 Using two 16mm M3 screws fitted with M3 washers attach the Limit Switch to the end of the Frame Trio as shown above. The limit switch should be level and positioned so that the lever protruding into the U-shape contacts the wires before the Drive Nut bottoms out on the Drive Screw. Be conservative at this point. Adjust it for maximum range of motion after testing.
+
+**I only got this far - not quite done yet**
+
 
 <img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
 
