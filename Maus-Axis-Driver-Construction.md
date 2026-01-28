@@ -109,19 +109,19 @@ _Stacking nuts and washers on the Drive Screw_
 
 Onto the protruding screw, thread two M3 nuts approximately 10mm down the shaft. Lightly lubricate two 7mm or 8mm M3 flat washers and also put these on the shaft. (The Drive Screw and washers shown in the image have previously seen significant use in another Axis Driver).
 
-<img width="636" height="494" alt="image" src="https://github.com/user-attachments/assets/84f00ca4-20e6-46d4-ba37-4a77d3fd13fe" />
+<img width="528" height="491" alt="image" src="https://github.com/user-attachments/assets/e957061d-c89a-43e7-9c23-7d65b0ae50c4" />
 
 _Fitting the Upper Nut Bar to the Axis Driver_
 
 Take the Upper Nut Bar and lightly lubricate the Bearing Nut. Insert two M3 x 50mm screws via the octagonal cavities. Insert the screw shafts through the Frame Trio into the Lower Nut Bar pillars such that the Upper Nut Bar pillars are inside the loops formed by the bundled Loom Bands. Do not tighten the screws yet. The end of the Drive Screw should be in the Bearing Nut at this point.
 
-<img width="521" height="473" alt="image" src="https://github.com/user-attachments/assets/a4536dac-fd03-4fa5-a037-6f862a11ad7e" />
+<img width="521" height="493" alt="image" src="https://github.com/user-attachments/assets/3ae2154b-4461-4015-b554-16f465d420ee" />
 
 _Lifting the Loom Bands and positioning the top lock nut_
 
 While maintaining some tension on the Loom Bands to prevent them slipping out of their hooks, lift the Bands onto the rounded areas of the Top Nut Bar. Ensure the Bands are not trapped under the Nut Bar's pillars. Loosely fasten the Nut Bars' 50mm M3 screws so that some movement of the pillars against the Frame Trio is possible. Pull the head of the Drive Screw approximately 1mm away from the Lower Nut bar. Spin the top nut on the drive screw until it contacts the Top Nut Bar (a small screwdriver is useful for this).
 
-<img width="580" height="498" alt="image" src="https://github.com/user-attachments/assets/3e62541b-661b-409a-a373-2c1b16fe5df4" />
+<img width="491" height="496" alt="image" src="https://github.com/user-attachments/assets/1e43d4e5-789e-4643-8ca6-195862b1a750" />
 
 _Try-fitting the Drive Screw into the Flexible Coupling_
 
