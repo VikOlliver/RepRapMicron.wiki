@@ -1,8 +1,8 @@
 ## V0.05 Axis Driver
-## Note: Under Construction
-## V0.04 Axis Driver Instructions still available on wiki
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheet (<i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i>).
+
+The earlier V0.04 Axis Driver Instructions still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
 If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
 
@@ -10,7 +10,7 @@ Note that the Flexure Coupling will likely need to be printed with a brim, and s
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
-<img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
+<img width="419" height="497" alt="image" src="https://github.com/user-attachments/assets/c942bfe8-582a-4ec6-b1d8-4c2a53c5f5b5" />
 
 ### Part Preparation
 Three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. Also, some wiring.
@@ -167,10 +167,15 @@ _Mounted Limit Switch_
 
 Using two 16mm M3 screws fitted with M3 washers attach the Limit Switch to the end of the Frame Trio as shown above. The limit switch should be level and positioned so that the lever protruding into the U-shape contacts the wires before the Drive Nut bottoms out on the Drive Screw. Be conservative at this point. Adjust it for maximum range of motion after testing.
 
-**I only got this far - not quite done yet**
+<img width="821" height="361" alt="image" src="https://github.com/user-attachments/assets/edd05f2b-f36f-4981-bb8f-107b4c8d0e9a" />
 
+_Optional Tension Band Booster_
 
-<img width="708" height="550" alt="image" src="https://github.com/user-attachments/assets/9b83530c-abf1-4a3a-b70c-679adf7ae535" />
+If the bands or 'O' Rings are not supplying adequate tension to remove backlash when the Drive Nut is at its maximum distance up the Drive Screw, a Tension Band Booster may be required. This can also happen in use if the Bands stretch slightly.
+
+Raise the Drive Nut to the maximum elevation. Raise the cluster of Bands on one side with a utensil and insert the Tension Band Booster under them with the flanges pointing down. Repeat for the group of bands on the other side. No fastening is required as the booster is held in place by Band tension and the flanges. The Booster has holes that permit adjustment of the Nut Bare screws without removing the Booster.
+
+<img width="419" height="497" alt="image" src="https://github.com/user-attachments/assets/c942bfe8-582a-4ec6-b1d8-4c2a53c5f5b5" />
 
 _Completed Axis Driver_
 
