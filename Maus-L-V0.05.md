@@ -16,7 +16,7 @@ The benefits of this system are:
 
 ![Screenshot_20260118-132739~2](https://github.com/user-attachments/assets/65da2312-f2e4-4026-b3bd-63694487c5e5)
 
-The flexures used are in an arrangement similar to an artist's pantograph, but with three points of contact on the driven and driving ends to keep them parallel.
+The flexures used are in an arrangement similar to an artist's pantograph, but with three points of contact on the driven and driving ends to keep them parallel. Thus it is a form of parallel bar linkage.
 
 ![Screenshot_20260118-133407~2](https://github.com/user-attachments/assets/21c68b53-c18c-4bef-b22b-f88a6c731ed7)
 
@@ -33,6 +33,8 @@ These changes handily provide the second degree of constraint needed by the X an
 ## Bed Levelling
 
 Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
+
+A potential improvement is to make the securing screws more readily accessible.
 
 ![Screenshot_20260118-135823~2](https://github.com/user-attachments/assets/dee47f89-5169-4b4e-aad8-829d499fa50e)
 
