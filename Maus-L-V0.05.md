@@ -34,7 +34,7 @@ These changes handily provide the second degree of constraint needed by the X an
 
 Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
 
-A potential improvement is to make the securing screws more readily accessible.
+A potential improvement is to make the securing screws more readily accessible, and more widely spaced.
 
 ![Screenshot_20260118-135823~2](https://github.com/user-attachments/assets/dee47f89-5169-4b4e-aad8-829d499fa50e)
 
