@@ -31,15 +31,15 @@ Coarse tips are recommended while familiarity is developed with the μRepRap sys
 
 #### Insert Captive Nut
 
-![image](https://github.com/user-attachments/assets/c5f21e91-9f37-4559-ad9e-ac18d6332b98)
+<img width="640" height="492" alt="image" src="https://github.com/user-attachments/assets/18f997db-c2d2-4ffc-9b3b-81f03e6e677d" />
 
-_Probe Beam captive nut slot_
+_Probe Beam captive nut insertion_
 
-Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's sides parallel to the sides of the slot. Drive smartly home with a small screwdriver.
+Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's sides parallel to the sides of the slot. Drive smartly home with a small screwdriver. Test by inserting a screw into the round hole and temporarily engaging it with the nut.
 
 _Grounding Wire_
 
-This simplifies the removal of the Probe Assembly when changing orobes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or simikar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
+This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
 
 _Removing centre nut from Axis Driver_
 
@@ -47,6 +47,19 @@ Carefully remove the central nut from the Axis Driver. It will interfere with Pr
 
 ### Assembly
 
+<img width="721" height="507" alt="image" src="https://github.com/user-attachments/assets/ed253ebe-56a8-491e-a613-f9ddb75092cb" />
+
+_Inserting Probe Beam into Probe Shuttle along with two washers_
+
+Hold two M3 7mm x 0.6mm washers on the end of the Probe Beam as shown - up to 10mm diameter is fine. They should rest in semi-circular depressions one each side the Beam. Slide this into the Beam Shuttle (pinching the Shuttle slightly will help hold them in place). Ensure you have the Shuttle in the correct orientation as per image above.
+
+<img width="425" height="483" alt="image" src="https://github.com/user-attachments/assets/ebf1470b-8f3d-4b25-a5d7-74ca01f92c44" />
+
+_Joining Probe Beam and Probe Shuttle, with additional washers_
+
+Slide one M3 washer onto a 16mm M3 screw. Insert a convenient pointed object through the Beam and Shuttle, lining up the washer holes. Put the screw through the washers. ****Note:**** There is a slotted protrusion near the round hole on the end of the Probe Shuttle. This is a wire via. Make sure that you insert the screw from the other side, ending up with the nut on the same side as the wire via.
+
+Onto the end of the screw, add another M3 washer, an M3 spring washer, and an M3 nut. Slide the Shuttle back and forth on the Beam a few times to clear any print imperfections before finger-tightening the nut. The Shuttle should still be able to slide on the Beam if moderate force is used. Adjust nut torque accordingly.
 
 ## I got this far. Ignore the rest.
 
