@@ -43,11 +43,11 @@ _Grounding Wire_
 
 This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
 
-<img width="678" height="450" alt="image" src="https://github.com/user-attachments/assets/5cad2dae-38af-4628-95e9-007208577ca5" />
+<img width="660" height="534" alt="image" src="https://github.com/user-attachments/assets/c26ea625-9114-4b2c-a388-537f51b82fcd" />
 
 _Removing centre nut from Axis Driver_
 
-Carefully remove the central nut from the Axis Driver. It would interfere with Probe Assembly attachment.
+Carefully remove the central nut from the driving end of the Axis Driver. It would interfere with Probe Assembly attachment.
 
 ### Assembly
 
@@ -71,7 +71,15 @@ _Securing Grounding Wire in Probe Shuttle_
 
 Temporarily secure the Grounding Wire washer in the circular depression in the Probe Shuttle with an M3 screw, M3 washer and M3 nut. This will prevent glue getting on the spring washer. Fix the Grounding Wire into the wire via on the Probe Shuttle with a flexible adhesive that you can remove if/when the Grounding Wire breaks. Remove temporary fasteners.
 
+_Aligned end of Axis Driver_
 
+By rotating the Axis Driver either electrically or by manually pushing the Flexure Coupling, align the driving end of the Axis Driver with the base of the driver's frame as shown in the image above. This is the driver's neutral position. This is necessary as the two Z Flexures are ****not**** interchangeable.
+
+_Try-fitting a Z Flexure_
+
+Try-fit a Z Flexure using a 25mm M3 screw. Ensure that the forward plate on the flexure (with four holes in it) is resting flat on the top of the driven end of the Axis Driver. If it does not lay flat, try the other Z Flexure to see if you have the right one.
+
+Also check the protrusion of the M3 screw into the frame. If it looks likely to interfere with the driver's flexure mechanism, remember to add sufficient M3 washers under the screw heads during assembly to prevent them from interfering with the flexure mechanism.
 
 ## I got this far. Ignore the rest.
 
