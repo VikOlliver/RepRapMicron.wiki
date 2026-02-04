@@ -10,6 +10,7 @@ The Probe Assembly consists of a blade with a vertical slot referred to as the P
 Additionally, a Probe Jig is provided on the sheet, which is used to hold the Probe Tip in alignment when fitting it and to subsequently protect it during integration with the Probe Assembly.
 
 <img width="512" height="351" alt="image" src="https://github.com/user-attachments/assets/1d9ed7e4-c876-4ec0-af5e-6d803a066f96" />
+
 ![image](https://github.com/user-attachments/assets/433c11bf-3045-4f54-9552-33d4909c6854)
 
 ### Part Preparation
