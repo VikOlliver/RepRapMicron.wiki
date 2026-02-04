@@ -71,15 +71,29 @@ _Securing Grounding Wire in Probe Shuttle_
 
 Temporarily secure the Grounding Wire washer in the circular depression in the Probe Shuttle with an M3 screw, M3 washer and M3 nut. This will prevent glue getting on the spring washer. Fix the Grounding Wire into the wire via on the Probe Shuttle with a flexible adhesive that you can remove if/when the Grounding Wire breaks. Remove temporary fasteners.
 
+<img width="660" height="448" alt="image" src="https://github.com/user-attachments/assets/4f0edd09-5a63-4eb1-a608-e423cd369e93" />
+
 _Aligned end of Axis Driver_
 
 By rotating the Axis Driver either electrically or by manually pushing the Flexure Coupling, align the driving end of the Axis Driver with the base of the driver's frame as shown in the image above. This is the driver's neutral position. This is necessary as the two Z Flexures are ****not**** interchangeable.
 
 _Try-fitting a Z Flexure_
 
-Try-fit a Z Flexure using a 25mm M3 screw. Ensure that the forward plate on the flexure (with four holes in it) is resting flat on the top of the driven end of the Axis Driver. If it does not lay flat, try the other Z Flexure to see if you have the right one.
+Try-fit a Z Flexure to the Axis Driver using two 25mm M3 screws in the central two holes of the Z Flexure. Ensure that the forward plate on the flexure (with four holes in it) is resting flat on the top of the driven end of the Axis Driver. If it does not lay flat, try the other Z Flexure to see if you have the right one.
 
-Also check the protrusion of the M3 screw into the frame. If it looks likely to interfere with the driver's flexure mechanism, remember to add sufficient M3 washers under the screw heads during assembly to prevent them from interfering with the flexure mechanism.
+Also check the protrusion of the M3 screw into the frame. If it looks likely to interfere with the driver's flexure mechanism, remember to add sufficient M3 washers under the screw heads during assembly to prevent them from interfering with the flexure mechanism. In this case it was determined one M3 washer was required.
+
+_Secured Z Flexure_
+
+Put one M3 nut on each of the two 25mm screws, finger tight. The inside of the frame has a captive nut cavity. Carefully tighten the screws, causing the nut to be drawn into the cavities. Loosen the screws.
+
+The 25mm M3 screws and their washers can now be removed, and replaced with 20mm M3 screws if desired. These will not protrude into the flexure mechanism. Do not fully tighten them yet though.
+
+With two 10mm M3 screws, loosely attach the outer two holes on the Z Flexure to the driving end of the Axis Driver.
+
+Repeat the process on the other side of the Axis Driver with the second Z Flexure.
+
+Tighten all screws, taking care not to stress the flexures.
 
 ## I got this far. Ignore the rest.
 
