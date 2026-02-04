@@ -3,7 +3,7 @@
 ## See Wiki index for V0.04 assembly instructions
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl</i>) which is derived from <i>maus_probe.scad</i>. Two additional constraining flexures need to be fitted to the Z Axis Driver, and these are in <i>maus_complementary_plate_C.stl<i>. The flexures are derived from <i>maus_complementary.scad</i> by setting the "plate" variable at the end of the file.
+The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl</i>) which is derived from <i>maus_probe.scad</i>. Two additional constraining flexures need to be fitted to the Z Axis Driver, and these are in <i>maus_complementary_plate_C.stl</i>. The flexures are derived from <i>maus_complementary.scad</i> by setting the "plate" variable at the end of the file.
 
 The Probe Assembly consists of a blade with a vertical slot referred to as the Probe Beam, a U-shaped sliding bracket providing a grounded mounting position for the Probe Tip assembly called the Probe Shuttle, and the Probe Arm itself which is a carrier for the etched Probe Tip. The joints are articulated such that the Probe Tip can be positioned with 5 degrees of freedom anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
 
