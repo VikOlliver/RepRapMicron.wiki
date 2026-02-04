@@ -43,9 +43,11 @@ _Grounding Wire_
 
 This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
 
+<img width="678" height="450" alt="image" src="https://github.com/user-attachments/assets/5cad2dae-38af-4628-95e9-007208577ca5" />
+
 _Removing centre nut from Axis Driver_
 
-Carefully remove the central nut from the Axis Driver. It will interfere with Probe Assembly attachment.
+Carefully remove the central nut from the Axis Driver. It would interfere with Probe Assembly attachment.
 
 ### Assembly
 
@@ -62,6 +64,14 @@ _Joining Probe Beam and Probe Shuttle, with additional washers_
 Slide one M3 washer onto a 16mm M3 screw. Insert a convenient pointed object through the Beam and Shuttle, lining up the washer holes. Put the screw through the washers. ****Note:**** There is a slotted protrusion near the round hole on the end of the Probe Shuttle. This is a wire via. Make sure that you insert the screw from the other side, ending up with the nut on the same side as the wire via.
 
 Onto the end of the screw, add another M3 washer, an M3 spring washer, and an M3 nut. Slide the Shuttle back and forth on the Beam a few times to clear any print imperfections before finger-tightening the nut. The Shuttle should still be able to slide on the Beam if moderate force is used. Adjust nut torque accordingly.
+
+<img width="646" height="492" alt="image" src="https://github.com/user-attachments/assets/2554ffca-c9ff-4e02-acaf-085849893cc3" />
+
+_Securing Grounding Wire in Probe Shuttle_
+
+Temporarily secure the Grounding Wire washer in the circular depression in the Probe Shuttle with an M3 screw, M3 washer and M3 nut. This will prevent glue getting on the spring washer. Fix the Grounding Wire into the groove on the Probe Shuttle with a flexible adhesive that you can remove if/when the Grounding Wire breaks. Remove temporary fasteners.
+
+
 
 ## I got this far. Ignore the rest.
 
