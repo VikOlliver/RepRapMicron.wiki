@@ -37,6 +37,8 @@ _Probe Beam captive nut insertion_
 
 Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's sides parallel to the sides of the slot. Drive smartly home with a small screwdriver. Test by inserting a screw into the round hole and temporarily engaging it with the nut.
 
+<img width="696" height="211" alt="image" src="https://github.com/user-attachments/assets/17d7b371-c6b6-4f78-950c-3dbcd32c3b66" />
+
 _Grounding Wire_
 
 This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
