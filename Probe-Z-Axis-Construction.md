@@ -39,7 +39,11 @@ Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's side
 
 _Grounding Wire_
 
-Strip 12mm or so of the end a 50mm wire with a connector on it (here a 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
+This simplifies the removal of the Probe Assembly when changing orobes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or simikar on it (here an insulated 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
+
+_Removing centre nut from Axis Driver_
+
+Carefully remove the central nut from the Axis Driver. It will interfere with Probe Assembly attachment.
 
 ### Assembly
 
