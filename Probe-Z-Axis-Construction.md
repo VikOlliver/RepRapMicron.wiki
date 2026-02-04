@@ -75,7 +75,7 @@ Temporarily secure the Grounding Wire washer in the circular depression in the P
 
 _Aligned end of Axis Driver_
 
-By rotating the Axis Driver either electrically or by manually pushing the Flexure Coupling, align the driving end of the Axis Driver with the base of the driver's frame as shown in the image above. This is the driver's neutral position. This is necessary as the two Z Flexures are ****not**** interchangeable.
+By rotating the Axis Driver either electrically or by manually rotating the Flexure Coupling, align the driving end of the Axis Driver with the base of the driver's frame as shown in the image above. This is the driver's neutral position. This is necessary as the two Z Flexures are ****not**** interchangeable.
 
 _Try-fitting a Z Flexure_
 
