@@ -1,7 +1,13 @@
 ## Probe Z Axis
+## UNDER CONSTRUCTION
+## See Wiki index for V0.04 assembly instructions
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-All the printed parts for the probe and probe holder are found on one 3D print sheet (<i>maus_probe.stl</i>). The probe consists of two rails and adjustable slider together with a locking thumbscrew allowing the probe's initial height to be adjusted. These parts are attached to the perforated plate on an [[Axis Driver|Maus-Axis-Driver-Construction]]. The sliding arm holds a Probe Tip that can be rotated on its axis, allowing the tip to be positioned in two dimensions. Moving the slide under the probe adds another two dimensions, making it possible to manually position the tip anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
+The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl</i>) which is derived from <i>maus_probe.scad</i>. Two additional constraining flexures need to be fitted to the Z Axis Driver, and these are in <i>maus_complementary_plate_C.stl<i>. The flexures are derived from <i>maus_complementary.scad</i> by setting the "plate" variable at the end of the file.
+
+The Probe Assembly consists of a blade with a vertical slot referred to as the Probe Beam, a U-shaped sliding bracket providing a grounded mounting position for the Probe Tip assembly called the Probe Shuttle, and the Probe Arm itself which is a carrier for the etched Probe Tip. The joints are articulated such that the Probe Tip can be positioned with 5 degrees of freedom anywhere in the printer's working volume. Two identical Probe Arms are supplied, one for making a coarse tip, and one for a fine tip.
+
+Additionally, a Probe Jig is provided on the sheet, which is used to hold the Probe Tip in alignment when fitting it and to subsequently protect it during integration with the Probe Assembly.
 
 ![image](https://github.com/user-attachments/assets/1bbf7ae7-4aaf-4944-b80b-107465101012)
 ![image](https://github.com/user-attachments/assets/433c11bf-3045-4f54-9552-33d4909c6854)
@@ -26,27 +32,18 @@ Coarse tips are recommended while familiarity is developed with the μRepRap sys
 
 ![image](https://github.com/user-attachments/assets/c5f21e91-9f37-4559-ad9e-ac18d6332b98)
 
-_Probe Rail captive nut slot_
+_Probe Beam captive nut slot_
 
-Both Probe Rails have a cavity for an M3 nut. Only one is needed, but inserting both will allow the Thumbscrew to be mounted on either side, giving greater flexibility in workspace layout and the handedness of the operator.
+Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's sides parallel to the sides of the slot. Drive smartly home with a small screwdriver.
+
+_Grounding Wire_
+
+Strip 12mm or so of the end a 50mm wire with a connector on it (here a 0.1" pin is used). Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
 
 ### Assembly
 
-![image](https://github.com/user-attachments/assets/c61facaa-7049-4da9-b754-496b01e7fc47)
 
-_Fitting the Probe Rails and Probe Holder to the Z Axis Driver_
-
-Loosely attach the two Probe Rails to the outermost holes on the front of the perforated plate on the Axis Driver with four M3 x 15mm screws. The nut cavities should face the plate, and the two slight recesses on the rails should face each other.
-
-**Note:** The holes in this plate are smaller than an M3 screw and do not need nuts. This is because in development it ran out of room between the flexures. Retrospectively, this was a poor choice and may change.
-
-Fit the Probe Holder between the Probe Rails with its bracket towards the motor end of the Axis Driver. Use this as a guide, and squeeze the Probe Rails against it. Firmly fasten the rails to the plate while allowing just enough room for the Probe Holder to slide between them.
-
-![image](https://github.com/user-attachments/assets/42661475-7df6-4242-b986-79fa8760d107)
-
-_Thumbscrew_
-
-Insert an M3 x 20mm screw into the cavity on the Thumbwheel. Secure it firmly in place with an M3 nut. Insert the shaft into one of the holes in the side of a Probe Rail and gently screw into place. This is used to lock the Probe Holder in position, and very little force is required to do this.
+## I got this far. Ignore the rest.
 
 ![image](https://github.com/user-attachments/assets/4fd93d07-e9f2-4b4f-aa81-eeaaaba1c02f)
 
