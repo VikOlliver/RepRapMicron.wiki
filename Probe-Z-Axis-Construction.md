@@ -118,12 +118,14 @@ To reduce vibration of the probe tip, cover the bend generously with hot melt ad
 
 Electrochemically etched tips will need careful storage, and plans for a suitable box are available on GitHub.
 
+![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
+
 The Probe Z Axis Assembly is now complete.
 
 ### Testing
 
-Secure a Probe Tip in the Probe Assembly with washer and M3 nut. Check conductivity between the Z Touch probe wire and the Probe Tip. You may wisely choose to remove the Probe Assembly again at this point to avoid stabbing yourself in the next steps.
+Secure a Probe Tip in the Probe Assembly with washer and M3 nut. Secure the Probe Assembly to the central hole in the driven end of the Axis Driver using a 12mm M3 screw fitted with an M3 spring washer and an M3 flat washer. The intention is that this will allow limited rotation of the Probe Assembly without accidentally unscrewing it.
 
-![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
+Check conductivity between the Z Touch probe wire and the Probe Tip. You may wisely choose to remove the Probe Assembly again at this point to avoid stabbing yourself in the next steps.
 
 The Probe Z Axis Assembly is now ready to be integrated with the support structure.
