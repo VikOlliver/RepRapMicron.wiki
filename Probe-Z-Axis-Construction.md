@@ -1,6 +1,7 @@
 ## Probe Z Axis
-## UNDER CONSTRUCTION
-## See Wiki index for V0.04 assembly instructions
+
+These instructions are for V0.05, the [V0.04 instructions are here](https://github.com/VikOlliver/RepRapMicron/wiki/V0.04-Probe-Z-Axis-Construction).
+
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl</i>) which is derived from <i>maus_probe.scad</i>. Two additional constraining flexures need to be fitted to the Z Axis Driver, and these are in <i>maus_complementary_plate_C.stl</i>. The flexures are derived from <i>maus_complementary.scad</i> by setting the "plate" variable at the end of the file.
