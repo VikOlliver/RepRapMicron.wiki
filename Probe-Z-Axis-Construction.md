@@ -98,27 +98,16 @@ Repeat the process on the other side of the Axis Driver with the second Z Flexur
 
 Tighten all screws, taking care not to stress the flexures.
 
-## I got this far. Ignore the rest.
+### Probe Tip
+![image](https://github.com/user-attachments/assets/5316e7aa-1e13-41fa-9a86-372ced85028a)
 
-![image](https://github.com/user-attachments/assets/4fd93d07-e9f2-4b4f-aa81-eeaaaba1c02f)
+_Probe Tip in a Probe Jig_
 
-_Crimped hypodermic needle in Probe Arm groove_
-
-Take the needle or wire you will use as a tip and lay it in the groove on the Probe Arm with 10mm of its tip overhanging. Lay a fine bead of cyanoacrylate adhesive along the groove and allow it to cure.
-
-Insert an M3 x 15mm screw into the hole in the Probe Arm from the smooth side. Wrap the wire from the hypodermic (or acupuncture needle etc.) once around the M3 screw shaft clockwise as viewed from the screw tip. Put an M3 nut on the screw and wind it down until it holds the wire in place. Tighten the screw, driving the nut into the captive nut cavity in the Probe Arm and firmly trapping the wire in place. Trim excess wire. This provides a conductive path from the probe tip to the protruding screw.
-
-![image](https://github.com/user-attachments/assets/a705fb41-8752-4a79-8221-5899ea0e0398)
-
-_Probe Arm fitted with a tip made from a hypodermic needle_
-
-Holding the Probe Arm at its tip with pliers, use needle-nosed pliers or a haemostat to bend the protruding point down away from the groove by about 60 degrees. The objective is to bend the point down so that it can probe a surface, but not bend it so much that the view of it is obscured by the rest of the tip.
-
-To reduce vibration of the probe tip, cover the bend generously with hot melt adhesive above and below. Remove excess adhesive filaments with a flame.
-
-Electrochemically etched tips will need careful storage, and plans for a suitable box are available on GitHub.
+For the moment use the [V0.04 Probe Tip instructions](https://github.com/VikOlliver/RepRapMicron/wiki/V0.04-Probe-Z-Axis-Construction#probe-tip-points). The main difference is that the Probe Arm is shorter so it is not generally necessary to crimp an extension wire into a hypodermic needle. A more specific and detailed method explaining the use of the Probe Jig will be forthcoming.
 
 ![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
+
+_Completed Probe Z Axis with Probe Assembly fitted_
 
 The Probe Z Axis Assembly is now complete.
 
