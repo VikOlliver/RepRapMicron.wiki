@@ -117,4 +117,6 @@ Secure a Probe Tip in the Probe Assembly with washer and M3 nut. Secure the Prob
 
 Check conductivity between the Z Touch probe wire and the Probe Tip. You may wisely choose to remove the Probe Assembly again at this point to avoid stabbing yourself in the next steps.
 
-The Probe Z Axis Assembly is now ready to be integrated with the support structure.
+### Integration
+
+The Probe Z Axis Assembly is now ready to be integrated with the support structure. Note that in use the Z Axis is homed towards the maximum limit of motion, not towards zero. This prevents the Probe from being driven into the XY Table when homing, and causes positive Z values to be above the XY Table. Arrange your CNC or 3D printer software accordingly.
