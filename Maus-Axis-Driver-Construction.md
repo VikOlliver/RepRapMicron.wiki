@@ -1,7 +1,7 @@
 ## V0.05 Axis Driver
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right" />
 
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934).
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> and <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934).
 
 The earlier V0.04 Axis Driver Instructions still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
