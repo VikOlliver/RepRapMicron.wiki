@@ -77,11 +77,15 @@ _Aligned end of Axis Driver_
 
 By rotating the Axis Driver either electrically or by manually rotating the Flexure Coupling, align the driving end of the Axis Driver with the base of the driver's frame as shown in the image above. This is the driver's neutral position. This is necessary as the two Z Flexures are ****not**** interchangeable.
 
+<img width="632" height="474" alt="image" src="https://github.com/user-attachments/assets/b56fc5f1-8ae7-4c49-8aa1-bf51ba13ea32" />
+
 _Try-fitting a Z Flexure_
 
 Try-fit a Z Flexure to the Axis Driver using two 25mm M3 screws in the central two holes of the Z Flexure. Ensure that the forward plate on the flexure (with four holes in it) is resting flat on the top of the driven end of the Axis Driver. If it does not lay flat, try the other Z Flexure to see if you have the right one.
 
 Also check the protrusion of the M3 screw into the frame. If it looks likely to interfere with the driver's flexure mechanism, remember to add sufficient M3 washers under the screw heads during assembly to prevent them from interfering with the flexure mechanism. In this case it was determined one M3 washer was required.
+
+<img width="552" height="451" alt="image" src="https://github.com/user-attachments/assets/7db8efc2-05ff-485b-bca0-d638f0092614" />
 
 _Secured Z Flexure_
 
