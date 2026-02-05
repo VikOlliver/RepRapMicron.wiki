@@ -122,7 +122,7 @@ The Probe Z Axis Assembly is now complete.
 
 ### Testing
 
-Ensure the Probe Holder is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip. You may choose to remove the Probe Arm or the Probe Holder at this point to avoid stabbing yourself during later assembly.
+Secure a Probe Tip in the Probe Assembly with washer and M3 nut. Check conductivity between the Z Touch probe wire and the Probe Tip. You may wisely choose to remove the Probe Assembly again at this point to avoid stabbing yourself in the next steps.
 
 ![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
 
