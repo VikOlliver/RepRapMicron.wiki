@@ -88,7 +88,7 @@ Also check the protrusion of the M3 screw into the frame. If it looks likely to 
 
 _Secured Z Flexure_
 
-Put one M3 nut on each of the two 25mm screws, finger tight. The inside of the frame has a captive nut cavity. Carefully tighten the screws, causing the nut to be drawn into the cavities. Loosen the screws.
+Put one M3 nut on each of the two 25mm screws, finger tight (this will require tweezers or a strip of duct tape). The inside of the frame has a captive nut cavity. Carefully tighten the screws, causing the nut to be drawn into the cavities. Loosen the screws.
 
 The 25mm M3 screws and their washers can now be removed, and replaced with 20mm M3 screws if desired. These will not protrude into the flexure mechanism. Do not fully tighten them yet though.
 
