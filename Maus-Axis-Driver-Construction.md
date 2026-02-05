@@ -174,7 +174,7 @@ _Optional Tension Band Booster_
 
 If the bands or 'O' Rings are not supplying adequate tension to remove backlash when the Drive Nut is at its maximum distance up the Drive Screw, a Tension Band Booster may be required. This can also happen in use if the Bands stretch slightly.
 
-Raise the Drive Nut to the maximum elevation. Raise the cluster of Bands on one side with a utensil and insert the Tension Band Booster under them with the flanges pointing down. Repeat for the group of bands on the other side. No fastening is required as the booster is held in place by Band tension and the flanges. The Booster has holes that permit adjustment of the Nut Bare screws without removing the Booster.
+Raise the Drive Nut to the maximum elevation. Raise the cluster of Bands on one side with a utensil and insert the Tension Band Booster under them with the flanges pointing down. Repeat for the group of bands on the other side. No fastening is required as the booster is held in place by Band tension and the flanges. The Booster has holes that permit adjustment of the Nut Bar screws without removing the Booster.
 
 <img width="419" height="497" alt="image" src="https://github.com/user-attachments/assets/c942bfe8-582a-4ec6-b1d8-4c2a53c5f5b5" />
 
