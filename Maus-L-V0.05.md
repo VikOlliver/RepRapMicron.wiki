@@ -16,11 +16,11 @@ The benefits of this system are:
 
 ![Screenshot_20260118-132739~2](https://github.com/user-attachments/assets/65da2312-f2e4-4026-b3bd-63694487c5e5)
 
-The flexures used are in an arrangement similar to an artist's pantograph, but with three points of contact on the driven and driving ends to keep them parallel. Thus it is a form of parallel bar linkage.
+The flexures used are in an arrangement similar to an artist's pantograph, but with three points of contact on the driven and driving ends to keep them parallel. Thus it is a form of parallel bar linkage. The assembly instructions [are here](https://github.com/VikOlliver/RepRapMicron/wiki/Maus-Axis-Driver-Construction).
 
 ![Screenshot_20260118-133407~2](https://github.com/user-attachments/assets/21c68b53-c18c-4bef-b22b-f88a6c731ed7)
 
-As this allows motion in two axes, the Z Axis Driver is fitted with complementary flexures to limit motion to only the Z direction. This also substantially reduces vibration on the Z Probe and results in greater precision.
+As this allows motion in two axes, the Z Axis Driver is fitted with complementary flexures to limit motion to only the Z direction. This also substantially reduces vibration on the Z Probe and results in greater precision. Assembly details for the Z Axis can be [found here](https://github.com/VikOlliver/RepRapMicron/wiki/Probe-Z-Axis-Construction).
 
 Because of the rigid link to the Y axis, a complementary flexure is now needed to link the Axis Driver to the X axis.
 
