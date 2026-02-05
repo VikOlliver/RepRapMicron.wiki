@@ -6,7 +6,7 @@ The benefits of this system are:
 
 * No software compensation is required for accurate positioning, allowing existing CNC hardware and software to be used over the full working volume.
 
-* The Drive Screw used is always the same distance from the central flexure. This reduces load on the motor allowing the mechanism to move at greater acceleration and speed.
+* The Drive Screw used is always the same horizontal distance from the central flexure. This reduces load on the motor allowing the mechanism to move at greater acceleration and speed.
 
 * The compound nature of the flexure mechanism adds more constraint perpendicular to the axis of motion in one plane perpendicular to the axis of motion.
 
