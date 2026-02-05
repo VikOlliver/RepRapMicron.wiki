@@ -9,9 +9,8 @@ The Probe Assembly consists of a blade with a vertical slot referred to as the P
 
 Additionally, a Probe Jig is provided on the sheet, which is used to hold the Probe Tip in alignment when fitting it and to subsequently protect it during integration with the Probe Assembly.
 
-<img width="512" height="351" alt="image" src="https://github.com/user-attachments/assets/1d9ed7e4-c876-4ec0-af5e-6d803a066f96" />
-
-![image](https://github.com/user-attachments/assets/433c11bf-3045-4f54-9552-33d4909c6854)
+![image](https://github.com/user-attachments/assets/1d9ed7e4-c876-4ec0-af5e-6d803a066f96)
+![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
 
 ### Part Preparation
 
@@ -119,20 +118,12 @@ To reduce vibration of the probe tip, cover the bend generously with hot melt ad
 
 Electrochemically etched tips will need careful storage, and plans for a suitable box are available on GitHub.
 
-![image](https://github.com/user-attachments/assets/e5168bb2-47c0-4704-8684-bb03803ac316)
-
-_Probe Arm/Probe Tip and short Dupont cable connected to Probe Holder_
-
-Twist one end of the Z Touch probe wire from the CNC controller into a loop that will fit an M3 screw. Put the screw on the Probe Arm into the hole in the Probe Holder. Slip the loop of wire over the protruding end of the screw followed by a washer and secure with an M3 nut.
-
-It is often useful to be able to disconnect the Z Touch probe wire to manually measure resistance on the tip, and the oft-used Dupont jumper wire is generally not very robust. Also, it is convenient to completely remove the Probe Holder from the Probe Rails when changing the Probe Arm. So it makes sense to make a short cable out of heavier wire with the loop on one end and a Dupont plug on the other, which can be readily connected and disconnected.
-
-A 5.5mm nut driver is handy for fastening or undoing this nut, but do not over-tighten or it will be difficult to make fine manual adjustments to the angle of the Probe Arm.
-
 The Probe Z Axis Assembly is now complete.
 
 ### Testing
 
 Ensure the Probe Holder is firmly clamped by the Probe Rails. Check conductivity between the Z Touch probe wire and the Probe Tip. You may choose to remove the Probe Arm or the Probe Holder at this point to avoid stabbing yourself during later assembly.
+
+![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
 
 The Probe Z Axis Assembly is now ready to be integrated with the support structure.
