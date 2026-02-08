@@ -22,7 +22,7 @@ The objective has two related parts: To create a macro scale 3D printed micron f
 # Background
 ![image](https://github.com/user-attachments/assets/1117fefc-e405-4ab7-bd2a-c1083ba4295a)
 
-_A 1.3mm "Hello World" mechanically etched in Sharpie Marker on glass slide_
+_A 1.3mm "Hello World" mechanically etched in Sharpie Marker on glass slide mid-2025_
 
 Precision manufacturing began somewhere in the 1700's, and the first micron scale electronic devices were fabricated from silicon in the 1960’s. The [Intel 4004](https://en.wikipedia.org/wiki/Intel_4004), for example, was made with a precision of 10μm. Ever since then the technology focused largely on silicon, with fabrication systems becoming ever more complex, esoteric, and costly. The techniques used are difficult for the average hobbyist to manage, and in many cases are downright dangerous.
 
