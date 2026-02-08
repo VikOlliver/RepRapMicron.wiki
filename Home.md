@@ -1,6 +1,6 @@
 # μRepRap - The RepRapMicron
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across (accuracy is highest at the centre) and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
+The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across (accuracy is highest at the centre) and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
 
 <p>
 
@@ -24,11 +24,11 @@ The objective has two related parts: To create a macro scale 3D printed micron f
 
 _A 1.3mm "Hello World" mechanically etched in Sharpie Marker on glass slide mid-2025_
 
-Precision manufacturing began somewhere in the 1700's, and the first micron scale electronic devices were fabricated from silicon in the 1960’s. The [Intel 4004](https://en.wikipedia.org/wiki/Intel_4004), for example, was made with a precision of 10μm. Ever since then the technology focused largely on silicon, with fabrication systems becoming ever more complex, esoteric, and costly. The techniques used are difficult for the average hobbyist to manage, and in many cases are downright dangerous.
+Precision manufacturing began somewhere in the 1700's, and the first micron scale electronic devices were fabricated from silicon in the 1960’s. The [Intel 4004](https://en.wikipedia.org/wiki/Intel_4004), for example, was made with a feature size of 10μm. Ever since then the technology focused largely on silicon, with fabrication systems becoming ever more complex, esoteric, and costly. The techniques used are difficult for the average hobbyist to manage, and in many cases are downright dangerous.
 
 In biology and medicine, equipment to measure and manipulate objects on the micron scale are relatively common - though these devices tend to be large, specialized, and expensive. Recently though, microscope platforms capable of sub-micron resolution were developed by [The OpenFlexure Project](https://openflexure.org), and these have created an interesting opportunity for developing micron scale fabrication.
 
-If micron scale manufacturing can be achieved by RepRap-like technology, it is likely that these fields will be advanced in the same way that manufacturing was by the RepRap. The biological sciences will gain from inexpensive, rapidly-evolving equipment. The microelectronics field will regain the potential for independent communities develop on the micron scale, and break away from its fixation on silicon as its main platform. As with 3D printing, there will certainly be new developments in fields that do not currently even exist.
+If micron scale manufacturing can be achieved by RepRap-like technology, it is likely that these fields will be advanced in the same way that desktop fabrication was by the RepRap. The biological sciences will gain from inexpensive, rapidly-evolving equipment. The microelectronics field will regain the potential for independent communities develop on the micron scale, and break away from its fixation on silicon as its main platform. As with 3D printing, there will certainly be new developments in fields that do not currently even exist.
 
 There is also the possibility (and intent) that this technology could replicate in the future at a yet smaller scale.
 
@@ -58,21 +58,21 @@ For the moment USB microscopes are sufficient to observe the initial Z probe hei
 
 # 3-Axis Control
 
-The axes are driven by 400-step NEMA17 stepper motors. The driving hardware and firmware is left to user preference, though existimg developments assume interactive control using GCODE on a serial connection. Arduino GRBL is adequate.
+The axes are driven by 400-step NEMA17 stepper motors, but 200-step motors will get quite close to 1μm. The driving hardware and firmware is left to user preference, though existing developments assume interactive control using GCODE on a serial connection. Arduino GRBL is adequate.
 
 # Probe Print Head
 
-The probe is used as a Z touch sensor, engraving tool, and deposition head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently robust to use subtractively on resist-covered surfaces such as Sharpie marker on a glass slide..
+The probe is used as a Z touch sensor, engraving tool, and deposition head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently robust to use subtractively on resist-covered surfaces such as Sharpie marker on a glass slide.
 
 For fine deposition an electrochemically etched wire point is recommended. Instructions for fabrication with minimal equipment are in the Probe documentation.
 
 # Building Materials
 
-Additive fabrication is currently implemented by transferring minute quantities of UV printer resin with the probe. The reservoir is a smeared layer of resin. The probe accepts this resin by capillary action. When depositing, capillary action forms relatively consistent droplets. The number of consecutively deposited droplets and their consistency depend on the qualities of the resin and probe, but 15μm droplets are achievable.
+Additive fabrication is currently implemented by transferring minute quantities of "Top Coat" UV nail gel resin with the probe. The reservoir is a smeared layer of resin. The probe accepts this resin by capillary action. When depositing, capillary action forms relatively consistent droplets. The number of consecutively deposited droplets and their consistency depend on the qualities of the resin and probe, but sub-15μm droplets are achievable.
 
 Other resins and ionic gels may also be used. A UV LED in the print bed operated by the hardware controller sets the resin.
 
-Note that thin layers of 3D printer UV resin do not readily set in air as oxygen neutralises the activated photoinitiator. There are additional curing agents that may be used, a shielding gas or water will prevent deactivation, or the resin object may be fully cured with heat.
+****Note:**** Thin layers of 3D printer UV resin do not readily set in air as oxygen neutralises the activated photoinitiator.
 
 Other substances may be transferred. They key limitation is that their solvent should not evaporate during deposition.
 
