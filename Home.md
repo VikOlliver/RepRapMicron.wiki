@@ -10,9 +10,9 @@ The best documented prototype "Maus C" V0.04 (essentially a debugged V0.03) has 
 
 <br clear=all>
 
-![image](https://github.com/user-attachments/assets/c90612cf-21a4-4a7b-aa05-5a8bb65e541f)
+![image](https://github.com/user-attachments/assets/6653488e-c352-46e9-ba1a-bec3b3af690f)
 
-_A finished Maus 'C' V0.02 μRepRap. V0.03 is similar, image to follow._
+_Current Maus 'C' V0.05 μRepRap, in development Feb 2026_
 
 # Overview
 Microelectronics and Micro-electromechanical Systems (MEMS) are essential components of most of the electronic wizardry we use in our everyday lives, whether we realise it or not. In the way that RepRap brought Open 3D fabrication to the masses, the aim of the µRepRap Project is to bring users the same capabilities on a much smaller scale and allow those components to evolve in the same way. The solution is effectively a very precise and compact CNC machine.
