@@ -140,7 +140,7 @@ _Fastening the lock nut on the Drive Screw_
 
 Until the lock nuts are secured, avoid rotating the top nut on the Drive Screw or the Drive Screw itself.
 
-Using a small tool, rotate the lower lock nut up the Drive Screw until it is pressed against the upper nut. Using a pair of fine pliers, haemostats, or even 5.5mm spanners etc., tighten the two upper nuts together. When they are successfully tightened it should be possible to rotate the Drive Shaft back and forth by turning only the lower nut. If this causes the lower nut to come undone, the nuts were not tightened together sufficiently.
+Using a small tool, rotate the lower lock nut up the Drive Screw until it is pressed against the upper nut. Using a pair of fine pliers, haemostats, or even 5.5mm spanners etc., tighten the two upper nuts together. When they are successfully tightened it should be possible to rotate the Drive Screw back and forth by turning only the lower nut. If this causes the lower nut to come undone, the nuts were not tightened together sufficiently.
 
 Connect the Motor to a convenient controller and drive the Motor so that the Drive nut travels up and down the shaft a couple of millimetres. Repeat this two or three times. If the Drive Screw does not rotate evenly it may be necessary to re-centre the Nut Bars and/or the Frame Trio. Then carefully tighten the screws in the Nut Bars and Motor Pillar Assembly. Do this on alternate screws to ensure even loading.
 
