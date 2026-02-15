@@ -48,7 +48,7 @@ Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It 
 
 _Motor with coupling, Motor Pillar Assembly, and optional Spacers_
 
-The Motor needs to fit into the Motor Pillar Assembly such that the Coupling is recessed into the central circular hole by approximately 1mm. The number and size of Spacers required to achieve this will depend on the length of the Motor's shaft. It may be necessary to print additional Spacers, or scale vertically to suit your Motor. In this example a 4mm and 5mm Spacer were required for a Motor with a shaft length of 22mm.
+The Motor needs to fit into the Motor Pillar Assembly such that the Coupling is recessed into the central circular hole by approximately 1mm. The number and size of Spacers required to achieve this will depend on the length of the Motor's shaft. It may be necessary to print additional Spacers, or scale vertically to suit your Motor. In this example a 4mm and 5mm Spacer were required for a Motor with a shaft length of 24mm.
 
 <img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/82bfad05-4106-461d-918a-1ee0b10ade64" />
 
