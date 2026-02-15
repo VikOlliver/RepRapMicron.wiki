@@ -1,13 +1,15 @@
 ## V0.05 Axis Driver
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right" />
 
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> and <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934).
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> and <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934). Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA filament is adequate.
 
 The earlier V0.04 Axis Driver Instructions still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
 If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
 
-Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Three of these completed assemblies are needed, and they are identical.
+Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Ideally the NEMA17 should have 400 steps/rev. 200 steps/rev will give adequate horizontal spacing but will not allow as much flexibility in creating the desired thickness of a resin layer.
+
+Three of these completed assemblies are needed, and they are identical.
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
@@ -38,7 +40,7 @@ Take the Limit Switch Wires you will be using on the CNC Controller for this axi
 
 _Fitting Flexure Coupling to NEMA17 - note coupling is held by static face of the clamp_
 
-Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. Gentle pressure from squeezing with a clamp will suffice, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
+Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft. If the 3D print suffers from "elephant's foot" where the first layer is overly thick, ream the first millimetre or two with a 6mm drill bit. Gentle pressure from squeezing with a clamp should suffice to push the Coupling onto the motor shaft, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
 
 Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It may be necessary to push down on one side or the other to achieve this if the initial fitting was not perfectly square on.
 
