@@ -87,6 +87,10 @@ The gist of each section is to prepare any parts requiring hand tooling, insert 
 
 Not all sizes of M3 screw are available everywhere. In most cases a slightly longer screw will work, though some washers may be needed under the screw head to stop the screw shaft from, say, obstructing a moving flexure. In extremis, there's always the hacksaw.
 
+![image](https://github.com/user-attachments/assets/367c243d-2c18-4195-a5b1-581dc1947c79)
+
+_The easy way to insert M3 nuts into cavities_
+
 When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them for use as a handle. When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot - insert them with needle-nosed pliers or a haemostat if you have fat fingers. Push nuts the rest of the way into the slot with a small screwdriver or similar, then poke a pointed object into the screw hole and use that to align the nut.
 
 There is some inconsistency with the size of M3 nuts. If your nuts are small and keep inconveniently falling out, apply a small quantity of weak adhesive to them.
