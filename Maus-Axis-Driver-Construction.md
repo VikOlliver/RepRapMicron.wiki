@@ -84,6 +84,8 @@ _Inserting nuts into the underside of the Frame Trio_
 
 Insert five M3 nuts into the five hexagonal nut cavities on the Frame Trio. Be careful to avoid stressing the flexures in the Frame Trio when inserting nuts; it is best to lay the Frame Trio upside down on the edge of a bench, supporting the overhang with one hand. Use a 50mm M3 screw to press the nuts home.
 
+Not all axes will use all nuts, but they are much easier to insert now than when the Axis Driver is assembled.
+
 <img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/c4090fa2-9a2d-4abd-859e-ff18e6b7767f" />
 
 _Insertion of nuts into the top side of the Frame Trio_
