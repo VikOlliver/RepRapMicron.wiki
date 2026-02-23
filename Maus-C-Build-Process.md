@@ -71,8 +71,7 @@ The glass slides are standard cheap soda glass microscope slides. Coated in Shar
 ## 3D Printed Components
 Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:
 * Axis Driver (three of)
-* Maus Complementary A
-* Maus Complementary B
+* Maus Complementary plates A, B, and C
 * Maus Probe
 
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
