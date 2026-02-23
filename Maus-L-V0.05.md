@@ -1,4 +1,4 @@
-The V0.05 "Maus L" is in active development. This is a μRepRap design using flexures that give the Axis Drivers linear (the "L" in "Maus L") movement on all axes rather than relying on pivoting flexure joints that approximate linear movement over short arcs.
+The V0.05 "Maus L" is an interim development that uses the Axis Drivers from the upcoming V0.05 PIKA μRepRap. The V0.05 Axis Driver uses flexures that give the Axis Drivers linear (the "L" in "Maus L") movement on all axes rather than relying on pivoting flexure joints that approximate linear movement over short arcs.
 
 ## Linear Movement Benefits
 
@@ -28,19 +28,19 @@ Because of the rigid link to the Y axis, a complementary flexure is now needed t
 
 While the Axis Drivers are theoretically capable of 8mm of movement, this was limited by the dimensions of the V0.04 XY Table. This has been improved, and relevant clearance on other parts added.
 
-These changes handily provide the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation,though this is not a major issue. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are ongoing.
+These changes handily provide the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation,though this is not a major issue. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are implemented in the PIKA design.
 
 ## Bed Levelling
 
 Another improvement is the addition of simple hardware bed levelling. This is achieved by placing spring washers between the Stage and XY Table on the four securing screws. Levelling is achieved by touch probing several locations to determine an average slope for the X and Y directions, and tightening or losening the relevant securing screws until sufficient consistency is achieved.
 
-A potential improvement is to make the securing screws more readily accessible, and more widely spaced.
+A potential improvement for PIKA is to make the securing screws more readily accessible, and more widely spaced.
 
 ![Screenshot_20260118-135823~2](https://github.com/user-attachments/assets/dee47f89-5169-4b4e-aad8-829d499fa50e)
 
-The Stage assembly has been sigificantly simplified, and combined with a Complementary Flexure for the X Axis Driver allowing X and Y to move independently. The Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
+The Stage assembly has been significantly simplified, and combined with a Complementary Flexure for the X Axis Driver allowing X and Y to move independently. The Ground Probe has been replaced with a wired connection to a magnetic slide clamp, providing a larger and clearer working area, and more clearance on the Z Touch Ground Probe.
 
-It is hoped to produce a version of the frame as a single piece print, or perhaps only two sub-assemblies to be connected.
+It is hoped to produce a version of the frame as a single piece print for PIKA, integrating the Z Tower in the process.
 
 ## X & Y Driver Supports And Z Tower
 
@@ -48,7 +48,7 @@ The X and Y Driver Supports have been moved 10mm up the XY Table Frame because o
 
 ![Screenshot_20260118-143042~2](https://github.com/user-attachments/assets/ce6dd947-e8b4-4a12-80c8-2e19977266ac)
 
-The Z Tower also needed a redesign, and its stability was increased. Note that the 3mm acrylic baseplate used was too flexible, and a 10-unit square Metriccano beam was bolted on to add rigidity as a temporary measure.
+The Z Tower also needed a redesign, and its stability was increased. Note that the 3mm acrylic baseplate used was too flexible, and a 10-unit square Metriccano beam was bolted on to add rigidity as a temporary measure. PIKA will not require a baseplate.
 
 ## Change of Resin Type
 
