@@ -4,7 +4,7 @@ The µRepRap is intended to be a RepRap capable of micron (1/1000th of a millime
 
 <p>
 
-Current [["Maus L" V0.05 hardware|Maus-L-V0.05]] in early testing is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 5mm cubic volume (max. theoretical is 8mm), though this is still being quantified. Vertical motion measurements and the accuracy of resin deposition are yet to be determined but are likely to be similar to V0.04 due to commonality of hardware.
+Current [["MAUS L" V0.05 hardware|Maus-L-V0.05]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 5mm cubic volume (max. theoretical is 8mm). Vertical motion measurements and the accuracy of resin deposition are yet to be determined but are likely to be similar to V0.04 due to commonality of hardware. This is a very functional design that is a transitional step of V0.05 to the Print In-place Kinematic Assembly, PIKA.
 
 The best documented prototype "Maus C" V0.04 (essentially a debugged V0.03) has achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
 
@@ -12,7 +12,7 @@ The best documented prototype "Maus C" V0.04 (essentially a debugged V0.03) has 
 
 ![image](https://github.com/user-attachments/assets/6653488e-c352-46e9-ba1a-bec3b3af690f)
 
-_Current Maus 'C' V0.05 μRepRap, in development Feb 2026_
+_Maus 'L' V0.05 μRepRap, in development Feb 2026_
 
 # Overview
 Microelectronics and Micro-electromechanical Systems (MEMS) are essential components of most of the electronic wizardry we use in our everyday lives, whether we realise it or not. In the way that RepRap brought Open 3D fabrication to the masses, the aim of the µRepRap Project is to bring users the same capabilities on a much smaller scale and allow those components to evolve in the same way. The solution is effectively a very precise and compact CNC machine.
