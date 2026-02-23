@@ -28,7 +28,7 @@ Because of the rigid link to the Y axis, a complementary flexure is now needed t
 
 While the Axis Drivers are theoretically capable of 8mm of movement, this was limited by the dimensions of the V0.04 XY Table. This has been improved, and relevant clearance on other parts added.
 
-These changes handily provide the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation,though this is not a major issue. Modifications to fit a larger stage with greater frame rigidity and reduce rotation are implemented in the PIKA design.
+These changes handily provide the second degree of constraint needed by the X and Y Axis Drivers. It also requires other redesigns as it had no constraint over rotation,though this is not a major issue. Modifications to fit a larger stage with greater frame rigidity and reduced rotation are implemented in the PIKA design.
 
 ## Bed Levelling
 
