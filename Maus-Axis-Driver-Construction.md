@@ -9,7 +9,7 @@ If there should be any dangling pieces of filament on the Axis Driver flexures, 
 
 Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Ideally the NEMA17 should have 400 steps/rev. 200 steps/rev will give adequate horizontal spacing but will not allow as much flexibility in creating the desired thickness of a resin layer.
 
-Three of these completed assemblies are needed, and they are identical. However PIKA and MAUS drivers have one different part: The Motor Pillar. On MAUS this has three row of holes on its Metriccano blocks, and on PIKA 2 rows.
+Three of these completed assemblies are needed, and they are identical. However PIKA and MAUS drivers have one different part: The Motor Pillar (top right of image below). On MAUS this has three row of holes on its Metriccano blocks, and on PIKA 2 rows.
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
