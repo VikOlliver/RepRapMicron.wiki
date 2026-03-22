@@ -40,11 +40,11 @@ Take the Limit Switch Wires you will be using on the CNC Controller for this axi
 
 _Fitting Flexure Coupling to NEMA17 - note coupling is held by static face of the clamp_
 
-Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm, and you may find it convenient to mark this off on the shaft.
+Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm maximum, and you may find it convenient to mark this off on the shaft. The shaft's hole is gently tapered, and the exact distance will vary depending on the quality of your print and the exact diameter of the shaft.
 
 **Note: The coupling is held by static face of the clamp.**
 
-If the 3D print suffers from "elephant's foot" where the first layer is overly thick, ream the first millimetre or two with a 5mm drill bit. Gentle pressure from squeezing with a clamp should suffice to push the Coupling onto the motor shaft, or a more percussive approach may be taken with careful deployment of a soft-faced mallet.
+If the 3D print suffers from "elephant's foot" where the first layer is overly thick, ream the first millimetre or two with a 5mm drill bit. Hand pressure for a snug fit is generally sufficient. Failing that, gentle pressure from squeezing with a clamp should suffice to push the Coupling onto the motor shaft, or a more percussive approach may be taken with **careful** deployment of a soft-faced mallet. If you crack it, prise it off and print a new one.
 
 Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It may be necessary to push down on one side or the other to achieve this if the initial fitting was not perfectly square on.
 
