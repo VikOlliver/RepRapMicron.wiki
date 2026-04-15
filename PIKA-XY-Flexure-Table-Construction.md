@@ -4,11 +4,11 @@
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right"> The PIKA XY Flexure Table is a 3D printable stage that can move freely by up to 8mm in the X and Y axes without moving significantly - even on the micron scale - in the Z axis. The X axis flexures and frame are printed as a single piece. The Y axis is fitted to the top with three adjustable screws that level the integrated Stage. It requires three [[Axis Drivers|Maus-Axis-Driver-Construction]].
 
-== Part Preparation ==
+## Part Preparation
 
 With a small screwdriver sweep the insides of all nut slot cavities and ensure that the screw holes are clear.
 
-== Assembly ==
+## Assembly
 
 Take the square Base and insert eight M3 nuts into the cavities in its underside.
 
