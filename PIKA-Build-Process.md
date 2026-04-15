@@ -71,7 +71,7 @@ Rough tips be fabricated from hypodermic needles or acupuncture needles and are 
 The glass slides are standard cheap soda glass microscope slides. Coated in Sharpie Marker they form a surface that can be scratched and easily reused during testing. For more precise work a [[print bed is constructed|Preparing-A-Glass-Slide-Print-Bed]] on a glass slide with an aluminium foil resin reservoir from which the probe tip can be recharged like a dip pen.
 
 ## 3D Printed Components
-Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only on some printers. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. ==Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:==
+Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only on some printers. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. __Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:__
 
 * Axis Driver (three of)
 * flexure_linear_coupling (three of)
@@ -81,7 +81,7 @@ Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 h
 
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
 
-**Note:** The prints may be tidied, particularly the screw and nut hole. But flexures have fine detail that you may remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
+**Note:** The prints may be tidied, particularly the screw and nut holes. But flexures have fine detail that you may be tempted to remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them excess, and they will still function if it is present.
 
 ## Metriccano
 Metriccano is a system of generic 3D printed parts perforated by M3 holes on a 10mm grid that can be used for rapid prototyping. This is used throughout the μRepRap design, and is similar in concept to the English 'Metriccano' and American 'Erector Set' construction toys. It allows parts to be easily added, shifted, and replaced when developing prototypes as well as making an educational toy for children. It is available in the 'library' directory in the μRepRap OpenSCAD source code should you wish to customise or steal parts.
