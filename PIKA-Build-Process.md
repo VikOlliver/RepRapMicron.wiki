@@ -3,7 +3,7 @@
 # Overview
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-PIKA (Printable In-place Kinematic Assembly) is a µRepRap with the majority of the XY Table designed to be 3D printed in one piece without support on a conventional FFF printer using PLA filament. It marks a departure from the MAUS design in that it is designed for a specific purpose rather than a general μRepRap prototyping kit.
+PIKA (Printable In-place Kinematic Assembly) is a µRepRap with the majority of the XY Table designed to be 3D printed in one piece without support on a conventional FFF printer using PLA filament. It marks a departure from the MAUS design in that it is designed for a specific purpose rather than a general μRepRap prototyping kit. It still uses the existing MAUS Axis Drivers with only a slight mounting point change on one part.
 
 <br clear=all>
 
