@@ -21,14 +21,12 @@ Click the links below for construction details on the major components of the sy
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One should ideally have at least 8Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential. Test and measurements of output will require a bench microscope.
 
-To view the video output of the microscopes, using the [mpv video player](https://mpv.io/) was found more convenient than the vendor's app. One instance is run for each video device, and mpv supports keyboard macros for zoom/pan etc. It is uncluttered, free, Open Source, runs on multiple platforms, and integrates well with user-developed software.
+Two windows will be required to display the video output of the microscopes, preferably with zoom/pan capabilities. MPV or VLC are suitable applications, and many vendors supply their own software. However, few will manage multiple devices and the author ended up writing a simple CV2/PyQT utility to suit their own esoteric requirements.
 
 ## CNC Control System
 The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diameter output shafts approximately 23mm long. The shafts can be round or have a flat. If motors with a different shaft length are used, the 5mm thick NEMA Plate can be omitted, a different length Drive Screw used, the thickness of the Motor Pillar Mount's base changed in OpenSCAD (motor_base_thick, maus_axis_driver.scad) or a combination of those. Note that some adjustment of screw lengths will be required.
 
-A caveat for large NEMA17 motors is that the Z Axis Driver only has limited room underneath it for the motor body. For very tall NEAM17 motors, 3-hole Metriccano strips are used as a shim to raise the driver assembly.
-
-For I/O the CNC Controller needs to support Z Touch, Normally Open max & min limit inputs, and have one spare output capable of driving a 20mA UV LED.
+For I/O the CNC Controller needs to support Normally Open max & min limit inputs, have one spare output capable of driving a 20mA UV LED, and optionally a Z Touch input.
 
 Note that the NEMA17 motors in the assembly instruction illustrations are somewhat over-specified, and smaller ones will suffice.
 
@@ -62,24 +60,27 @@ You may find useful:
 
 ## Consumables
 
-The probe tip and the prepared glass slide used by RepRap are considered consumable.
+The probe tip and the prepared glass slide used by μRepRap are considered consumable.
 
-Rough tips can be fabricated from hypodermic needles or acupuncture needles and are ideal for initial experience with the hardware when the chance of a probe being abused or accidentally destroyed is quite high. Fine tips are created by an amazingly simple electrolysis process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where the jig for holding the wire in the electrolysis cell can be found.
+Rough tips be fabricated from hypodermic needles or acupuncture needles and are ideal for initial experience with the hardware when the chance of a probe being abused or accidentally destroyed is quite high. Fine tips are created by an amazingly simple electrolysis process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where the jig for holding the wire in the electrolysis cell can be found.
 
 The glass slides are standard cheap soda glass microscope slides. Coated in Sharpie Marker they form a surface that can be scratched and easily reused during testing. For more precise work a [[print bed is constructed|Preparing-A-Glass-Slide-Print-Bed]] on a glass slide with an aluminium foil resin reservoir from which the probe tip can be recharged like a dip pen.
 
 ## 3D Printed Components
-Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:
+Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only on some printers. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. ==Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:==
+
 * Axis Driver (three of)
-* Maus Complementary plates A, B, and C
-* Maus Probe
+* flexure_linear_coupling (three of)
+* pika_xy sheets 1 & 2
+* pika_probe
+* microscope_clamps
 
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
 
-**Note:** The prints may be tidied, but be careful with the Axis Driver as it has fine detail that you may remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
+**Note:** The prints may be tidied, particularly the screw and nut hole. But flexures have fine detail that you may remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them.
 
 ## Metriccano
-Metriccano is a system of generic 3D printed parts perforated by 3mm holes on a 10mm grid that can be used for rapid prototyping. This is used throughout the Maus design, and is similar in concept to the English 'Metriccano' and American 'Erector Set' construction toys. It allows parts to be easily added, shifted, and replaced when developing prototypes as well as making an educational toy for children. It is available in the 'library' directory in the Maus OpenSCAD source code should you wish to customise or steal parts.
+Metriccano is a system of generic 3D printed parts perforated by M3 holes on a 10mm grid that can be used for rapid prototyping. This is used throughout the μRepRap design, and is similar in concept to the English 'Metriccano' and American 'Erector Set' construction toys. It allows parts to be easily added, shifted, and replaced when developing prototypes as well as making an educational toy for children. It is available in the 'library' directory in the μRepRap OpenSCAD source code should you wish to customise or steal parts.
 
 ## General Notes On Assembly
 The gist of each section is to prepare any parts requiring hand tooling, insert captive parts, then assemble.
