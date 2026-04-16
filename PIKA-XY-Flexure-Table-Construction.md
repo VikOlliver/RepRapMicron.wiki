@@ -85,3 +85,19 @@ _Screwing the Base to the main body_
 
 Flip the Base over and place the main body on it. Use eight M3 x 15mm screws to secure the main body to the Base.
 
+<img width="708" height="515" alt="image" src="https://github.com/user-attachments/assets/ad523b43-4809-4a9f-967e-1f1bc0089106" />
+
+_Inserting captive nuts into Axis Driver Mounts_
+
+The framework has two Axis Driver Mounts, one on the left (Y) and one on the right (X). Take four M3 nuts and insert one into each of the four nut slots on the Mounts. Ensure that a screw can be inserted and removed from the captive nuts.
+
+<img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/799a5a23-3342-46fb-a0db-3c2e28781f45" />
+_Inserting captive nuts into Z tower sides_
+
+Insert two M3 nuts into the horizontal nut slots below the tall pillars on the Z Axis Mount.
+
+<img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/4a624058-e5e2-416e-b2a5-8c15c9931c90" />
+
+_Inserting captive nuts into the rear of the Z Axis Driver Mount_
+
+Insert two captive nuts into the vertical nut slots at the rear of the Z Driver Mount
