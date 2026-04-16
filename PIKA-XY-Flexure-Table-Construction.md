@@ -60,6 +60,14 @@ _Fitting the UV LED Strip to the Stage Window_
 
 With a piece of clear tape, fix the UV LED to the underside of the Stage such that the LED shines into the window. The wire for the LED should fit into a groove
 
+#### Set the Axis Drivers To Centre Position
+
+<img width="613" height="433" alt="image" src="https://github.com/user-attachments/assets/3527fe1e-269e-4605-9096-0190e1c572a4" />
+
+_Axis Driver set to central position_
+
+Ensure all the axis driver are at their central position as shown above. If manual movement of Axis Driver is require, this can be rapidly effected by pushing the Flexible Coupling with the side of a glue stick rod.
+
 ## Assembly
 
 <img width="607" height="454" alt="image" src="https://github.com/user-attachments/assets/42d213e4-1676-4181-83f9-f6a315318858" />
