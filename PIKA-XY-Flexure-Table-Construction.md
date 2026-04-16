@@ -53,6 +53,12 @@ _Inserting magnets into Stage_
 
 Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of the Stage. These __must__ sit below the Stage's surface. If they fit poorly, use a weak adhesive or very small spots of cyanoacrylate to secure them in place.
 
+<img width="648" height="479" alt="image" src="https://github.com/user-attachments/assets/cf7fc361-5677-4322-b355-9d9603e9e1f7" />
+
+_Fitting the UV LED Strip to the Stage Window_
+
+With a piece of clear tape, fix the UV LED to the underside of the Stage such that the LED shines into the window. The wire for the LED should fit into a groove
+
 ## Assembly
 
 <img width="607" height="454" alt="image" src="https://github.com/user-attachments/assets/42d213e4-1676-4181-83f9-f6a315318858" />
@@ -92,11 +98,12 @@ _Inserting captive nuts into Axis Driver Mounts_
 The framework has two Axis Driver Mounts, one on the left (Y) and one on the right (X). Take four M3 nuts and insert one into each of the four nut slots on the Mounts. Ensure that a screw can be inserted and removed from the captive nuts.
 
 <img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/799a5a23-3342-46fb-a0db-3c2e28781f45" />
+
 _Inserting captive nuts into Z tower sides_
 
 Insert two M3 nuts into the horizontal nut slots below the tall pillars on the Z Axis Mount.
 
-<img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/4a624058-e5e2-416e-b2a5-8c15c9931c90" />
+<img width="691" height="518" alt="image" src="https://github.com/user-attachments/assets/eff7bc15-2317-4cb4-8097-e8a255a9b109" />
 
 _Inserting captive nuts into the rear of the Z Axis Driver Mount_
 
