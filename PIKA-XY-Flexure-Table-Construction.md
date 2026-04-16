@@ -35,6 +35,10 @@ This provides the connection to the Touch Plate on the CNC controller, so select
 
 #### Clearing Holes
 
+<img width="800" height="467" alt="image" src="https://github.com/user-attachments/assets/cf39fa53-1fcd-41fb-99ec-aac65c6e877c" />
+
+_Sweeping printed debris from a nut slot_
+
 With a small screwdriver sweep the insides of all nut slot cavities and ensure that the screw holes are clear.
 
 <img width="519" height="394" alt="image" src="https://github.com/user-attachments/assets/a45d90ff-5368-4cb8-8856-c3999cb671c1" />
@@ -51,17 +55,33 @@ Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of t
 
 ## Assembly
 
+<img width="607" height="454" alt="image" src="https://github.com/user-attachments/assets/42d213e4-1676-4181-83f9-f6a315318858" />
+
+_Inserting nuts into Central Pillar_
+
+Insert three M3 nuts into the nut slots in the central Stage Pillar ensuring that the sides of the nuts are parallel to the sides of the nut slots. Note that the two slots on the left side are angled.
+
+<img width="615" height="444" alt="image" src="https://github.com/user-attachments/assets/d0a9209f-8a9f-49ab-91bb-c80e648bc16e" />
+
+_Temporarily retaining nuts in Central Pillar_
+
+Secure the nuts loosely in place with three convenient M3 screws to stop them falling out during the assembly process.
+
 <img width="574" height="430" alt="image" src="https://github.com/user-attachments/assets/f57b8295-f9e2-47e1-a229-dbbc6a56ea26" />
 
 _Inserting nuts in underside of Base_
 
 Take the square Base and insert eight M3 nuts into the cavities in its underside.
 
+<img width="597" height="425" alt="image" src="https://github.com/user-attachments/assets/4cf7bf8d-fdd7-4f8a-8ac6-92d10288b38f" />
+
+_Cutting away unwanted filament on X Axis Arm_
+
 Find the point on the main body where the X Axis Arm protrudes. You may find a pair of very thin filaments holding the arm in place. These only serve to prevent 3D printers from filling the structure if a brim is used during printing. Cut these off short.
 
+<img width="610" height="457" alt="image" src="https://github.com/user-attachments/assets/ec346767-423f-40f9-9b44-2320c075ee58" />
+
+_Screwing the Base to the main body_
+
 Flip the Base over and place the main body on it. Use eight M3 x 15mm screws to secure the main body to the Base.
-
-Insert three M3 nuts into the nut slots in the central Stage Pillar ensuring that the sides of the nuts are parallel to the sides of the nut slots. Note that the two slots on the left side are angled.
-
-Secure the nuts loosely in place with three convenient M3 screws to stop them falling out during the assembly process.
 
