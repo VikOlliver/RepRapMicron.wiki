@@ -39,13 +39,13 @@ With a small screwdriver sweep the insides of all nut slot cavities and ensure t
 
 <img width="519" height="394" alt="image" src="https://github.com/user-attachments/assets/a45d90ff-5368-4cb8-8856-c3999cb671c1" />
 
-__Removing hole supports from Stage underside__
+_Removing hole supports from Stage underside_
 
 Pick the hole supports from the underside of the three holes in the Stage. Ensure they are completely removed. __Note:__ the width of the Stage may vary across PIKA versions.
 
 <img width="525" height="402" alt="image" src="https://github.com/user-attachments/assets/c08659a9-a5d2-41d0-a1ba-e380f53a0e85" />
 
-__Inserting magnets into Stage__
+_Inserting magnets into Stage_
 
 Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of the Stage. These __must__ sit below the Stage's surface. If they fit poorly, use a weak adhesive or very small spots of cyanoacrylate to secure them in place.
 
@@ -53,7 +53,7 @@ Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of t
 
 <img width="574" height="430" alt="image" src="https://github.com/user-attachments/assets/f57b8295-f9e2-47e1-a229-dbbc6a56ea26" />
 
-__Inserting nuts in underside of Base__
+_Inserting nuts in underside of Base_
 
 Take the square Base and insert eight M3 nuts into the cavities in its underside.
 
