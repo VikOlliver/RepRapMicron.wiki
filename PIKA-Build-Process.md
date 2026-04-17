@@ -19,7 +19,7 @@ Click the links below for construction details on the major components of the sy
 
 * [Optics](#Optics)
 * [CNC Control System](#CNC-Control-System)
-* [[Axis Drivers|Maus-Axis-Driver-Construction]]
+* [[X and Y Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[XY Flexure Table and Stage|PIKA-XY-Flexure-Table-Construction]]
 * [[Probe Z Axis|Probe-Z-Axis-Construction]]
 * [Consumables (probe tips and slides)](#Consumables)
