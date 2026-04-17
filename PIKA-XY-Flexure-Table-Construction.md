@@ -124,10 +124,24 @@ Insert three M3 x 25mm screws into the three holes in the Stage, from the magnet
 
 _Fitting Stage to Centre Pillar_
 
-Remove the temporary screws from the Centre Pillar and screw the Stage on top. Leave 3mm clearance between the Sage and Centre Pillar.
+Remove the temporary screws from the Centre Pillar and screw the Stage on top. Leave 3mm clearance between the Stage and Centre Pillar.
 
 <img width="606" height="469" alt="image" src="https://github.com/user-attachments/assets/43dc298c-9d5a-4ae3-b83f-23ea582853ad" />
 
 _Checking spacing between Stage and Centre Pillar_
 
 This can be easily achieved by checking spacing with an M3 screw (or even easier with two screws held together with a bit of tape). If it is difficult to keep the centre spring in place during assembly, temporarily hold it with a piece of adhesive paper tape.
+
+<img width="548" height="429" alt="image" src="https://github.com/user-attachments/assets/cfa7097c-b5f0-42aa-9831-f7f7d4474e91" />
+
+_Aligning the Axis Driver to the central position_
+
+Take all three Axis Drivers and ensure that the Drive Nut is in the centre position of the Drive Screw as shown in the picture above. If you cannot conveniently rotate the motor electronically, a glue stick pressed against the Flexure Coupling will rotate it quite easily.
+
+<img width="587" height="436" alt="image" src="https://github.com/user-attachments/assets/516c360a-e79c-4066-980e-e2ac03dca22e" />
+
+_Correct positioning of Axis Driver driven end behind the X Linkage Plate_
+
+Try fit the X Axis Driver to the main body, ensuring that the driven end is **behind** the X Linkage Plate as shown in the image above.
+
+
