@@ -146,5 +146,7 @@ Try fit the X Axis Driver to the main body, ensuring that the driven end is **be
 
 <img width="580" height="438" alt="image" src="https://github.com/user-attachments/assets/3eaf077d-3225-496d-8f95-922eab86016b" />
 
+_Securing X Axis Driver Frame_
+
 Secure the frame of the X Axis Driver to the X Motor Mount using two M3 x 25mm screws.
 
