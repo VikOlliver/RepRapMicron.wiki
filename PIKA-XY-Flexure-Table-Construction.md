@@ -196,7 +196,7 @@ Using two M3 x 25mm screws horizontally and two M3 x 50mm screws vertically, sec
 
 _Inserting the Microscope Pole_
 
-Insert the 18mm x 230mm Microscope Pole into the brackets at the front of the main body. No fasteners are required.
+Insert the 16mm x 230mm Microscope Pole into the brackets at the front of the main body. No fasteners are required.
 
 <img width="428" height="419" alt="image" src="https://github.com/user-attachments/assets/139a362b-e3c7-4265-ac2d-8e5235188635" />
 
