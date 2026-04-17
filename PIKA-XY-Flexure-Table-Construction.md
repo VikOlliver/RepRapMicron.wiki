@@ -144,4 +144,7 @@ _Correct positioning of Axis Driver driven end behind the X Linkage Plate_
 
 Try fit the X Axis Driver to the main body, ensuring that the driven end is **behind** the X Linkage Plate as shown in the image above.
 
+<img width="580" height="438" alt="image" src="https://github.com/user-attachments/assets/3eaf077d-3225-496d-8f95-922eab86016b" />
+
+Secure the frame of the X Axis Driver to the X Motor Mount using two M3 x 25mm screws.
 
