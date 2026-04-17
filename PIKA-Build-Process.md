@@ -83,7 +83,7 @@ Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 h
 
 Names used in the assembly documentation will usually closely resemble the names used in the OpenSCAD design files.
 
-**Note:** The prints may be tidied, particularly the screw and nut holes. But flexures have fine detail that you may be tempted to remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove them excess, and they will still function if it is present.
+**Note:** The prints may be tidied, particularly the screw and nut holes. But flexures have fine detail that you may be tempted to remove thinking it is a defect. If you see loose filaments around any of the flexures on any part, just leave them. It is highly likely that the flexure will be damaged if you attempt to remove the excess, and they will still function if it is present.
 
 ## Metriccano
 Metriccano is a system of generic 3D printed parts perforated by M3 holes on a 10mm grid that can be used for rapid prototyping. This is used throughout the μRepRap design, and is similar in concept to the English 'Metriccano' and American 'Erector Set' construction toys. It allows parts to be easily added, shifted, and replaced when developing prototypes as well as making an educational toy for children. It is available in the 'library' directory in the μRepRap OpenSCAD source code should you wish to customise or steal parts.
