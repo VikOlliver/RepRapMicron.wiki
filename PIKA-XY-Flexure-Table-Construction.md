@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 # Overview
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right"> The PIKA XY Flexure Table is a 3D printable stage that can move freely by up to 8mm in the X and Y axes without moving significantly - even on the micron scale - in the Z axis. The X axis flexures and frame are printed as a single piece. The Y axis is fitted to the top with three adjustable screws that level the integrated Stage. It requires three [[Axis Drivers|Maus-Axis-Driver-Construction]]. Note that the Stage and Central pillar may have different dimensions on different PIKA variants, but that the assembly method is identical.
@@ -32,7 +30,11 @@ Strip the short ends of the wires and solder them to the UV LED strip's positive
 
 #### Ground Lead For Touch Probe
 
-This provides the connection to the Touch Plate on the CNC controller, so select a suitable lead. Onto the end of the lead solder an M8 steel washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief.
+<img width="437" height="305" alt="image" src="https://github.com/user-attachments/assets/b56179ef-a461-4bd7-899e-ca950a93d582" />
+
+_Z Touch Grounding probe made from an M8 plain steel washer_
+
+This provides the connection to the Touch Plate on the CNC controller, so select a suitable lead. Onto the end of the lead solder an M8 steel (plain steel or zinc plated) washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief.
 
 #### Clearing Holes
 
@@ -176,4 +178,28 @@ Attach the driving end of the X Axis Driver to the X Linkage Plate using two M3 
 
 _Attaching Y Axis Driver to main body. Note alignment of Y Linkage Plate_
 
-As with the X Axis Driver, attach the Y Axis Driver's frame to the main body with two M3 x 25mm screws. Again, ensure the Driver's driving end is **behind** the Y Linkage Plate.
+As with the X Axis Driver, attach the Y Axis Driver's frame to the main body with two M3 x 25mm screws. Again, ensure the Driver's driving end is **behind** the Y Linkage Plate. Then secure the bottom of the Y Axis Driver's Motor Pillar to the main body with two M3 x 25mm screws (not shown) in the same manner as you did with the X Axis Driver.
+
+<img width="583" height="425" alt="image" src="https://github.com/user-attachments/assets/3e0f9b21-44dc-4437-ae33-888ae588f68b" />
+
+_Attaching Y Axis Driver driven end to Y Linkage Plate_
+
+Attach the driving end of the Y Axis Driver to the Y Linkage Plate with two M3 x 12mm screws. Again, try to avoid any lateral tension. Note that the Y Linkage Plate's holes are elongated. If the height of the Stage is substantially adjusted during calibration, these two screws will need to be slackened and re-tightened to avoid stresses on the Y axis flexures.
+
+<img width="608" height="481" alt="image" src="https://github.com/user-attachments/assets/fb509989-2d0a-460d-93fb-5441438a45db" />
+
+_Attaching Z Axis Driver to the Z Tower_
+
+Using two M3 x 25mm screws horizontally and two M3 x 50mm screws vertically, secure the Z Axis Driver to the Z Tower as shown in the image above.
+
+<img width="567" height="432" alt="image" src="https://github.com/user-attachments/assets/3acca14c-f3e5-4509-b7f8-ac56c10e242c" />
+
+_Inserting the Microscope Pole_
+
+Insert the 18mm x 230mm Microscope Pole into the brackets at the front of the main body. No fasteners are required.
+
+<img width="428" height="419" alt="image" src="https://github.com/user-attachments/assets/139a362b-e3c7-4265-ac2d-8e5235188635" />
+
+_The completed PIKA μRepRap_
+
+Connect the stepper motors, limit switches (note that the Z Axis has the limit switch at maximum extent), Z Touch probe, and UV LED to the CNC controller. The PIKA μRepRap assembly is now complete and you can proceed with alignment. Congratulations.
