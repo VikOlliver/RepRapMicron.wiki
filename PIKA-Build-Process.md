@@ -21,7 +21,7 @@ Click the links below for construction details on the major components of the sy
 * [CNC Control System](#CNC-Control-System)
 * [[X and Y Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[XY Flexure Table and Stage|PIKA-XY-Flexure-Table-Construction]]
-* [[Probe Z Axis|Probe-Z-Axis-Construction]]
+* [[Probe-equipped Z Axis Driver|Probe-Z-Axis-Construction]]
 * [Consumables (probe tips and slides)](#Consumables)
 
 ## Optics
@@ -73,10 +73,10 @@ Rough tips be fabricated from hypodermic needles or acupuncture needles and are 
 The glass slides are standard cheap soda glass microscope slides. Coated in Sharpie Marker they form a surface that can be scratched and easily reused during testing. For more precise work a [[print bed is constructed|Preparing-A-Glass-Slide-Print-Bed]] on a glass slide with an aluminium foil resin reservoir from which the probe tip can be recharged like a dip pen.
 
 ## 3D Printed Components
-Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only on some printers. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. __Maus C print sheets are available [here on Printables](https://www.printables.com/model/1286343) (but can be compiled from Github source) are:__
+Parts were printed on a Prusa Mk4 with a 0.4mm nozzle, taking approximately 25 hours in total and using less than 500g of filament. The parts should be printed in plain PLA or eSun PLA+, 0.2mm layers, 2 perimeters, 4 top/bottom layers, 20% grid infill. The majority of parts need no support or brim, with the exception of the Flexible Linear Coupling which needs brim only on some printers. PLA with additives to give unusual finishes such as matt, roughened, metallic etc. will definitely not work. Others might, but have not been tested. Cheap 'PLA' tends to have a very low actual PLA content, so stick with a reputable brand. The following should be compiled and printed from Github source:
 
-* Axis Driver (three of)
-* flexure_linear_coupling (three of)
+* Axis Driver, three of, currently in the 'maus' subdirectory
+* flexure_linear_coupling, three of, currently in the 'maus' subdirectory
 * pika_xy sheets 1 & 2
 * pika_probe
 * microscope_clamps
