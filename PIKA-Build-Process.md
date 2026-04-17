@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 <img width="428" height="419" alt="image" src="https://github.com/user-attachments/assets/139a362b-e3c7-4265-ac2d-8e5235188635" />
 
 # Overview
