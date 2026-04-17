@@ -160,3 +160,20 @@ _Securing X Axis Driver Frame_
 
 Secure the frame of the X Axis Driver to the X Motor Mount using two M3 x 25mm screws.
 
+<img width="580" height="436" alt="image" src="https://github.com/user-attachments/assets/d80a305a-e740-4b16-a329-7743fbdd5c99" />
+
+_Securing the bottom of the X Axis Driver_
+
+Secure the underside of the X Axis Driver to the main body using two M3 x 25mm screws. Insertion of the lower screw may require a utensil.
+
+<img width="570" height="423" alt="image" src="https://github.com/user-attachments/assets/70c58bc3-f882-47b9-99f0-2669eb970f14" />
+
+_Attaching X Axis Driver to X Linkage Plate_
+
+Attach the driving end of the X Axis Driver to the X Linkage Plate using two M3 x 12mm screws. Try to tighten these screws evenly so as not to cause lateral strain on the X flexures.
+
+<img width="618" height="430" alt="image" src="https://github.com/user-attachments/assets/62d7d6cd-a0b4-4d31-b394-2c91d880b581" />
+
+_Attaching Y Axis Driver to main body. Note alignment of Y Linkage Plate_
+
+As with the X Axis Driver, attach the Y Axis Driver's frame to the main body with two M3 x 25mm screws. Again, ensure the Driver's driving end is **behind** the Y Linkage Plate.
