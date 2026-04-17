@@ -117,3 +117,17 @@ Insert two M3 nuts into the horizontal nut slots below the tall pillars on the Z
 _Inserting captive nuts into the rear of the Z Axis Driver Mount_
 
 Insert two captive nuts into the vertical nut slots at the rear of the Z Driver Mount
+
+Insert three M3 x 25mm screws into the three holes in the Stage, from the magnet side. Ensure that the screw heads are all below the level of the Stage surface. Take three springs and put them on the ends of the screws. Critical dimensions are that the spring should have a maximum compressed length of 2.5mm, a minimum uncompressed length of 6mm, and be wide enough to give complete generous clearance on an M3 screw. This particular build was done with 6.5mm dia x 10mm, 0.5mm wire section springs.
+
+<img width="631" height="407" alt="image" src="https://github.com/user-attachments/assets/c43499dd-3f3d-4711-b378-ef2a23d1dcf3" />
+
+_Fitting Stage to Centre Pillar_
+
+Remove the temporary screws from the Centre Pillar and screw the Stage on top. Leave 3mm clearance between the Sage and Centre Pillar.
+
+<img width="606" height="469" alt="image" src="https://github.com/user-attachments/assets/43dc298c-9d5a-4ae3-b83f-23ea582853ad" />
+
+_Checking spacing between Stage and Centre Pillar_
+
+This can be easily achieved by checking spacing with an M3 screw (or even easier with two screws held together with a bit of tape). If it is difficult to keep the centre spring in place during assembly, temporarily hold it with a piece of adhesive paper tape.
