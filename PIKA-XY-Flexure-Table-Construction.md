@@ -68,6 +68,16 @@ _Axis Driver set to central position_
 
 Ensure all the axis driver are at their central position as shown above. If manual movement of Axis Driver is require, this can be rapidly effected by pushing the Flexible Coupling with the side of a glue stick rod.
 
+#### Nuts in Axis Drivers
+
+The X and Y Axis Drivers each need a pair of nuts to be added. These will anchor the Axis Driver to the main body.
+
+<img width="361" height="441" alt="image" src="https://github.com/user-attachments/assets/6040a7f9-8fbb-4a33-aabb-f31b484f71b6" />
+
+_Nuts inserted in X and Y Axis Drivers_
+
+For each Axis Driver, insert two M3 nuts into the lower nut slots on the Axis Driver's Motor Pillars, as indicated above.
+
 ## Assembly
 
 <img width="607" height="454" alt="image" src="https://github.com/user-attachments/assets/42d213e4-1676-4181-83f9-f6a315318858" />
