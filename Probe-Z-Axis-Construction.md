@@ -4,7 +4,7 @@ These instructions are for PIKA, and MAUS V0.05. The [V0.04 instructions are her
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl</i>) which is derived from <i>maus_probe.scad</i>.
+The printed part plates for the Probe Assembly are found in the 3D print file (<i>maus_probe.stl or pika_probe.stl</i>) which is derived from <i>maus_probe.scad or pika_probe.scad</i>.
 
 Two additional constraining flexures need to be fitted to the Z Axis Driver, and these are in <i>maus_complementary_plate_C.stl</i>. The flexures are derived from <i>maus_complementary.scad</i> by setting the "plate" variable at the end of the file.
 
