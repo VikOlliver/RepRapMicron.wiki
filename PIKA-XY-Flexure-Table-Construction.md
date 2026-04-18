@@ -4,13 +4,11 @@
 
 <img width="810" height="599" alt="image" src="https://github.com/user-attachments/assets/f8569248-3048-4018-b617-a052d20ba7d0" />
 
-### Component Choices
+### Part Preparation
 
 The Stage holds a UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what to do, feel free to improvise) . Choose an LED strip that can have the LEDs cut off individually - some have a minimum cut size of more than one LED and are not suitable.
 
 The LED used by this particular prototype runs off 5V, and the CNC Controller supplies 12V. Therefore a 680 Ohm resistor was needed in series, not shown in these instructions. Otherwise, choose an appropriate combination for your CNC Controller.
-
-### Part Preparation
 
 A UV LED needs to be wired on flexible leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from a length of insulated copper wire and a washer. Various holes and slots need to be checked for printing debris.
 
@@ -36,7 +34,9 @@ Strip the short ends of the wires and solder them to the UV LED strip's positive
 
 _Z Touch Grounding probe made from an M8 plain steel washer_
 
-This provides the connection to the Touch Plate on the CNC controller, so select a suitable lead. Onto the end of the lead solder an M8 steel (plain steel or zinc plated) washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief.
+This provides the connection to the Touch Plate on the CNC controller, so select a suitable lead. The return path for the Touch Plate is attached to the Probe on the Z axis, for which you should have already selected a lead. If not, please read the [[Z Axis construction instructions|Probe-Z-Axis-Construction]] re _Grounding Wire_.
+
+Onto the end of the lead solder an M8 steel (plain steel or zinc plated) washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief.
 
 #### Clearing Holes
 
@@ -62,7 +62,7 @@ Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of t
 
 _Fitting the UV LED Strip to the Stage Window_
 
-With a piece of clear tape, fix the UV LED to the underside of the Stage such that the LED shines into the window. The wire for the LED should fit into a groove
+With a piece of thin adhesive tape, fix the UV LED to the underside of the Stage such that the LED shines into the window. The wire for the LED should fit into a groove
 
 #### Set the Axis Drivers To Centre Position
 
