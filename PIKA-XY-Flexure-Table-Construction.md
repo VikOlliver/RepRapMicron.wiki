@@ -2,6 +2,8 @@
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right"> The PIKA XY Flexure Table is a 3D printable stage that can move freely by up to 8mm in the X and Y axes without moving significantly - even on the micron scale - in the Z axis. The X axis flexures and frame are printed as a single piece. The Y axis is fitted to the top with three adjustable screws that level the integrated Stage. It requires three [[Axis Drivers|Maus-Axis-Driver-Construction]] (one fitted with [[Z Axis parts|Probe-Z-Axis-Construction]]) and the [[Microscope Pole|Maus-C-Support-And-Enclosure#microscope-clamp-assembly]]. Note that the Stage and Central Pillar may have different dimensions on different PIKA variants, but that the assembly method is identical.
 
+<img width="810" height="599" alt="image" src="https://github.com/user-attachments/assets/f8569248-3048-4018-b617-a052d20ba7d0" />
+
 ### Component Choices
 
 The Stage holds a UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what to do, feel free to improvise) . Choose an LED strip that can have the LEDs cut off individually - some have a minimum cut size of more than one LED and are not suitable.
