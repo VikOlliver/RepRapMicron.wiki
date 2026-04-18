@@ -43,9 +43,9 @@ Insert an M3 nut into the captive nut slot in the Probe Beam with the nut's side
 
 <img width="696" height="211" alt="image" src="https://github.com/user-attachments/assets/17d7b371-c6b6-4f78-950c-3dbcd32c3b66" />
 
-_Grounding Wire_
+_Z Touch Wire_
 
-This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put a mating connector on the lead you will use for the return wire on your CNC's Z Touch input. Put the bare end of the wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
+This simplifies the removal of the Probe Assembly when changing probes. Strip 12mm or so of the end a 50mm wire with a Dupont connector or similar on it (here an insulated 0.1" pin is used). Put a mating connector on the lead you will use for the return wire on your CNC's Z Touch input. Put the bare end of the Z Touch Wire half way through an M3 spring washer, fold the bare wire, and twist firmly together to secure the washer. Try to secure it in the middle of the unsplit part.
 
 <img width="660" height="534" alt="image" src="https://github.com/user-attachments/assets/c26ea625-9114-4b2c-a388-537f51b82fcd" />
 
@@ -71,9 +71,9 @@ Onto the end of the screw, add another M3 washer, an M3 spring washer, and an M3
 
 <img width="646" height="492" alt="image" src="https://github.com/user-attachments/assets/2554ffca-c9ff-4e02-acaf-085849893cc3" />
 
-_Securing Grounding Wire in Probe Shuttle_
+_Securing Z Touch Wire in Probe Shuttle_
 
-Temporarily secure the Grounding Wire washer in the circular depression in the Probe Shuttle with an M3 screw, M3 washer and M3 nut. This will prevent glue getting on the spring washer. Fix the Grounding Wire into the wire via on the Probe Shuttle with a flexible adhesive that you can remove if/when the Grounding Wire breaks. Remove temporary fasteners.
+Temporarily secure the Z Touch Wire washer in the circular depression in the Probe Shuttle with an M3 screw, M3 washer and M3 nut. This will prevent glue getting on the spring washer. Fix the Z Touch Wire into the wire via on the Probe Shuttle with a flexible adhesive that you can remove if/when the Z Touch Wire breaks. Remove temporary fasteners.
 
 <img width="660" height="448" alt="image" src="https://github.com/user-attachments/assets/4f0edd09-5a63-4eb1-a608-e423cd369e93" />
 
