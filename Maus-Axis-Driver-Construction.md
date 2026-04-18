@@ -26,7 +26,7 @@ Remove the tape and clean the thread.
 
 Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantity of thread locking adhesive to the thread adjacent to the head. Turn the nut all the way down to the head and tighten. Wipe off any excess adhesive.
 
-To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. If you have a 2.7mm bit, running that through first will make the 3mm bit less likely to bind. A little oil will help prevent the drill bit binding too. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
+To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. If you have a 2.7mm bit (7/64"), running that through first will make the 3mm bit less likely to bind. A little oil will help prevent the drill bit binding too. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
 
 ![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
