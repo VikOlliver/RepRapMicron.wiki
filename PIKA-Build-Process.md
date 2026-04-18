@@ -23,6 +23,8 @@ Click the links below for construction details on the major components of the sy
 * [[XY Flexure Table and Stage|PIKA-XY-Flexure-Table-Construction]]
 * [Consumables (probe tips and slides)](#Consumables)
 
+PIKA-specific files are [[on Printables||https://www.printables.com/model/1692745-reprapmicron-pika-micron-resolution-3d-printer]] though these will not be kept up to date between releases.
+
 ## Optics
 The prototype as built requires two USB Microscopes, self-illuminating, 30mm diameter cylindrical bodies. One should ideally have at least 8Mpixel resolution to observe the print area, the other can be of lesser quality and is used to gauge the approximate probe height. It is convenient if one of them can be obtained to fit a 16mm pole on a stand via a height adjustment system, but this is not essential. Test and measurements of output will require a bench microscope.
 
