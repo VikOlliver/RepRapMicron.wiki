@@ -120,6 +120,12 @@ _Inserting captive nuts into Axis Driver Mounts_
 
 The framework has two Axis Driver Mounts, one on the left (Y) and one on the right (X). Take four M3 nuts and insert one into each of the four nut slots on the Mounts. Ensure that a screw can be inserted and removed from the captive nuts.
 
+<img width="549" height="571" alt="image" src="https://github.com/user-attachments/assets/883935f3-1e0a-4041-b895-32029c1431ff" />
+
+_Motor Mount nut slot locations on later versions_
+
+**Note:** The Motor Mount nut slots have been moved slightly on later versions to make them easier to access
+
 <img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/799a5a23-3342-46fb-a0db-3c2e28781f45" />
 
 _Inserting captive nuts into Z tower sides_
