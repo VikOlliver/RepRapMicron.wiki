@@ -10,7 +10,7 @@ The Stage holds a UV LED in its central Light Well. A diffuse UV source is prefe
 
 The LED used by this particular prototype runs off 5V, and the CNC Controller supplies 12V. Therefore a 680 Ohm resistor was needed in series, not shown in these instructions. Otherwise, choose an appropriate combination for your CNC Controller.
 
-A UV LED needs to be wired on flexible leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from a length of insulated copper wire and a washer. Various holes and slots need to be checked for printing debris.
+A UV LED needs to be wired on flexible multi-strand leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from a length of multi-strand insulated copper wire and a washer. Various holes and slots need to be checked for printing debris.
 
 #### Wire Up The UV LED
 
