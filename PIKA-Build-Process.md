@@ -100,6 +100,10 @@ _The easy way to insert M3 nuts into cavities_
 
 Varying tolerances on 3D printers and nuts will often make them difficult to insert. When inserting M3 nuts into cavities face first, it often helps to screw an M3 x 50mm screw into them for use as a handle. If necessary, tap them home with a small hammer or similar improvised tool.
 
-When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. The nuts will attempt to rotate as they are inserted, and jam in the slot. Insert them with needle-nosed pliers, tweezers, or a haemostat if you have fat fingers. Push nuts the rest of the way into the slot with a small screwdriver or similar, pushing the nut on each side of the slot to keep it going straight in. Poke a pointed object into the screw hole and use that to align the nut. Note that, depending on individual 3D printer output, considerable force may be necessary for insertion. Sometimes you just need to hit it home.
+<img width="515" height="387" alt="image" src="https://github.com/user-attachments/assets/351b5789-4519-4db6-ad05-57d3de7f8f2f" />
+
+_Using a Nut Tool to insert a nut into a slot_
+
+When inserting M3 nuts edge first, it is essential that the sides of the nut are in parallel with the sides of the nut slot. The nuts will attempt to rotate as they are inserted, and jam in the slot. Insert them with needle-nosed pliers, tweezers, or a haemostat if you have fat fingers. Push nuts the rest of the way into the slot with a [Nut Tool](https://github.com/VikOlliver/RepRapMicron/blob/main/library/nut_tool.scad). Poke a pointed object into the screw hole and use that to align the nut. Note that, depending on individual 3D printer output, considerable force may be necessary for insertion. Sometimes you just need to hit it home.
 
 Note: If the nut is being particularly stubborn and parallel jaw pliers of some description are available, these can be used to push the nut in with another nut. However, this is typically an indication that you are attempting to push the nut in the wrong orientation. Make sure the corner of the nut is as close to the centre of the slot as possible.
