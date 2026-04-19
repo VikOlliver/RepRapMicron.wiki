@@ -100,7 +100,7 @@ Secure the nuts loosely in place with three convenient M3 screws to stop them fa
 
 _Inserting nuts in underside of Base_
 
-Take the square Base and insert eight M3 nuts into the cavities in its underside.
+Take the square Base and insert eight M3 nuts into the cavities in its underside. Ensure the nuts are fully seated into the bottom of their cavity (see [[General Notes On Assembly|PIKA-Build-Process#general-notes-on-assembly]]).
 
 <img width="597" height="425" alt="image" src="https://github.com/user-attachments/assets/4cf7bf8d-fdd7-4f8a-8ac6-92d10288b38f" />
 
