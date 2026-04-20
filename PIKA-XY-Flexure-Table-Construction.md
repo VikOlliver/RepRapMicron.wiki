@@ -14,7 +14,7 @@ A UV LED needs to be wired on flexible multi-strand leads and mounted. A groundi
 
 #### Wire Up The UV LED
 
-Take a length of 8mm LED UV strip light, and hold it up to the underside of the Stage Top. Cut off one segment.Well.
+Take a length of 8mm LED UV strip light and cut off one segment, including solder pads on the segment.
 
 Take each of the wires that will connect the UV LED to the CNC Controller and wind them closely 10 times around a small screwdriver shaft, leaving about 50mm of unwound excess at one end. Apply heat with flame or heat gun, and allow to cool for 30 second before slipping the wire off the shaft. They should maintain a coil. Using this coiled wire will place minimal force on the Stage when it moves.
 
