@@ -36,7 +36,7 @@ _Z Touch Grounding probe made from an M8 plain steel washer_
 
 This provides the connection to the Touch Plate on the CNC controller, so select a suitable lead. The return path for the Touch Plate is attached to the Probe on the Z axis, for which you should have already selected a lead. If not, please read the [[Z Axis construction instructions|Probe-Z-Axis-Construction]] re _Z Touch Wire_.
 
-Onto the end of the lead solder an M8 steel (plain steel or zinc plated) washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief.
+Onto the end of the lead solder an M8 steel (plain steel or zinc plated) washer such that the lead passes over the centre of the washer. Stick the lead to the opposite edge of the washer to the soldering using a generous quantity of hot melt adhesive. The intention is to provide the lead with strain relief. Ideally, the lead should be coiled in the same way as the UV LED wires.
 
 #### Clearing Holes
 
