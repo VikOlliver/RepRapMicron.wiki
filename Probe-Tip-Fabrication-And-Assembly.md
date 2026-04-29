@@ -67,7 +67,7 @@ For Stainless Steel the etchant is a 5% by weight solution of plain table salt (
 
 Etching can be carried out without acid, but interfering by-products will build up rapidly and the salt solution will need to be frequently changed. Once diluted in the electrolyte, the acid is **relatively** benign.
 
-During development 5% nitric acid was optionally used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
+During development 5% nitric acid was optionally used to roughen the surface of the probe's shaft so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
 
 ## Electrolyte Container
 
