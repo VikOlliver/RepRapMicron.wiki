@@ -57,7 +57,7 @@ An optical microscope of at least 100x is most useful for checking the quality o
 
 ## Wire Selection
 
-The wire used may vary. The majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
+The wire used may vary. The majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These and similar suitable materials are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
 
 Note that online suppliers will frequently misrepresent tinned copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. The latter is a composite material made from metals that are not compatible with the etching process.
 
