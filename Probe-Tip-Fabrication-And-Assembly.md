@@ -2,12 +2,29 @@
 
 # Under Construction
 
-The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm provides a mechanism to attach the delicate Probe Tip, and provide a connection between Probe Tip and an input port on the control board.
+The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm provides a mechanism to attach the delicate Probe Tip, and provide a connection between Probe Tip and the control board. Tips may be used for subtractive machining, manipulation, depositing resins and other fluids, and scanning or sensing.
 
-The process is to print the Probe Head file, and then prepare an etched Probe Tip or secure a less accurate ready-made alternative, The Tip is then attached to the Arm using a jig, and then joined to the Z Head Assembly for affixing to the Z Axis Driver,
+The process was developed to use unrestricted, common materials, and require minimal skill from the maker. The Probe Head file parts are 3D printed from PLA, and an etched Probe Tip or less accurate ready-made alternative prepared. The Tip is then attached to the Arm using a jig, and then joined to the Z Head Assembly for affixing to the Z Axis Driver. Generally, the probe is conductive, and is typically connected to the RepRapMicron's CNC Controller "Z Touch" inputs but can also be an output.
 
-# Probe Fabrication
+# Simple Probe Fabrication
 
 For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of 0.5mm hypodermic needles, or a 24-28 gauge acupuncture needle.
 
 If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade.
+
+# Probe Etching
+
+For a finer probe, a wire is electrochemically etched to a point with the required dimensions and properties. A fine, fragile, spire-like point may be required for biological manipulation or microelectronics. A short, robust conical tip for etching, and a ogival point with a roughened body for depositing UV-curing resin. The geometry of the probe tip is determined by the depth to which the probe is immersed in the electrolyte, which may be a multi-stage process. The surface finish is determined by the type of electrolyte used.
+
+## Wire Selection
+
+The wire used may vary, the majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
+
+Note that online suppliers will frequently misrepresent tinned copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. The latter is a composite material made from metals that are not compatible with the etching process.
+
+## Electrolyte Etchant
+
+For Stainless Steel the etchant is a 5% by weight solution of plain table salt (sodium chloride) in water. To this 3% by volume of 28% hydrochloric acid is added. This is a very corrosive material that emits irritating fumes that should not be breathed in. It is generally sold as "Spirit of Salt" at hardware stores for removal of concrete splashes. Needless to say, read and obey the precautions on the container.
+
+During development 5% nitric acid was used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
+
