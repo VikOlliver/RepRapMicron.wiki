@@ -33,7 +33,7 @@ The following basic items are needed to etch the probe tip. Substitutions can be
 * Acid-proof non-conductive container approx 50ml-100ml to fit bowl of teaspoon
 * 0.3mm diameter stainless or Nichrome wire
 * 2x Croc leads
-* AAA battery pack with switch
+* AAA (alkaline) battery pack with switch
 * Aluminium foil
 * Plain table salt (iodised is OK)
 * Hydrochloric acid ("Spirit of Salt")
