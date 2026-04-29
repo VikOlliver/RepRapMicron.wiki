@@ -14,7 +14,9 @@ If removing the needle from a hypodermic, note that they are generally held by a
 
 # Probe Etching
 
-For a finer probe, a wire is electrochemically etched to a point with the required dimensions and properties. A fine, fragile, spire-like point may be required for biological manipulation or microelectronics. A short, robust conical tip for etching, and a ogival point with a roughened body for depositing UV-curing resin. The geometry of the probe tip is determined by the depth to which the probe is immersed in the electrolyte, which may be a multi-stage process. The surface finish is determined by the type of electrolyte used.
+For a finer probe, a wire is electrochemically etched to a point with the required dimensions and properties. A fine, fragile, spire-like point may be required for biological manipulation or microelectronics. A short, robust conical tip for etching, and a ogival point with a roughened body for depositing UV-curing resin. 
+
+To make a tip an electrode is put in a container of electrolyte, the wire is clamped at the appropriate depth in the electrolyte, and a current is passed through the wire. This causes the wire to dissolve rapidly in a controlled manner. The geometry of the probe tip is determined by the depth to which the probe is immersed in the electrolyte, which may be a multi-stage process. The surface finish is determined by the type of electrolyte used.
 
 ## Wire Selection
 
@@ -28,3 +30,10 @@ For Stainless Steel the etchant is a 5% by weight solution of plain table salt (
 
 During development 5% nitric acid was used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
 
+## Electrolyte Container
+
+## Electrode
+
+## Power Source
+
+## Probe Cleaning
