@@ -2,6 +2,8 @@
 
 # Under Construction
 
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
+
 _Best complete process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where a jig for holding the wire in the electrolysis cell can be found._
 
 
