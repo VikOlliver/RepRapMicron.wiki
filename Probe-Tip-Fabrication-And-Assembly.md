@@ -65,7 +65,7 @@ Note that online suppliers will frequently misrepresent tinned copper wire (part
 
 For Stainless Steel the etchant is a 5% by weight solution of plain table salt (sodium chloride) in water. To this 3% by volume of 28% hydrochloric acid is added. This is a very corrosive material that emits irritating fumes that should not be breathed in. It is generally sold as "Spirit of Salt" at hardware stores for removal of concrete splashes. Needless to say, read and obey the precautions on the container.
 
-Etching can be carried out without acid, but interfering by-products will build up rapidly and the salt solution will need to be frequently changed.
+Etching can be carried out without acid, but interfering by-products will build up rapidly and the salt solution will need to be frequently changed. Once diluted in the electrolyte, the acid is **relatively** benign.
 
 During development 5% nitric acid was optionally used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
 
