@@ -69,7 +69,7 @@ You may find useful:
 
 The probe tip and the prepared glass slide used by μRepRap are considered consumable.
 
-Rough tips be fabricated from hypodermic needles or acupuncture needles and are ideal for initial experience with the hardware when the chance of a probe being abused or accidentally destroyed is quite high. Fine tips are created by an amazingly simple electrolysis process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where the jig for holding the wire in the electrolysis cell can be found.
+Rough tips be fabricated from hypodermic needles or acupuncture needles and are ideal for initial experience with the hardware when the chance of a probe being abused or accidentally destroyed is quite high. Fine tips are created by an [[amazingly simple electrolysis process|Probe-Tip-Fabrication-And-Assembly]]. 
 
 The glass slides are standard cheap soda glass microscope slides. Coated in Sharpie Marker they form a surface that can be scratched and easily reused during testing. For more precise work a [[print bed is constructed|Preparing-A-Glass-Slide-Print-Bed]] on a glass slide with an aluminium foil resin reservoir from which the probe tip can be recharged like a dip pen.
 
