@@ -23,9 +23,41 @@ For a finer probe, a wire is electrochemically etched to a point with the requir
 
 To make a tip an electrode is put in a container of electrolyte, the wire is clamped at the appropriate depth in the electrolyte, and a current is passed through the wire. This causes the wire to dissolve rapidly in a controlled manner. The geometry of the probe tip is determined by the depth to which the probe is immersed in the electrolyte, which may be a multi-stage process. The surface finish is determined by the type of electrolyte used.
 
+## Equipment
+
+The following basic items are needed to etch the probe tip. Substitutions can be made i.e. lab bench PSU for the battery pack etc.:
+
+* RepRapMicron
+* Z Axis Driver with Probe Dipper
+* Sacrificial stainless steel teaspoon
+* Acid-proof non-conductive container approx 50ml-100ml to fit bowl of teaspoon
+* 0.3mm diameter stainless or Nichrome wire
+* 2x Croc leads
+* AAA battery pack with switch
+* Aluminium foil
+* Plain table salt (iodised is OK)
+* Hydrochloric acid ("Spirit of Salt")
+* Pipette or similar to measure acid
+
+The following may be useful:
+
+* Tweezers
+* Large bench magnifier and light
+* Ammeter
+* Voltmeter
+* Clamps
+* Isopropyl alcohol
+* Hairdryer/blower
+* Blocks for cribbing
+* Rigid foam block
+* Absorbent rag for spillages
+* Another caffeinated beverage
+
+An optical microscope of at least 100x is most useful for checking the quality of the finished probe tip. Common USB microscopes do not generally have sufficient resolution and their quoted magnification is meaningless.
+
 ## Wire Selection
 
-The wire used may vary, the majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
+The wire used may vary. The majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
 
 Note that online suppliers will frequently misrepresent tinned copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. The latter is a composite material made from metals that are not compatible with the etching process.
 
@@ -33,7 +65,9 @@ Note that online suppliers will frequently misrepresent tinned copper wire (part
 
 For Stainless Steel the etchant is a 5% by weight solution of plain table salt (sodium chloride) in water. To this 3% by volume of 28% hydrochloric acid is added. This is a very corrosive material that emits irritating fumes that should not be breathed in. It is generally sold as "Spirit of Salt" at hardware stores for removal of concrete splashes. Needless to say, read and obey the precautions on the container.
 
-During development 5% nitric acid was used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
+Etching can be carried out without acid, but interfering by-products will build up rapidly and the salt solution will need to be frequently changed.
+
+During development 5% nitric acid was optionally used to roughen the surface of the probe so that the maximum amount of resin could adhere to deposition probes. Unfortunately nitric acid is a restricted material in many localities due to its use in the manufacture of clandestine explosives.
 
 ## Electrolyte Container
 
