@@ -108,7 +108,7 @@ Tighten all screws, taking care not to stress the flexures.
 
 _Probe Tip in a Probe Jig_
 
-For the moment use the [V0.04 Probe Tip instructions](https://github.com/VikOlliver/RepRapMicron/wiki/V0.04-Probe-Z-Axis-Construction#probe-tip-points). The main difference is that the Probe Arm is shorter so it is not generally necessary to crimp an extension wire into a hypodermic needle. A more specific and detailed method explaining the use of the Probe Jig will be forthcoming.
+For the moment use the [V0.04 Probe Tip instructions](https://github.com/VikOlliver/RepRapMicron/wiki/V0.04-Probe-Z-Axis-Construction#probe-tip-points). The main difference is that the Probe Arm is shorter so it is not generally necessary to crimp an extension wire into a hypodermic needle. A more specific and detailed method explaining the use of the Probe Jig [[will be forthcoming|Probe-Tip-Fabrication-And-Assembly]].
 
 ![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
 
