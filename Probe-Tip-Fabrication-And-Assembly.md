@@ -55,10 +55,10 @@ The following basic items are needed to etch the probe tip. Substitutions can be
 * Plain table salt (iodised is OK)
 * Hydrochloric acid ("Spirit of Salt")
 * Pipette or similar to measure acid
+* Tweezers
 
 The following may be useful:
 
-* Tweezers
 * Large bench magnifier and light
 * Ammeter
 * Voltmeter
