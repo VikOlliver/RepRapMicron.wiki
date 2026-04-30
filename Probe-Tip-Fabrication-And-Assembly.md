@@ -49,6 +49,7 @@ The following basic items are needed to etch the probe tip. Substitutions can be
 * Z Axis Driver with Probe Dipper
 * Sacrificial stainless steel teaspoon
 * Hammer and vise
+* Good side-cutters
 * Acid-proof non-conductive container approx 50ml-100ml to fit bowl of teaspoon
 * 0.3mm diameter stainless or Nichrome wire
 * 2x Croc leads
@@ -56,8 +57,10 @@ The following basic items are needed to etch the probe tip. Substitutions can be
 * Aluminium foil
 * Plain table salt (iodised is OK)
 * Hydrochloric acid ("Spirit of Salt")
+* Acetone or isopropyl alcohol
 * Pipette or similar to measure acid
 * Tweezers
+* Paper tissues
 
 The following may be useful:
 
@@ -112,9 +115,21 @@ The switch is almost essential for reliability and timing purposes.
 
 GCODE Repo?
 
+## Z Axis Driver
+
+Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. Mount it securely to the bench and leave the stepper motor connected to the CNC controller.
+
+The Probe Dipper can be used either way up. Determine which way round will allow you to best fit your Electrolyte Container below the Axis Driver. Insert an M3 nut into the lower nut cavity and screw it to the underside of the Axis Driver in place of the Probe Assembly.
+
 # Probe Etching Process
 
-Early probes were made by hand in an unreliable and intuitive manner with many failures. While this provided many insights, a reliable and repeatable process was needed. The following process was used to make an initial set of very similar probes:
+Early probes were made by hand in an unreliable and intuitive manner with frequent failures. While this provided many insights, a reliable and repeatable method was needed. The following process was used to make a set of very similar probes:
+
+## Prepare Wire
+
+The wire must be untarnished, straight, grease-free, and cut cleanly with good side-cutters.
+
+Pull the wire through a tissue moistened with isopropyl alcohol to straighten and clean, and cut off approximately 70mm. Bend the last 15mm at right angles. This bend will make positioning the wire easier and denote which end can be freely handled.
 
 ## Probe Cleaning
 
