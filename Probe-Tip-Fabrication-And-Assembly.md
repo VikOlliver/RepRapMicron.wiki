@@ -15,7 +15,11 @@ The process was developed to use unrestricted, common materials, and require min
 
 # Simple Probe Fabrication
 
-For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of 0.5mm hypodermic needles, or a 24-28 gauge acupuncture needle.
+<img width="498" height="409" alt="image" src="https://github.com/user-attachments/assets/e4d5c3cf-fb7f-4310-8484-3d0055a719a0" />
+
+_Probe Tip made from a 0.5mm diameter hypodermic needle_
+
+For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of a 0.5mm hypodermic needle, or a 24-28 gauge acupuncture needle. If one is broken while familiarity is being achieved with the μRepRap, little effort has been expended.
 
 If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade.
 
