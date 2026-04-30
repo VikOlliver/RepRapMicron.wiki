@@ -13,11 +13,17 @@ The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm pr
 
 The process was developed to use unrestricted, common materials, and require minimal skill from the maker. The Probe Head parts are 3D printed from PLA, and an etched Probe Tip or less accurate ready-made alternative prepared. The Tip is then attached to the Arm using a jig, and then joined to the Z Head Assembly for affixing to the Z Axis Driver. Generally, the probe is conductive, and is typically connected to the RepRapMicron's CNC Controller "Z Touch" inputs but can also be an output.
 
+# 3D Printed Components
+
+<img width="694" height="504" alt="image" src="https://github.com/user-attachments/assets/31411de2-913f-463f-9dcd-ce9cc63e4908" />
+
+Ensure you have printed the STL file from [[Pika Probe|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_probe.scad]], which is part of the [[Probe-Z-Axis-Construction]]. These parts may be printed in standard PLA and need no support material.
+
 # Simple Probe Fabrication
 
 <img width="498" height="409" alt="image" src="https://github.com/user-attachments/assets/e4d5c3cf-fb7f-4310-8484-3d0055a719a0" />
 
-_Probe Tip made from a 0.5mm diameter hypodermic needle_
+_Probe Arm with Tip made from a 0.5mm diameter hypodermic needle_
 
 For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of a 0.5mm hypodermic needle, or a 24-28 gauge acupuncture needle. If one is broken while familiarity is being achieved with the μRepRap, little effort has been expended.
 
