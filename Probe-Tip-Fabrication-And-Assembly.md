@@ -84,7 +84,7 @@ During development 5% nitric acid was optionally used to roughen the surface of 
 
 A 60ml urine sample pot (unused) was found to be most useful, though a laboratory 100ml beaker could certainly be used. The pot is acid-resistant, is sufficiently rough to attach a croc clip to, and has a lid allowing shaking and easy storage without having to decant the electrolyte. The container should allow for a depth of approximately 40mm of electrolyte.
 
-## Electrode
+## Spoon-based Electrode
 
 <img width="481" height="334" alt="image" src="https://github.com/user-attachments/assets/ee039486-832a-4a20-8067-69556ff2a7e7" />
 
