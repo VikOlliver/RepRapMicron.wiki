@@ -21,7 +21,7 @@ _Probe Tip made from a 0.5mm diameter hypodermic needle_
 
 For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of a 0.5mm hypodermic needle, or a 24-28 gauge acupuncture needle. If one is broken while familiarity is being achieved with the μRepRap, little effort has been expended.
 
-If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade. Then proceed to [Probe Tip Assembly](#probe-tip-assembly).
+If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade. Then proceed to [Probe Tip Assembly](#probe-arm-assembly).
 
 # Probe Etching Tools & Materials
 
@@ -98,4 +98,4 @@ Do not leave the electrode in the electrolyte longer than necessary. It will be 
 
 ## Probe Cleaning
 
-## Probe Tip Assembly
+## Probe Arm Assembly
