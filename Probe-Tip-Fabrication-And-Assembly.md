@@ -1,3 +1,5 @@
+<img width="482" height="376" alt="image" src="https://github.com/user-attachments/assets/d700a3ad-d582-4e7b-8ca4-91f6c477a59e" />
+
 # Overview
 
 # Under Construction
@@ -5,7 +7,6 @@
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 _Best complete process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where a jig for holding the wire in the electrolysis cell can be found. However that process requires some skill and experimentation._
-
 
 The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm provides a mechanism to attach the delicate Probe Tip, and provide a connection between Probe Tip and the control board. Tips may be used for subtractive machining, manipulation, depositing resins and other fluids, and scanning or sensing.
 
