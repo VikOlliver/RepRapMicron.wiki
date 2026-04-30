@@ -68,7 +68,6 @@ The following may be useful:
 * Ammeter
 * Voltmeter
 * Clamps
-* Isopropyl alcohol
 * Hairdryer/blower
 * Blocks for cribbing
 * Rigid foam block
