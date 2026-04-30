@@ -25,6 +25,10 @@ If removing the needle from a hypodermic, note that they are generally held by a
 
 # Probe Etching
 
+<img width="343" height="510" alt="image" src="https://github.com/user-attachments/assets/79da480d-917a-4035-95bb-7e03f6271a21" />
+
+_Using the μRepRap Z Axis to automate precise probe etching_
+
 For a finer probe, a wire is electrochemically etched to a point with the required dimensions and properties. A fine, fragile, spire-like point may be required for biological manipulation or microelectronics. A short, robust conical tip for etching, and a ogival point with a roughened body for depositing UV-curing resin. 
 
 To make a tip an electrode is put in a container of electrolyte, the wire is clamped at the appropriate depth in the electrolyte, and a current is passed through the wire. This causes the wire to dissolve rapidly in a controlled manner. The geometry of the probe tip is determined by the depth to which the probe is immersed in the electrolyte, which may be a multi-stage process. The surface finish is determined by the type of electrolyte used.
