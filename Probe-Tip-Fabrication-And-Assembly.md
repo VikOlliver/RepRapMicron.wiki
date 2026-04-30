@@ -40,6 +40,7 @@ The following basic items are needed to etch the probe tip. Substitutions can be
 * RepRapMicron
 * Z Axis Driver with Probe Dipper
 * Sacrificial stainless steel teaspoon
+* Hammer and vise
 * Acid-proof non-conductive container approx 50ml-100ml to fit bowl of teaspoon
 * 0.3mm diameter stainless or Nichrome wire
 * 2x Croc leads
@@ -84,6 +85,14 @@ During development 5% nitric acid was optionally used to roughen the surface of 
 A 60ml urine sample pot (unused) was found to be most useful, though a laboratory 100ml beaker could certainly be used. The pot is acid-resistant, is sufficiently rough to attach a croc clip to, and has a lid allowing shaking and easy storage without having to decant the electrolyte. The container should allow for a depth of approximately 40mm of electrolyte.
 
 ## Electrode
+
+<img width="481" height="334" alt="image" src="https://github.com/user-attachments/assets/ee039486-832a-4a20-8067-69556ff2a7e7" />
+
+_Bent and beaten stainless steel teaspoon used as an electrode_
+
+The electrode used here is a generic stainless steel spoon obtained from a charity shop. The spoon is bent, beaten, and crushed using a hammer and vise. The result should be a wide, flat electrode that sits on the bottom of the pot. It must be stable in that position. With the plastic pot, the cathode lead's croc clip was used to clip the spoon's handle to the lip of the container to stabilize it.
+
+Do not leave the electrode in the electrolyte longer than necessary. It will be slowly degraded by the hydrochloric acid, and then there is no spoon. After removing the spoon, dry it with a disposable cloth and clean under running water with an abrasive pad before storing.
 
 ## Power Source
 
