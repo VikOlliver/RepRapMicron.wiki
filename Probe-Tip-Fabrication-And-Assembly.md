@@ -116,4 +116,8 @@ Early probes were made by hand in an unreliable and intuitive manner with many f
 
 ## Probe Cleaning
 
-## Probe Arm Assembly
+As soon as the Probe Tip has been etched it must be washed in very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry.
+
+Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
+
+# Probe Arm Assembly
