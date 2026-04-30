@@ -102,6 +102,18 @@ Do not leave the electrode in the electrolyte longer than necessary. It will be 
 
 ## Power Source
 
+The power source used here is 3 AAA alkaline batteries with a switch. Be aware that using other power sources that theoretically have the same voltage will not produce the same results. Battery voltage drops under load, and batteries have an internal resistance that affects the current in the electrolysis cell.
+
+The switch is almost essential for reliability and timing purposes.
+
+## Etching Software
+
+GCODE Repo?
+
+# Probe Etching Process
+
+Early probes were made by hand in an unreliable and intuitive manner with many failures. While this provided many insights, a reliable and repeatable process was needed. The following process was used to make an initial set of very similar probes:
+
 ## Probe Cleaning
 
 ## Probe Arm Assembly
