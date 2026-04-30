@@ -23,7 +23,7 @@ For initial experimentation, it is suggested that a pre-made expendable probe ti
 
 If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade.
 
-# Probe Etching
+# Probe Etching Tools & Materials
 
 <img width="343" height="510" alt="image" src="https://github.com/user-attachments/assets/79da480d-917a-4035-95bb-7e03f6271a21" />
 
