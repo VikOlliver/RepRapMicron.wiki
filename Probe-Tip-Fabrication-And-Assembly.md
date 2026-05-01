@@ -106,6 +106,10 @@ Do not leave the electrode in the electrolyte longer than necessary. It will be 
 
 ## Power Source
 
+<img width="430" height="356" alt="image" src="https://github.com/user-attachments/assets/5aa82680-0f07-4945-b0f3-77911270a31f" />
+
+_Power pack with three AAA alkaline cells and a switch_
+
 The power source used here is 3 AAA alkaline batteries with a switch. Be aware that using other power sources that theoretically have the same voltage will not produce the same results. Battery voltage drops under load, and batteries have an internal resistance that affects the current in the electrolysis cell.
 
 The switch is almost essential for reliability and timing purposes.
