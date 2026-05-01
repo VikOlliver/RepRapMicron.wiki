@@ -112,7 +112,7 @@ The switch is almost essential for reliability and timing purposes.
 
 ## Etching Software
 
-GCODE Repo?
+GCODE to run an etching sequence for an ogival tip can be found [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/utils/probe-dip_300um_ogival.gcode]].
 
 ## Z Axis Driver
 
