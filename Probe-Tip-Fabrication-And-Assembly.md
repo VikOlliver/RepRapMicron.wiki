@@ -116,11 +116,11 @@ The switch is almost essential for reliability and timing purposes.
 
 ## Etching Software
 
-GCODE to run an etching sequence for an ogival tip can be found [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/utils/probe-dip_300um_ogival.gcode]].
+GCODE to run an etching sequence for an ogival tip can be found [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/utils/probe-dip_300um_ogival.gcode]]. This gcode can be sent to the Z Axis Driver by the CNC control program (in this case cnc-js) to dip the probe in a sequence that controls Probe Tip etching.
 
 ## Z Axis Driver
 
-Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. Mount it securely to the bench and leave the stepper motor connected to the CNC controller.
+Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. Mount it securely to the bench and leave the stepper motor connected to the CNC controller. Set the Z Axis Drive so that it is at the mid-point of its travel.
 
 The Probe Dipper can be used either way up. Determine which way round will allow you to best fit your Electrolyte Container below the Axis Driver. Insert an M3 nut into the lower nut cavity and screw it to the underside of the Axis Driver in place of the Probe Assembly.
 
@@ -134,6 +134,26 @@ The wire must be untarnished, straight, grease-free, and cut cleanly with good s
 
 Pull the wire through a tissue moistened with isopropyl alcohol to straighten and clean, and cut off approximately 70mm. Bend the last 15mm at right angles. This bend will make positioning the wire easier and denote which end can be freely handled.
 
+Make a mark 15 mm from the straight end. This area needs to be roughened.
+
+## Prepare Anode Croc lead
+
+The Anode croc lead needs to have one jaw wrapped in several layers of aliminium foil. This provides a compliant, conductive surface that hand hold the Probe tip wire securely on the Probe Dipper.
+
+With the battery pack turned off, connect the Anode and Catohde corc leads to the terminals of the battery pack. Inset the spoon into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
+
+Using the bent end as a handle, clip the probe wire to the probe dipper so that it is immersed in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
+
+Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. After turning off the power, reposition the wire so that it barely touches the electrolyte's surface.
+
+## Zero The probe
+
+Move the probe wire up using the Z Axis Driver in 50μm increments until the probe touches the surface. Move back up 50μm and set this as the probe Z=0. Back the probe up until the probe no longer contacts to the electrolyte. Move the probe back to Z=0 and down 10μm increments until it touches the electrolyte, Back up 10­μm and set this as the new Z=0. Raise the probe above the electrolyte surface.
+
+## Run The Etching Sequence
+
+Turn the power back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the power. Now repeat the zeroing process. This time get to within 1μm of the surface. Run the etching GCODE again to do the finishing pass. Turn off the power and raise the probe from the surface.  This should refine the probe tip etch. Remove the probe wire.
+
 ## Probe Cleaning
 
 As soon as the Probe Tip has been etched it must be washed in very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry.
@@ -141,5 +161,7 @@ As soon as the Probe Tip has been etched it must be washed in very hot - prefera
 Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
 
 To prevent accidental damage or contamination, straighten the etched wires and set them blunt end first in a foam block. Cover for protection.
+
+At this point you may choose to examine the probe tip and/or make several other spare Probe Tips.
 
 # Probe Arm Assembly
