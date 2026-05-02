@@ -162,7 +162,7 @@ _Immersing wire to 15mm in preparation for roughening etch_
 
 Using the bent end as a convenient handle for manual manipulation, clip the probe wire to the probe dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
 
-Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. After turning off the power, reposition the wire so that it barely touches the electrolyte's surface.
+Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. Turn the battery pack off.
 
 <img width="471" height="348" alt="image" src="https://github.com/user-attachments/assets/45254150-9bd8-4ca8-8d27-d440bcf0fb22" />
 
@@ -185,13 +185,17 @@ Move the probe wire down using the Z Axis Driver in 50μm increments until the p
 
 Heat a cup of water in the microwave or kettle.
 
-Turn the power back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the power. Now repeat the zeroing process. This time get to within 1μm of the surface. Run the etching GCODE again to do the finishing pass. Turn off the power and raise the probe from the surface.  This should refine the probe tip etch. Remove the etched probe wire.
+Turn the battery pack back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the battery pack. Now repeat the zeroing process. This time get to within 1μm of the surface.
+
+Turn the battery pack on and run the etching GCODE again to do the finishing pass.
+
+Turn off the battery pack and raise the probe from the surface. This should refine the Probe Tip etch. Remove the etched probe wire.
 
 ## Probe Cleaning
 
-As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry. Do not wipe the tip.
+As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water. Do not wipe the tip.
 
-**Note:** Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
+**Note:** Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the still wet Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
 
 To prevent accidental damage or contamination, straighten the etched wires and set them blunt end first in a foam block. Cover for protection.
 
