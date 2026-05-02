@@ -124,7 +124,7 @@ GCODE to run an etching sequence for an ogival tip can be found [[here|https://g
 
 ## Z Axis Driver
 
-Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. The Axis must stand firmly on the bench, stabilize it if necessary, but bear in mind it may have to be lifted. Leave the stepper motor connected to the CNC controller. Set the Z Axis Drive so that it is at the mid-point of its travel.
+Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. The Axis must stand firmly on the bench, stabilize it if necessary, but bear in mind it may have to be lifted. Leave the stepper motor connected to the CNC controller. Set the Z Axis Driver so that it is at the mid-point of its travel.
 
 <img width="354" height="462" alt="image" src="https://github.com/user-attachments/assets/0232a416-f196-4dd2-b312-39eb7e9d5b1c" />
 
