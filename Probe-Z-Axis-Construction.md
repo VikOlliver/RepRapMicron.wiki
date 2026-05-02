@@ -63,7 +63,7 @@ Hold two M3 7mm x 0.6mm washers on the end of the Probe Beam as shown - up to 10
 
 <img width="425" height="483" alt="image" src="https://github.com/user-attachments/assets/ebf1470b-8f3d-4b25-a5d7-74ca01f92c44" />
 
-_Joining Probe Beam and Probe Shuttle, with additional washers_
+_Joining Probe Beam and Probe Shuttle, with additional washers. Note that the nut is on the right-hand side_
 
 Slide one M3 washer onto a 16mm M3 screw. Insert a convenient pointed object through the Beam and Shuttle, lining up the washer holes. Put the screw through the washers. ****Note:**** There is a slotted protrusion near the round hole on the end of the Probe Shuttle. This is a wire via. Make sure that you insert the screw from the other side, ending up with the nut on the same side as the wire via.
 
