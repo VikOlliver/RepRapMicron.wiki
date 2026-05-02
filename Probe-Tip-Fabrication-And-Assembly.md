@@ -205,7 +205,7 @@ At this point you may choose to examine the probe tip and/or make several other 
 
 1. Your Probe Tips are consistent.
 
-2. The actual point of the probe should be smooth and have a 45-60 degree angle.
+2. The actual point of the probe should be smooth and the cone should have an overall ~60 degree angle.
 
 <img width="545" height="334" alt="image" src="https://github.com/user-attachments/assets/4618880e-2299-4bfa-bc19-4d12282b37af" />
 
