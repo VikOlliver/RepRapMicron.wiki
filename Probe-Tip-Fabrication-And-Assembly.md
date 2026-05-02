@@ -184,10 +184,19 @@ The following is needed to fit the Probe Tip to the Arm:
 * M3 nut
 * M3 ??mm screw
 * Screwdriver for above screw
+* Multimeter
+
+## Hypodermic Tip Preparation
 
 If using a hypodermic needle as the probe, pliers or haemostats suitable for bending the needle will be needed.
 
+Place the needle in the Probe Arm such that its base just reaches the hole and the tip overhangs the thin end of the Arm with the hole in the tip uppermost.
+
+Mark the location where the tip overhangs the Arm. Remove the needle and bend the tip down approximately 60 degrees.
+
+Place the Arm in the Probe Assembly Jig, put the needle in the Arm's groove point down and continue at the glueing step below.
+
 ## Probe Tip Attachment
 
-Place the Probe Arm in the Probe Assembly Jig recess, groove uppermist. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with thw transverse mark on the Jig. When corre tly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
+Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with thw transverse mark on the Jig. It may be necessary to straighten the wire. When correctly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
 
