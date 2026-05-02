@@ -27,7 +27,7 @@ Ensure you have printed the STL file from [[Pika Probe|https://github.com/VikOll
 
 _Probe Arm with Tip made from a 0.5mm diameter hypodermic needle_
 
-For initial experimentation, it is suggested that a pre-made expendable probe tip is used. These can be found in the form of a 0.5mm hypodermic needle, or a 24-28 gauge acupuncture needle. If one is broken while familiarity is being achieved with the μRepRap, little effort has been expended.
+For initial experimentation, it is suggested that a crude, pre-made expendable probe tip is used. These can be found in the form of a 0.5mm hypodermic needle, or a 24-28 gauge acupuncture needle. If one is broken while familiarity is being achieved with the μRepRap, little effort has been expended. These are not suitable for resin deposition but will leave clear marks in a layer of marker pen ink.
 
 If removing the needle from a hypodermic, note that they are generally held by a very strong but brittle adhesive. Cut through the radius of the plastic socket on the needle in several places with robust wire cutters. Hold the needle firmly near the socket using needle-nosed pliers or a haemostat - careful! Then crush the plastic socket with heavy pliers, and rotate the needle while pulling it out from the socket's remains. Crush any remaining adhesive lumps, and scrape off residue with a blade. Then proceed to [Probe Tip Assembly](#probe-arm-assembly).
 
