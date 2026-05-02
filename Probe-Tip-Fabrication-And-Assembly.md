@@ -150,7 +150,7 @@ Make a mark 15 mm from the straight end. This area needs to be electrochemically
 
 ## Prepare Anode Croc lead
 
-The anode croc lead needs to have one jaw wrapped in several layers of aluminium foil. This provides a compliant, conductive surface that hand hold the Probe tip wire securely on the Probe Dipper.
+The anode croc lead needs to have one jaw wrapped in several layers of aluminium foil. This provides a compliant, conductive surface that can hold the Probe Tip wire securely on the Probe Dipper.
 
 With the battery pack turned off, connect the anode and cathode croc leads to the terminals of the battery pack. Inset the spoon into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
 
