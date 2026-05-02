@@ -211,7 +211,7 @@ At this point you may choose to examine the probe tip and/or make several other 
 
 _Two different Probe Tips with 300μm shafts_
 
-The Tips above were deliberately over and under etched on the first etch pass. Outwardly they appear substantially different. But each would be acceptable.
+The Tips above were deliberately over and under etched on the first etch pass. Outwardly they appear substantially different. Either would be acceptable, but the overall outline of the upper probe is preferred for resin deposition despite the aggressive pitting.
 
 <img width="400" height="349" alt="image" src="https://github.com/user-attachments/assets/9e9c6c75-bfcd-49dc-b677-34e0e257c3c0" />
 
