@@ -120,7 +120,7 @@ GCODE to run an etching sequence for an ogival tip can be found [[here|https://g
 
 ## Z Axis Driver
 
-Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. Mount it securely to the bench and leave the stepper motor connected to the CNC controller. Set the Z Axis Drive so that it is at the mid-point of its travel.
+Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. The Axis must stand firmly on the bench, stabilize it if necessary, but bear in mind it may have to be lifted. Leave the stepper motor connected to the CNC controller. Set the Z Axis Drive so that it is at the mid-point of its travel.
 
 The Probe Dipper can be used either way up. Determine which way round will allow you to best fit your Electrolyte Container below the Axis Driver. Insert an M3 nut into the lower nut cavity and screw it to the underside of the Axis Driver in place of the Probe Assembly.
 
@@ -138,13 +138,19 @@ Make a mark 15 mm from the straight end. This area needs to be roughened.
 
 ## Prepare Anode Croc lead
 
-The Anode croc lead needs to have one jaw wrapped in several layers of aliminium foil. This provides a compliant, conductive surface that hand hold the Probe tip wire securely on the Probe Dipper.
+The anode croc lead needs to have one jaw wrapped in several layers of aluminium foil. This provides a compliant, conductive surface that hand hold the Probe tip wire securely on the Probe Dipper.
 
-With the battery pack turned off, connect the Anode and Catohde corc leads to the terminals of the battery pack. Inset the spoon into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
+With the battery pack turned off, connect the anode and cathode croc leads to the terminals of the battery pack. Inset the spoon into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
 
-Using the bent end as a handle, clip the probe wire to the probe dipper so that it is immersed in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
+Position the pot under the Probe Dipper, making sure the spoon and croc clips do not contact the Axis Driver.
+
+Using the bent end as a handle, clip the probe wire to the probe dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
 
 Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. After turning off the power, reposition the wire so that it barely touches the electrolyte's surface.
+
+Temporarily secure a loose loop of the anode lead to the frame of the Axis Driver to prevent unwanted movement.
+
+The surface of the wire is now roughened, and the cut end somewhat rounded off.
 
 ## Zero The probe
 
@@ -152,17 +158,37 @@ Move the probe wire up using the Z Axis Driver in 50μm increments until the pro
 
 ## Run The Etching Sequence
 
+Heat a cup of water in the microwave or kettle.
+
 Turn the power back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the power. Now repeat the zeroing process. This time get to within 1μm of the surface. Run the etching GCODE again to do the finishing pass. Turn off the power and raise the probe from the surface.  This should refine the probe tip etch. Remove the probe wire.
 
 ## Probe Cleaning
 
-As soon as the Probe Tip has been etched it must be washed in very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry.
+As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry.
 
-Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
+Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.chee
 
 To prevent accidental damage or contamination, straighten the etched wires and set them blunt end first in a foam block. Cover for protection.
 
-At this point you may choose to examine the probe tip and/or make several other spare Probe Tips.
+## Probe Tip Quality And Selection
+
+At this point you may choose to examine the probe tip and/or make several other spare Probe Tips. Your actual results will vary according to the type of wire, electrode distance, contaminants from the metals in the electrode and so forth. There are two important requirements:
+
+1. Your Probe Tips are consistent.
+
+2. The actual point of the probe should be smooth have a 45-60 degree angle.
+
+<img width="545" height="334" alt="image" src="https://github.com/user-attachments/assets/4618880e-2299-4bfa-bc19-4d12282b37af" />
+
+_Two different Probe Tips_
+
+The Tips above were deliberately etched differently. Each would be acceptable.
+
+<img width="400" height="349" alt="image" src="https://github.com/user-attachments/assets/9e9c6c75-bfcd-49dc-b677-34e0e257c3c0" />
+
+_Closeup showing similar shape of Probe Tips_
+
+If we look at the last 100μm of the very tips, we see that they are smooth, well-formed, and of very similar angles. Remember that deposited resin layers are only a few microns thick. However, using a mix of different probes will not produce consistent deposition work. Determine what you can produce consistently. Use the others for destructive experimentation and subtractive micromachining etc.
 
 # Probe Arm Assembly
 
