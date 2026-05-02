@@ -178,7 +178,8 @@ The surface of the wire is now roughened, and the cut end somewhat rounded off.
 
 _Appearance of Probe Tip when it contacts the surface (meniscus)_
 
-Move the probe wire up using the Z Axis Driver in 50μm increments until the probe touches the surface. Move back up 50μm and set this as the probe Z=0. Back the probe up until the probe no longer contacts the electrolyte. Move the probe back to Z=0 and down 10μm increments until it touches the electrolyte. Back up 10­μm and set this as the new Z=0. Raise the probe above the electrolyte surface again.
+Reposition the wire so that it is less than a millimetre above the electrolyte's surface.
+Move the probe wire down using the Z Axis Driver in 50μm increments until the probe touches the surface. Move back up 50μm and set this as the probe Z=0. Back the probe up using the controller until the probe no longer contacts the electrolyte. Move the probe back to Z=0 and down 10μm increments until it touches the electrolyte. Back up 10­μm and set this as the new Z=0. Raise the probe above the electrolyte surface again.
 
 ## Run The Etching Sequence
 
