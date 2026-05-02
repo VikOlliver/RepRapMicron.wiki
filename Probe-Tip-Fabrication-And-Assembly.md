@@ -190,7 +190,7 @@ Turn the power back on. Load the etching GCODE into the CNC controller and run i
 
 As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry. Do not wipe the tip.
 
-**Note:** Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.chee
+**Note:** Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.
 
 To prevent accidental damage or contamination, straighten the etched wires and set them blunt end first in a foam block. Cover for protection.
 
