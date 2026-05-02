@@ -78,6 +78,10 @@ An optical microscope of at least 100x is most useful for checking the quality o
 
 ## Wire Selection
 
+<img width="415" height="308" alt="image" src="https://github.com/user-attachments/assets/0a5ebb92-55d2-4dec-9853-755836a84ef9" />
+
+_0.3mm or 28ga 316L Stainless Wire from a vape shop_
+
 The wire used may vary. The majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These and similar suitable materials are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, or thin wire cables etc.
 
 Note that online suppliers will frequently misrepresent tinned copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. The latter is a composite material made from metals that are not compatible with the etching process.
@@ -122,6 +126,10 @@ GCODE to run an etching sequence for an ogival tip can be found [[here|https://g
 
 Remove the Probe Assembly from the Z Axis Driver, and dismount it from the RepRapMicron. The Axis must stand firmly on the bench, stabilize it if necessary, but bear in mind it may have to be lifted. Leave the stepper motor connected to the CNC controller. Set the Z Axis Drive so that it is at the mid-point of its travel.
 
+<img width="354" height="462" alt="image" src="https://github.com/user-attachments/assets/0232a416-f196-4dd2-b312-39eb7e9d5b1c" />
+
+_Determining which way up to use the Probe Dipper_
+
 The Probe Dipper can be used either way up. Determine which way round will allow you to best fit your Electrolyte Container below the Axis Driver. Insert an M3 nut into the lower nut cavity and screw it to the underside of the Axis Driver in place of the Probe Assembly.
 
 # Probe Etching Process
@@ -134,7 +142,11 @@ The wire must be untarnished, straight, grease-free, and cut cleanly with good s
 
 Pull the wire through a tissue moistened with isopropyl alcohol to straighten and clean, and cut off approximately 70mm. Bend the last 15mm at right angles. This bend will make positioning the wire easier and denote which end can be freely handled.
 
-Make a mark 15 mm from the straight end. This area needs to be roughened.
+<img width="462" height="314" alt="image" src="https://github.com/user-attachments/assets/10c0c477-377c-40ba-bfe7-44fc0ff88881" />
+
+_Marking a cut wire_
+
+Make a mark 15 mm from the straight end. This area needs to be electrochemically roughened.
 
 ## Prepare Anode Croc lead
 
@@ -144,9 +156,17 @@ With the battery pack turned off, connect the anode and cathode croc leads to th
 
 Position the pot under the Probe Dipper, making sure the spoon and croc clips do not contact the Axis Driver.
 
-Using the bent end as a handle, clip the probe wire to the probe dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
+<img width="624" height="460" alt="image" src="https://github.com/user-attachments/assets/a2d148f9-425e-4bf9-9ba2-3f5232782748" />
+
+_Immersing wire to 15mm in preparation for roughening etch_
+
+Using the bent end as a convenient handle for manual manipulation, clip the probe wire to the probe dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
 
 Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. After turning off the power, reposition the wire so that it barely touches the electrolyte's surface.
+
+<img width="471" height="348" alt="image" src="https://github.com/user-attachments/assets/45254150-9bd8-4ca8-8d27-d440bcf0fb22" />
+
+_Securing anode lead to prevent unwanted motion during automated dipping_
 
 Temporarily secure a loose loop of the anode lead to the frame of the Axis Driver to prevent unwanted movement.
 
@@ -154,19 +174,23 @@ The surface of the wire is now roughened, and the cut end somewhat rounded off.
 
 ## Zero The probe
 
-Move the probe wire up using the Z Axis Driver in 50μm increments until the probe touches the surface. Move back up 50μm and set this as the probe Z=0. Back the probe up until the probe no longer contacts to the electrolyte. Move the probe back to Z=0 and down 10μm increments until it touches the electrolyte, Back up 10­μm and set this as the new Z=0. Raise the probe above the electrolyte surface.
+<img width="503" height="363" alt="image" src="https://github.com/user-attachments/assets/db09f20a-92f2-4ce5-ab23-99cd7963eecc" />
+
+_Appearance of Probe Tip when it contacts the surface (meniscus)_
+
+Move the probe wire up using the Z Axis Driver in 50μm increments until the probe touches the surface. Move back up 50μm and set this as the probe Z=0. Back the probe up until the probe no longer contacts the electrolyte. Move the probe back to Z=0 and down 10μm increments until it touches the electrolyte. Back up 10­μm and set this as the new Z=0. Raise the probe above the electrolyte surface again.
 
 ## Run The Etching Sequence
 
 Heat a cup of water in the microwave or kettle.
 
-Turn the power back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the power. Now repeat the zeroing process. This time get to within 1μm of the surface. Run the etching GCODE again to do the finishing pass. Turn off the power and raise the probe from the surface.  This should refine the probe tip etch. Remove the probe wire.
+Turn the power back on. Load the etching GCODE into the CNC controller and run it. The probe should etch the first pass automatically. Turn off the power. Now repeat the zeroing process. This time get to within 1μm of the surface. Run the etching GCODE again to do the finishing pass. Turn off the power and raise the probe from the surface.  This should refine the probe tip etch. Remove the etched probe wire.
 
 ## Probe Cleaning
 
-As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry.
+As soon as the Probe Tip has been etched it must be washed in the very hot - preferably boiling - water to remove all electrolyte before corrosion sets in. Flick off excess water and dry. Do not wipe the tip.
 
-Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.chee
+**Note:** Rather than air drying and risking contamination from dissolved material in the water, it is preferable to rinse the Probe Tip with acetone or isopropyl alcohol and then blow-dry. Do this carefully or the probe may be blown away or bent by the airstream.chee
 
 To prevent accidental damage or contamination, straighten the etched wires and set them blunt end first in a foam block. Cover for protection.
 
@@ -180,9 +204,9 @@ At this point you may choose to examine the probe tip and/or make several other 
 
 <img width="545" height="334" alt="image" src="https://github.com/user-attachments/assets/4618880e-2299-4bfa-bc19-4d12282b37af" />
 
-_Two different Probe Tips_
+_Two different Probe Tips with 300μm shafts_
 
-The Tips above were deliberately etched differently. Each would be acceptable.
+The Tips above were deliberately over and under etched on the first etch pass. Outwardly they appear substantially different. But each would be acceptable.
 
 <img width="400" height="349" alt="image" src="https://github.com/user-attachments/assets/9e9c6c75-bfcd-49dc-b677-34e0e257c3c0" />
 
@@ -208,7 +232,7 @@ The following is needed to fit the Probe Tip to the Arm:
 * Tweezers
 * Side-cutters
 * M3 nut
-* M3 ??mm screw
+* M3 12mm screw
 * Screwdriver for above screw
 * Multimeter
 
@@ -224,5 +248,5 @@ Place the Arm in the Probe Assembly Jig, put the needle in the Arm's groove poin
 
 ## Probe Tip Attachment
 
-Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with thw transverse mark on the Jig. It may be necessary to straighten the wire. When correctly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
+Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with the transverse mark on the Jig. It may be necessary to straighten the wire. When correctly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
 
