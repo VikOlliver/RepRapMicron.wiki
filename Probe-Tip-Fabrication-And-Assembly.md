@@ -165,3 +165,29 @@ To prevent accidental damage or contamination, straighten the etched wires and s
 At this point you may choose to examine the probe tip and/or make several other spare Probe Tips.
 
 # Probe Arm Assembly
+
+The Probe Arm stabilizes and retains the Probe Tip. It has a screw protruding which electrically and physically connects the Probe Arm to the Probe Beam while allowing exchange of the Probe.
+
+# Hardware Required
+
+The following is needed to fit the Probe Tip to the Arm:
+
+* Probe Arm
+* Probe Tip
+* Probe Assembly Jig
+* Adhesive paper tape
+* Cyanoacrylate adhesive
+* Pointed tool
+* Small flat-bladed screwdriver
+* Tweezers
+* Side-cutters
+* M3 nut
+* M3 ??mm screw
+* Screwdriver for above screw
+
+If using a hypodermic needle as the probe, pliers or haemostats suitable for bending the needle will be needed.
+
+## Probe Tip Attachment
+
+Place the Probe Arm in the Probe Assembly Jig recess, groove uppermist. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with thw transverse mark on the Jig. When corre tly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
+
