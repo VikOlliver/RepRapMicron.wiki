@@ -46,13 +46,13 @@ Take the Limit Switch Wires you will be using on the CNC Controller for this axi
 
 ![image](https://github.com/user-attachments/assets/35edbe28-b1ca-4ebd-bc85-ceb42460af9d)
 
-_Fitting Flexure Coupling to NEMA17 - note coupling is held by static face of the clamp_
+_Forcibly fitting Flexure Coupling to NEMA17 - normally hand pressure is sufficient_
 
-Drive the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm maximum, and you may find it convenient to mark this off on the shaft. The shaft's hole is gently tapered, and the exact distance will vary depending on the quality of your print and the exact diameter of the shaft.
+Push the bottom (flat with maze-like patterning) end of the conical Flexure Coupling onto the NEMA motor shaft until the shaft contacts the flat shelf inside the coupling's cavity. This is recessed approximately 7mm maximum, and you may find it convenient to mark this off on the shaft. The shaft's hole is gently tapered, and the exact distance will vary depending on the quality of your print and the exact diameter of the shaft.
 
-**Note: Clamps have a mobile face and a static face. The coupling is held by static face of the clamp.**
+If the 3D print suffers from "elephant's foot" where the first layer is overly thick, ream the first millimetre or two with a 5mm drill bit. Hand pressure for a snug fit is generally sufficient. Failing that, gentle pressure from squeezing with a clamp should suffice to push the Coupling onto the motor shaft. If you crack it, prise it off and print a new one.
 
-If the 3D print suffers from "elephant's foot" where the first layer is overly thick, ream the first millimetre or two with a 5mm drill bit. Hand pressure for a snug fit is generally sufficient. Failing that, gentle pressure from squeezing with a clamp should suffice to push the Coupling onto the motor shaft, or a more percussive approach may be taken with **careful** deployment of a soft-faced mallet. If you crack it, prise it off and print a new one.
+**Note: Clamps have a swiveling face and a static face. If a clamp is used, the coupling must be pushed by static face of the clamp.**
 
 Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It may be necessary to push down on one side or the other to achieve this if the initial fitting was not perfectly square on.
 
@@ -60,7 +60,7 @@ Rotate the coupling, and by eye ensure it is correctly centred on the shaft. It 
 
 _Motor with coupling, Motor Pillar Assembly, and optional Spacers_
 
-The Motor needs to fit into the Motor Pillar Assembly such that the top of the Coupling protrudes from the Motor Pillar between 11 and 14mm. The number and size of Spacers required to achieve this will depend on the length of the Motor's shaft. It may be necessary to print additional Spacers, or scale spacers vertically to suit your Motor. In this example a 4mm and 5mm Spacer were required for a Motor with a shaft length of 24mm.
+The Motor needs to fit into the Motor Pillar Assembly such that the top of the Coupling protrudes from the Motor Pillar between 11mm and 14mm. The number and size of Spacers required to achieve this will depend on the length of the Motor's shaft. It may be necessary to print additional Spacers, or scale spacers vertically to suit your Motor. In this example a 4mm and 5mm Spacer were required for a Motor with a shaft length of 24mm.
 
 <img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/82bfad05-4106-461d-918a-1ee0b10ade64" />
 
