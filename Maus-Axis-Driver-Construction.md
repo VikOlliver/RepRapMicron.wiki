@@ -102,7 +102,7 @@ _Insertion of nuts into the top side of the Frame Trio_
 
 At the other end of the Frame Trio is a cross-shaped structure. This contains a nut cavity which holds the Drive Nut, and it is important to select an M3 nut that is free from defects for this purpose. Insert this nut taking care not to damage the thread (i.e. screw a 50mm M3 screw all the way through the nut for leverage) and to insert it as fully and evenly as possible. Note that this cavity is particularly tight by design and significant force will be required.
 
-Take two M3 nuts and insert them into the slots indicated above. Place them in with pliers, tweezers, or forceps to ensure they present flat sides to the edges of the cavity when they go in. A printable "Nut Tool" is provided.
+Take two M3 nuts and insert them into the slots indicated above. Place them in with pliers, tweezers, or forceps to ensure they present flat sides to the edges of the cavity when they go in. A printable [[Nut Tool|https://github.com/VikOlliver/RepRapMicron/blob/main/library/nut_tool.scad]] is provided to push them in straight with.
 
 The nuts should click into place, and when fully seated it should be possible to access their internal thread through the holes at the end of the framework. If not, hit them again with a little more enthusiasm.
 
