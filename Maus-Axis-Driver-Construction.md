@@ -32,7 +32,7 @@ Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantit
 
 #### Bearing Nuts
 
-To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. If you have a 2.7mm bit (7/64"), running that through first will make the 3mm bit less likely to bind. A little oil will help prevent the drill bit binding too. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
+To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. If you have a 2.7mm bit (7/64"), running that through first will make the 3mm bit less likely to bind. A little oil (preferably a cutting oil) will help prevent the drill bit binding too. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
 
 #### Limit Switch Wires
 
