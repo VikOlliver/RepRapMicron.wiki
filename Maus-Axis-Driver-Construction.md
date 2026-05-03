@@ -16,7 +16,9 @@ Three of these completed assemblies are needed, and they are identical. However 
 <img width="419" height="497" alt="image" src="https://github.com/user-attachments/assets/c942bfe8-582a-4ec6-b1d8-4c2a53c5f5b5" />
 
 ### Part Preparation
-Three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. If you can get M3 x 50mm screws with a hexagonal or knurled head which fit in the Flexure Coupling, use them. Otherwise the instructions below show you how to machine a screw to fit. Also, some wiring.
+Two or three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated.
+
+If you can get M3 x 50mm screws with a hexagonal or knurled head which fit in the Flexure Coupling, use them. Otherwise the instructions below show you how to machine a screw to fit. Also, some wiring.
 
 #### Drive Screw
 
