@@ -56,7 +56,7 @@ Pick the hole supports from the underside of the three holes in the Stage. Ensur
 
 _Inserting magnets into Stage_
 
-Insert two 25mm x 10mm x 3mm magnets into the cavities in the upper surface of the Stage. These __must__ sit below the Stage's surface. If they fit poorly, use a weak adhesive or very small spots of cyanoacrylate to secure them in place.
+Insert two 30mm x 10mm x 3mm magnets into the cavities in the upper surface of the Stage. These __must__ sit below the Stage's surface. If they fit poorly, use a weak adhesive or very small spots of cyanoacrylate to secure them in place.
 
 <img width="648" height="479" alt="image" src="https://github.com/user-attachments/assets/cf7fc361-5677-4322-b355-9d9603e9e1f7" />
 
