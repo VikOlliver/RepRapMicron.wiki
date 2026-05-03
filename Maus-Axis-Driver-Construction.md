@@ -18,6 +18,8 @@ Three of these completed assemblies are needed, and they are identical. However 
 ### Part Preparation
 Three fasteners need to be prepared, and these are the most complex machining operations in the assembly process. That said, they're not hugely sophisticated. If you can get M3 x 50mm screws with a hexagonal or knurled head which fit in the Flexure Coupling, use them. Otherwise the instructions below show you how to machine a screw to fit. Also, some wiring.
 
+#### Drive Screw
+
 <img src="https://github.com/user-attachments/assets/d806027e-c930-4a43-a0a1-f715acc6a30e" width="100" align="left">
 
 Select the most pristine M3 x 50mm screw available, one with thread along the full length. Use a zinc plated or plain steel screw - avoid screws with a black finish and stainless steel. "Pan head" screws will be easier to shape.
@@ -28,7 +30,11 @@ Remove the tape and clean the thread.
 
 Wind an M3 nut onto the screw to about 10mm from the head. Apply a small quantity of thread locking adhesive to the thread adjacent to the head. Turn the nut all the way down to the head and tighten. Wipe off any excess adhesive.
 
+#### Bearing Nuts
+
 To make the two Bearing Nuts, fit the 3mm drill bit to the drill. Hold an M3 nut in pliers or a vice and cleanly drill the thread out of the nut. If you have a 2.7mm bit (7/64"), running that through first will make the 3mm bit less likely to bind. A little oil will help prevent the drill bit binding too. Clean away any fragments of oily swarf. These nuts will be used for the Nut Bars.
+
+#### Limit Switch Wires
 
 ![image](https://github.com/user-attachments/assets/260738d7-2372-4b2d-93d7-9ea529ecff63)
 
