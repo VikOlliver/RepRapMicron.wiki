@@ -253,5 +253,11 @@ Place the Arm in the Probe Assembly Jig, put the needle in the Arm's groove poin
 
 ## Probe Tip Attachment
 
-Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with the transverse mark on the Jig. It may be necessary to straighten the wire. When correctly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
+<img width="595" height="422" alt="image" src="https://github.com/user-attachments/assets/4bec38e6-eff8-4442-b7ce-fe79f91072f9" />
+
+_Fixing Probe Tip into Arm, held in Probe Jig_
+
+Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the etched wire Probe Tip In the groove across the top of the Arm and Jig so that it lays flat in the groove, with the etched tip level with the transverse mark on the Jig. It may be necessary to straighten, kink, cajole, and generally modify the shape of the wire lying on the Jig to make the wire in the Probe Arm lays flat. When correctly located, fix the blunt end of the wire to the flat part of the Jig using adhesive paper tape.
+
+Apply liquid cyanoacrylate adhesive to the centre of the groove in the Probe Arm. Use a fine pointed instrument to work the adhesive around and under the probe wire. Ideally the wire near the small end of the Probe Arm should be completely encased in adhesive. As the adhesive has been applied so liberally, it may take tens of minutes to set solid. 
 
