@@ -261,3 +261,14 @@ Place the Probe Arm in the Probe Assembly Jig recess, groove uppermost. Lay the 
 
 Apply liquid cyanoacrylate adhesive to the centre of the groove in the Probe Arm. Use a fine pointed instrument to carefully work the adhesive around and under the probe wire. Ideally the wire from the centre up to the small end of the Probe Arm should be completely encased in adhesive. Add more adhesive if needed, but do not allow adhesive to go onto the overhanging Probe Tip or underneath the Probe Arm. As the adhesive has been applied so liberally, it may take tens of minutes to set solid.
 
+<img width="473" height="355" alt="image" src="https://github.com/user-attachments/assets/0ecaab73-5ceb-4e3f-8288-fd19027d9fb0" />
+
+_Starting the bend in the Probe Tip_
+
+With a small flat screwdriver or similar, bend the overhanging Probe Tip wire at its base through approximately 60 degrees. Ensure the bend is as close to the Probe Arm's thin end as possible. Make sure the Probe Tip does not collide with the sides of the vertical slot in the end of the Probe Jig. Do not touch or bend the actual pointy end of the tip.
+
+<img width="526" height="367" alt="image" src="https://github.com/user-attachments/assets/ced6d29b-f892-4f51-a180-7d3edc7e8460" />
+
+While holding the Probe Arm in place, remove the adhesive paper tape. Replace it over the Probe Arm leaving the Arm's nut hole exposed. If you have correctly bent the Probe Tip down, it will not even come close to contacting the paper tape.
+
+Trim the excess wire, leaving enough to form a half-loop around the nut hole. Form said half-loop with tweezers and tuck it into the nut hole.
