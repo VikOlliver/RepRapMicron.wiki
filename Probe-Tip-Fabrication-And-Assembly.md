@@ -86,7 +86,7 @@ _0.3mm or 28ga 316L Stainless Wire from a vape shop_
 
 The wire used may vary. The majority of development probes have been made from 0.3mm diameter (28ga) 316L Stainless Steel or Nichrome 80. These and similar suitable materials are obtainable from electrical components suppliers, vape shops, and food packaging hardware suppliers, or scavenged from braided electric fencing, heavy-duty marine fishing line, stainless acupuncture needles, or thin wire cables etc.
 
-Note that online suppliers will frequently misrepresent tinned copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. These materials are not compatible with the etching process.
+Note that online suppliers will frequently misrepresent plated copper wire (particularly from jewellery stores) as stainless steel, and a similar problem is encountered when purchasing Nichrome when suppliers substitute resistance wire. These materials are not compatible with the etching process.
 
 ## Electrolyte Etchant
 
