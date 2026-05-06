@@ -15,7 +15,7 @@ The Probe Assembly parts are 3D printed from PLA, and an etched Probe Tip (or a 
 
 Generally, the probe is conductive, and is typically connected to the RepRapMicron's CNC Controller "Z Touch" input if required for sensing or scanning.
 
-The process described here is intended for resin deposition and general purpose probes. Much finer probes may be made with [[this manual technique|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]]. However that process requires some skill and experimentation.
+The process described here is intended for resin deposition and general purpose probes. Much finer probes (for μRepRap and other purposes) may be made by modifying some GCODE or using [[this manual technique|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]].
 
 # 3D Printed Components
 
