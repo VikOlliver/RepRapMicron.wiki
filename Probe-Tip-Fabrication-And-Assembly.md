@@ -283,6 +283,8 @@ _Tightening nut and screw on Probe Arm_
 
 Align the nut with the nut cavity in the top of the Probe Arm and tighten firmly with a screwdriver, trapping the wire underneath. The Probe Jig may safely be used as a spanner if you press the Arm into the Jig with your thumb. Tighten it **very** firmly.
 
+Check with a multimeter that there is electrical continuity between the screw and the probe's wire.
+
 <img width="556" height="398" alt="image" src="https://github.com/user-attachments/assets/f512173f-6db8-431d-8e67-cd93676f76fc" />
 
 _Integrating Probe Arm with Probe Assembly_
