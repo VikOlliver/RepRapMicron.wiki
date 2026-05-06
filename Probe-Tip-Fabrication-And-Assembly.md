@@ -191,7 +191,7 @@ Turn the battery pack back on. Load the etching GCODE into the CNC controller an
 
 Turn the battery pack on and run the etching GCODE again to do the finishing pass.
 
-Turn off the battery pack and raise the probe from the surface. This should refine the Probe Tip etch. Remove the etched probe wire.
+Turn off the battery pack and raise the probe from the surface. Remove the etched probe wire.
 
 ## Probe Cleaning
 
