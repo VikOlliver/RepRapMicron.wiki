@@ -3,8 +3,6 @@
 
 # Overview
 
-# Under Construction
-
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 _Best complete process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where a jig for holding the wire in the electrolysis cell can be found. However that process requires some skill and experimentation._
@@ -272,3 +270,32 @@ With a small flat screwdriver or similar, bend the overhanging Probe Tip wire at
 While holding the Probe Arm in place, remove the adhesive paper tape. Replace it over the Probe Arm leaving the Arm's nut hole exposed. If you have correctly bent the Probe Tip down, it will not even come close to contacting the paper tape.
 
 Trim the excess wire, leaving enough to form a half-loop around the nut hole. Form said half-loop with tweezers and tuck it into the nut hole.
+
+<img width="521" height="380" alt="image" src="https://github.com/user-attachments/assets/09438722-d036-415f-90e1-00dcf9af3203" />
+
+_Inserting M3 screw with nut into Probe Arm_
+
+Take an M3 x 12mm screw and insert it into the hole in the Probe Arm via the underside of the Probe Jig. There is a convenient notch in the Jig that allows you to hold it in place with a fingertip. Thread on an M3 nut and screw it down.
+
+<img width="477" height="359" alt="image" src="https://github.com/user-attachments/assets/da85beb3-3394-434a-917c-902514883b2b" />
+
+_Tightening nut and screw on Probe Arm_
+
+Align the nut with the nut cavity in the top of the Probe Arm and tighten firmly with a screwdriver, trapping the wire underneath. The Probe Jig may safely be used as a spanner if you press the Arm into the Jig with your thumb. Tighten it **very** firmly.
+
+<img width="556" height="398" alt="image" src="https://github.com/user-attachments/assets/f512173f-6db8-431d-8e67-cd93676f76fc" />
+
+_Integrating Probe Arm with Probe Assembly_
+
+At this point, the Probe Arm may be integrated with the Probe Assembly by securing it to the underside of the Probe Shuttle with an M3 washer and M3 nut. This provides something to hang on to while finishing the shape of the Probe Tip.
+
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/9473716b-9a4b-474b-9091-44df233976d4" />
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/8e246183-cd9f-493e-b3ab-9bc1218d0fb6" />
+
+_Final shaping of Probe Tip_
+
+Very carefully use tweezers to bend the last couple of millimetres of the probe tip by approximately 30 degrees. The objective is to cause the point to touch the slide perpendicularly when the Probe is in use.
+
+The Probe Assembly may be returned and taped to the Probe Jig for temporary protective storage.
+
+
