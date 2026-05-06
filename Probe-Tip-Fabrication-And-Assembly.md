@@ -11,7 +11,7 @@ The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm is
 
 The process was developed to use unrestricted, common materials, and require minimal skill from the maker. The method described may look complicated, but a Probe Tip can be etched in the time it takes to make a cup of tea - while simultaneously making the tea.
 
-The Probe Head parts are 3D printed from PLA, and an etched Probe Tip (or a temporary improvisation thereof). The Tip is then attached to the Arm using a jig, and integrated with the Probe Assembly for affixing to the Z Axis Driver.
+The Probe Assembly parts are 3D printed from PLA, and an etched Probe Tip (or a temporary improvisation thereof). The Tip is then attached to the Arm using a jig, and integrated with the Probe Assembly for affixing to the Z Axis Driver.
 
 Generally, the probe is conductive, and is typically connected to the RepRapMicron's CNC Controller "Z Touch" input if required for sensing or scanning.
 
