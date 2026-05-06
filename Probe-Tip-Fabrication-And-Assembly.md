@@ -5,7 +5,7 @@
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm provides a mechanism to attach the delicate Probe Tip, and provide a connection between Probe Tip and the control board. Tips may be used for subtractive machining, manipulation, depositing resins and other fluids, and scanning or sensing.
+The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm is a substrate for the delicate Probe Tip, allowing solid physical and electrical connections. Tips may be used for subtractive machining, manipulation, depositing resins and other fluids, and scanning or sensing.
 
 The process was developed to use unrestricted, common materials, and require minimal skill from the maker. The method described may look complicated, but a Probe Tip can be etched in the time it takes to make a cup of tea - while simultaneously making the tea.
 
