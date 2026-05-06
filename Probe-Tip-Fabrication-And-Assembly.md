@@ -21,7 +21,7 @@ The process described here is intended for resin deposition and general purpose 
 
 <img width="694" height="504" alt="image" src="https://github.com/user-attachments/assets/31411de2-913f-463f-9dcd-ce9cc63e4908" />
 
-Ensure you have printed the STL file from [[Pika Probe|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_probe.scad]], which is part of the [[Probe-Z-Axis-Construction]]. These parts may be printed in standard PLA and need no support material.
+Ensure you have printed the STL file from [[Pika Probe|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_probe.scad]], which is part of the [[Probe-Z-Axis-Construction]] where the construction of the rest of the Probe Assembly is described. These parts may be printed in standard PLA and need no support material.
 
 # Simple Probe Fabrication
 
