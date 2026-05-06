@@ -5,13 +5,13 @@
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
-_Best complete process [[currently documented on Printables|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]] where a jig for holding the wire in the electrolysis cell can be found. However that process requires some skill and experimentation._
-
 The Probe Tip is a fine delicate wire held in a 3D printed Probe Arm. The Arm provides a mechanism to attach the delicate Probe Tip, and provide a connection between Probe Tip and the control board. Tips may be used for subtractive machining, manipulation, depositing resins and other fluids, and scanning or sensing.
 
 The process was developed to use unrestricted, common materials, and require minimal skill from the maker. The method described may look complicated, but a Probe Tip can be etched in the time it takes to make a cup of tea - while simultaneously making the tea.
 
 The Probe Head parts are 3D printed from PLA, and an etched Probe Tip or less accurate ready-made alternative prepared. The Tip is then attached to the Arm using a jig, and joined to the Z Head Assembly for affixing to the Z Axis Driver. Generally, the probe is conductive, and is typically connected to the RepRapMicron's CNC Controller "Z Touch" input.
+
+The process described here is intended for resin deposition and general purpose probes. Much finer probes may be made with [[this manual technique|https://www.printables.com/model/874566-wire-electrolysis-cell-holder-for-etching-atomical]]. However that process requires some skill and experimentation.
 
 # 3D Printed Components
 
