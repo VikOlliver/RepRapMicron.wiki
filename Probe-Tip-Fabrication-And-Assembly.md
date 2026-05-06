@@ -295,8 +295,7 @@ _Integrating Probe Arm with Probe Assembly_
 
 At this point, the Probe Arm may be integrated with the Probe Assembly by securing it to the underside of the Probe Shuttle with an M3 washer and M3 nut. This provides something to hang on to while finishing the shape of the Probe Tip.
 
-<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/9473716b-9a4b-474b-9091-44df233976d4" />
-<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/8e246183-cd9f-493e-b3ab-9bc1218d0fb6" />
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/9473716b-9a4b-474b-9091-44df233976d4" /><img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/8e246183-cd9f-493e-b3ab-9bc1218d0fb6" />
 
 _Final shaping of Probe Tip_
 
