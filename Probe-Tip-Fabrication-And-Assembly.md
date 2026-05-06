@@ -162,7 +162,7 @@ Position the pot under the Probe Dipper, making sure the spoon and croc clips do
 
 _Immersing wire to 15mm in preparation for roughening etch_
 
-Using the bent end as a convenient handle for manual manipulation, clip the probe wire to the probe dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
+Using the bent end as a convenient handle for manual manipulation, clip the probe wire to the Probe Dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
 
 Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. Turn the battery pack off.
 
