@@ -154,7 +154,7 @@ Make a mark 15 mm from the straight end. This area needs to be electrochemically
 
 The anode (+ve) croc lead needs to have one jaw wrapped in several layers of aluminium foil. This provides a compliant, conductive surface that can hold the Probe Tip wire securely on the Probe Dipper.
 
-With the battery pack turned off, connect the anode and cathode croc leads to the terminals of the battery pack. Inset the spoon into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
+With the battery pack turned off, connect the anode and cathode croc leads to the terminals of the battery pack. Insert the spoon's bowl into the bottom of the electrolyte pot. Connect the cathode (-ve) croc lead to the handle of the spoon, gripping it against the side of the pot.
 
 Position the pot under the Probe Dipper, making sure the spoon and croc clips do not contact the Axis Driver.
 
