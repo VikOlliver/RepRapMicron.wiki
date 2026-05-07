@@ -3,7 +3,7 @@
 
 The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> and <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934). Ensure that you pick the MAUS or PIKA variant as appropriate. Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA filament is adequate.
 
-PIKA Has its own versuon of the Axis Driver in development [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly and performance is identical to the MAUS version, except that both NEMA14 abd NEMA17 stepper motors are supported.
+PIKA Has its own version of the Axis Driver in development [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly and performance is identical to the MAUS version, except that both NEMA14 abd NEMA17 stepper motors are supported.
 
 The earlier V0.04 Axis Driver Instructions still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
