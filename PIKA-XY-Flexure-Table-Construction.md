@@ -6,11 +6,15 @@
 
 ### Part Preparation
 
-The Stage holds a UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what to do, feel free to improvise) . Choose an LED strip that can have the LEDs cut off individually - some have a minimum cut size of more than one LED and are not suitable. Look for ones that have pairs of solder pads between every LED.
+The Stage holds a 390μm-400μm UV LED in its central Light Well. A diffuse UV source is preferred to a point focused one, and USB UV LED lighting strips are an inexpensive source of UV LED modules (though if you have an SMT UV LED and know what to do, feel free to improvise) . Choose an LED strip that can have the LEDs cut off individually - some have a minimum cut size of more than one LED and are not suitable. Look for ones that have pairs of solder pads between every LED.
 
 The LED used by this particular prototype runs off 5V, and the CNC Controller supplies 12V. Therefore a 680 Ohm resistor was needed in series, not shown in these instructions. Otherwise, choose an appropriate combination for your CNC Controller.
 
 A UV LED needs to be wired on flexible multi-strand leads and mounted. A grounding probe for the CNC Z Touch function needs to be fabricated from a length of multi-strand insulated copper wire and a washer. Various holes and slots need to be checked for printing debris.
+
+#### UV LED Safety
+
+While a single small UV LED of wavelengths 390nm or larger is not instant death to your retina, it is still unhealthy to look at for an extended period. Try not to. If doing something that requires a lot of looking at the LED, wear sunglasses or use a camera. The more severe problems are generally caused by people using large UV lamps for "indoor gardens" or mistakenly purchasing UV-C (180–280 nm) light sources online.
 
 #### Wire Up The UV LED
 
