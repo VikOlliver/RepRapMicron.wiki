@@ -74,7 +74,7 @@ With a piece of thin adhesive tape, fix the UV LED to the underside of the Stage
 
 _Axis Driver set to central position_
 
-Ensure all the axis driver are at their central position as shown above. If manual movement of Axis Driver is require, this can be rapidly effected by pushing the Flexible Coupling with the side of a glue stick rod.
+Ensure all the axis driver are at their central position as shown above. If large manual movement of an Axis Driver is required, this can be rapidly effected by pushing the Flexible Coupling with the side of a glue stick rod.
 
 #### Nuts in Axis Drivers
 
