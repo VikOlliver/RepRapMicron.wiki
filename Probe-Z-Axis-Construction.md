@@ -31,7 +31,7 @@ _Electrochemically etched point (left) compared to a 0.5mm diameter hypodermic n
 
 The Probe Tip requires a fine, conductive point. Suitable ready-made points for coarse tips include 0.5mm or finer hypodermic needles, and 40mm+ acupuncture needles. Be careful with it, 007. If using a hypodermic needle, carefully crush the plastic connector on it with pliers or a vise and rotate the needle to remove it from the crushed remains. Remove all the fragments from the needle shaft (scraping with the back of a scalpel blade works well) so that its base will have good electrical contact when attached to the Probe Arm.
 
-Coarse tips are recommended while familiarity is developed with the μRepRap system. Instructions on how to fabricate a fine, electrochemically etched point can be found on Printables [[here|Probe-Tip-Fabrication-And-Assembly]].
+Coarse tips are recommended while familiarity is developed with the μRepRap system. Instructions on how to fabricate a fine, electrochemically etched point can be found [[here|Probe-Tip-Fabrication-And-Assembly]].
 
 #### Insert Captive Nut
 
