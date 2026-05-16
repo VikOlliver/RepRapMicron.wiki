@@ -33,3 +33,34 @@ Most microscopes come with some form of built-in illumination. This should be va
 
 The pole is a 16mm diameter cylinder approximately 200mm long. Some microscopes come with a 16mm pole. In this example a length of extruded aluminium tubing was used, but even a length of dowel would suffice. If otherwise unobtainable, one could be 3D printed with the layer lines running along the length of the pole for strength.
 
+### 3D Printed Parts
+
+### Hardware
+
+## Assembly
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/c49bb190-18ce-4657-aded-02460e7d193d" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/c4eefbce-aa20-41c8-a81b-a6bd3511e236" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/143730f6-120e-41a2-ac20-9b0f44b32d67" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/d9e5b076-e165-4086-a033-0614fb6bf536" />
+
+<img width="459" height="350" alt="image" src="https://github.com/user-attachments/assets/16d8003b-2bd7-4386-a3d8-279ac6f818be" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/02becfc1-f7a0-45a8-9c71-b6a38ffd7c4f" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/ce9d887a-ffa6-4a54-b3ae-43434dbe9830" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/064b8618-7cdf-48aa-b3fb-a0699f19d660" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/1cf227f8-3ac9-4d6c-8688-29d8f9f57fcd" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/8dffb43d-ae97-4805-a531-b283c6719aea" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/8234c2cf-593d-483f-90ad-1564f04fc290" />
+
+
+
+
