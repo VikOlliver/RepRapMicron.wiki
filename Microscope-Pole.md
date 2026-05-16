@@ -1,0 +1,35 @@
+# Microscope Pole
+
+# Under Construction
+
+## Overview
+
+In order to view the μRepRap during setup and operation it is necessary to look in three dimensions. This requires two microscopes. The Microscope Pole allows two microscopes to point at the work area, one from above and one from the side. Additionally it allows the user to pivot both microscopes out of the way simultaneously, and to reposition them just as easily.
+
+## Materials
+
+### Microscopes
+
+Here we will consider USB microscopes due to availability and cost. Bear in mind you will require two, but if one can be slightly better than the other then they can be swapped depending on the task at hand. It is possible to position the μRepRap under a bench microscope of the type used for electronic and crafting workstations, but the discussion of those optics is beyond the scope of this document.
+
+#### Resolution Not Magnification
+
+A variety of cylindrical format USB microscopes are available. Nearly all will claim some power of magnification along the lines of "500x" and this is completely meaningless. The important "magnification" factor is the number of pixels in the image sensor. 5 Megapixels should be considered the minimum, 8 MP is obviously better. A true "4K" resolution microscope is ample, though do make sure this is the actual size of the image sensor, not a software-interpolated value from a smaller image sensor.
+
+#### Frame Rate
+
+The number of frames per second is also important. Trying to precisely operate very small things with a shaky hand is made much more difficult if it is being done though a time-lagged video stream. Ideally a device with USB 3.0 data transfer speeds or better is required. Be aware that although a microscope may be capable of 10MP resolution, it may not be able to run at the full frame rate at that resolution. There is often a  trade-off, and optimum image size vs. frame rate may have to be experimented with.
+
+#### Mechanics
+
+The microscope has to fit in the μRepRap such that it does not collide with the moving parts. This limits the maximum diameter to 40mm, ideally 35mm or less. The focusing mechanism needs to be responsive, with very little slack movement in the focus wheel. The lenses should be of good quality, though this is admittedly hard to determine from manufacturer's documentation.
+
+Focusing can be done by moving the objective lens, which improves the magnification when the microscope is positioned close to the object. However some microscopes have a fixed focus and the "focus" wheel moves the entire camera mechanism back and forth inside the microscope housing.
+
+Most microscopes come with some form of built-in illumination. This should be variable in brightness rather than on/off. A transparent cone is often fitted to the end of the microscope to allow the user to place the microscope on an object without cutting off the light. Ideally this should be removable so that the microscope can be positioned close to the μRepRap's moving mechanism without colliding with it.
+
+
+### The Pole
+
+The pole is a 16mm diameter cylinder approximately 200mm long. Some microscopes come with a 16mm pole. In this example a length of extruded aluminium tubing was used, but even a length of dowel would suffice. If otherwise unobtainable, one could be 3D printed with the layer lines running along the length of the pole for strength.
+
