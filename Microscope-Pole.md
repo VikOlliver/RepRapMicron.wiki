@@ -6,6 +6,7 @@
 
 ## Overview
 
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 In order to view the μRepRap during setup and operation it is necessary to look in three dimensions. This requires two microscopes. The Microscope Pole allows two microscopes to point at the work area, one from above and one from the side. Additionally it allows the user to pivot both microscopes out of the way simultaneously, and to reposition them just as easily.
 
 ## Materials
@@ -38,6 +39,18 @@ The pole is a 16mm diameter cylinder approximately 200mm long. Some microscopes 
 ### 3D Printed Parts
 
 ### Hardware
+
+* 8 of M3 x 25mm screws
+* 16 of M3 nuts
+* 8 of M3 flat washers
+* Thread locking adhesive (optional)
+
+### Tools
+
+* Small flat bladed screwdriver
+* Screwdriver to suit M3 screws
+* Nut Tool for inserting nuts
+* Rag in case of adhesive overflow
 
 ## Assembly
 
