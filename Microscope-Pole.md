@@ -84,9 +84,9 @@ Enthusiastically tighten the screw with the appropriate screwdriver - the thumbw
 
 _Inserting captive nuts to clamps, arms, and swivels_
 
-<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/ce9d887a-ffa6-4a54-b3ae-43434dbe9830" />
-
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/064b8618-7cdf-48aa-b3fb-a0699f19d660" />
+
+<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/ce9d887a-ffa6-4a54-b3ae-43434dbe9830" />
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/1cf227f8-3ac9-4d6c-8688-29d8f9f57fcd" />
 
