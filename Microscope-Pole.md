@@ -2,6 +2,8 @@
 
 # Under Construction
 
+<img width="531" height="388" alt="image" src="https://github.com/user-attachments/assets/b3ef8ed4-63ef-4ba4-a685-447b658dc23c" />
+
 ## Overview
 
 In order to view the μRepRap during setup and operation it is necessary to look in three dimensions. This requires two microscopes. The Microscope Pole allows two microscopes to point at the work area, one from above and one from the side. Additionally it allows the user to pivot both microscopes out of the way simultaneously, and to reposition them just as easily.
