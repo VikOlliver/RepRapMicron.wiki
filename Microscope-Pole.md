@@ -54,17 +54,35 @@ The pole is a 16mm diameter cylinder approximately 200mm long. Some microscopes 
 
 ## Assembly
 
-<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/c49bb190-18ce-4657-aded-02460e7d193d" />
+Eight thumbscrews need to be assembled. These will be used to fasten clamps to the pole and microscopes, and to lock the joints of the arms. If motion is particularly rough additional washers may be placed between moving surfaces, however some friction is desirable to prevent unwanted movement.
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/c4eefbce-aa20-41c8-a81b-a6bd3511e236" />
 
+_Clearing built-in support from a printed thumbwheel_
+
+With a small screwdriver blade, prise out the support material in each thumbwheel's screw hole.
+
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/143730f6-120e-41a2-ac20-9b0f44b32d67" />
+
+_Pressing M3 nut into a thumbwheel_
+
+Press an M3 nut into the hexagonal cavity on the other face of each thumbwheel. If it's a bit stiff, place it nut down on the bench and press on the top to send the nut flush.
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/d9e5b076-e165-4086-a033-0614fb6bf536" />
 
+_Fixing the screw to the thumbwheel_
+
+Insert an M3 x 25mm screw into each thumbwheel via the screw head hole. To ensure the screw stays locked in, it is advisable to use a little thread locking adhesive. If using it, screw in the screw until 10mm or so is exposed, then place a small quantity of adhesive approximately 4mm up the screw's shaft. The intention is to have this enter the nut when the screw is fully tightened.
+
 <img width="459" height="350" alt="image" src="https://github.com/user-attachments/assets/16d8003b-2bd7-4386-a3d8-279ac6f818be" />
 
+_Tightening the thumbwheel's screw_
+
+Enthusiastically tighten the screw with the appropriate screwdriver - the thumbwheel may be used as a form of spanner. It should not break when you firmly tighten the screw. Consider this a challenge.
+
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/02becfc1-f7a0-45a8-9c71-b6a38ffd7c4f" />
+
+_Inserting captive nuts to clamps, arms, and swivels_
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/ce9d887a-ffa6-4a54-b3ae-43434dbe9830" />
 
