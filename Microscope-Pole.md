@@ -1,7 +1,5 @@
 # Microscope Pole
 
-# Under Construction
-
 <img width="531" height="388" alt="image" src="https://github.com/user-attachments/assets/b3ef8ed4-63ef-4ba4-a685-447b658dc23c" />
 
 ## Overview
@@ -84,16 +82,32 @@ Enthusiastically tighten the screw with the appropriate screwdriver - the thumbw
 
 _Inserting captive nuts to clamps, arms, and swivels_
 
+Insert six M3 nuts, one into each of the hexagonal cavities in the sides of the clamp jaws, and one into each of the nut slots at the base of each microscope clamp arm.
+
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/02becfc1-f7a0-45a8-9c71-b6a38ffd7c4f" />
+
+_Fitting thumbscrew to a clamp with a washer_
+
+Take four thumbscrews and thread an M3 washer onto each. Screw thumbscrews into the sides of each of the four clamp jaws.
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/064b8618-7cdf-48aa-b3fb-a0699f19d660" />
 
+_Fitting a Clamp Hinge to a Microscope Clamp_
+
+Take two thumbscrews and two more M3 washers. Again, thread a washer onto each thumbscrew. Use these thumbscrews to connect a Clamp Hinge to each of the two Microscope Clamps.
+
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/1cf227f8-3ac9-4d6c-8688-29d8f9f57fcd" />
 
-<img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/8dffb43d-ae97-4805-a531-b283c6719aea" />
+_Fitting the hinged Microscope Clamp to the Pole Clamp_
+
+Take two thumbscrews and two more M3 washers. Again, thread a washer onto each thumbscrew. Run each thumbscrew through the longitudinal slot in a Pole Clamp, and screw it into the captive nut in the flat end of the Clamp Hinge - the ones you just fitted to the Microscope Clamps.
 
 <img width="460" height="350" alt="image" src="https://github.com/user-attachments/assets/8234c2cf-593d-483f-90ad-1564f04fc290" />
 
+_An assembled Clamp Arm_
 
+You can now fasten the Pole Clamps onto the pole, and fit the microscopes.
 
+This completes the assembly of the Microscope Pole.
 
+You can now put the Microscope Pole in the 16mm socket on the PIKA XY Table and adjust the microscopes so that one looks down on the centre of the Stage, and the other looks across the stage in the general direction of the Z Probe Assembly.
