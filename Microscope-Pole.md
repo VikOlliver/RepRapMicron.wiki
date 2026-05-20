@@ -110,4 +110,4 @@ You can now fasten the Pole Clamps onto the pole, and fit the microscopes.
 
 This completes the assembly of the Microscope Pole.
 
-You can now put the Microscope Pole in the 16mm socket on the PIKA XY Table and adjust the microscopes so that one looks down on the centre of the Stage, and the other looks across the stage in the general direction of the Z Probe Assembly.
+When the PIKA XY Table is complete, put the Microscope Pole in its 16mm diameter socket and adjust the microscopes so that one looks down on the centre of the Stage, and the other looks across the stage in the general direction of the Z Probe Assembly.
