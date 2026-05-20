@@ -19,7 +19,7 @@ Click the links below for construction details on the major components of the sy
 * [CNC Control System](#CNC-Control-System)
 * [[X and Y Axis Drivers|Maus-Axis-Driver-Construction]]
 * [[Probe-equipped Z Axis Driver|Probe-Z-Axis-Construction]]
-* [[Microscope Pole and clamps|Maus-C-Support-And-Enclosure#microscope-clamp-assembly]]
+* [[Microscope Pole and clamps|Microscope-Pole]]
 * [[XY Flexure Table and Stage|PIKA-XY-Flexure-Table-Construction]]
 * [Consumables (probe tips and slides)](#Consumables)
 
