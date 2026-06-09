@@ -3,10 +3,13 @@
 The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
 
 <p>
+## PIKA Version
 
-Current [["MAUS L" V0.05 hardware|Maus-L-V0.05]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 5mm cubic volume (max. theoretical is 8mm). Vertical motion measurements and the accuracy of resin deposition are yet to be determined but are likely to be similar to V0.04 due to commonality of hardware. This is a very functional design that is a transitional step of V0.05 to the Print In-place Kinematic Assembly, [[PIKA|PIKA-Build-Process]].
+Current [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. This is the current recommended build.
 
-The best documented prototype "MAUS C" V0.04 (essentially a debugged V0.03) has achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
+## MAUS Version (Deprecated)
+
+This was devised as a testbed for flexure components, and is only mentioned because it has been thoroughly documented with a bill of materials etc. It was updated to V0.05 to give compatibility with PIKA Axis Drivers, but the full documentation is for the "MAUS C" V0.04 (essentially a debugged V0.03). This achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
 
 <br clear=all>
 
@@ -64,7 +67,7 @@ The axes are driven by 400-step NEMA17 stepper motors, but 200-step motors will 
 
 The probe is used as a Z touch sensor, engraving tool, and deposition head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently robust to use subtractively on resist-covered surfaces such as Sharpie marker on a glass slide.
 
-For fine deposition an electrochemically etched wire point is recommended. Instructions for fabrication with minimal equipment are in the Probe documentation.
+For fine deposition an electrochemically etched wire point is recommended. Instructions for fabrication with minimal equipment are in the Probe documentation. The PIKA is capable of etching its own probes.
 
 # Building Materials
 
