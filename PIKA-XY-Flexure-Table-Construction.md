@@ -128,7 +128,7 @@ The framework has two Axis Driver Mounts, one on the left (Y) and one on the rig
 
 _Motor Mount nut slot locations on later versions_
 
-**Note:** The Motor Mount nut slots have been moved slightly on later versions to make them easier to access
+**Note:** The Motor Mount nut slots have been moved slightly on later versions to make them easier to access. The other XY Table nut slots are no longer captive, so that the user puts less stress on the frame during assembly.
 
 <img width="690" height="521" alt="image" src="https://github.com/user-attachments/assets/799a5a23-3342-46fb-a0db-3c2e28781f45" />
 
