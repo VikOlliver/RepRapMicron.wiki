@@ -31,11 +31,13 @@ The prototype as built requires two USB Microscopes, self-illuminating, 30mm dia
 Two windows will be required to display the video output of the microscopes, preferably with zoom/pan capabilities. MPV or VLC are suitable applications, and many vendors supply their own software. However, few will manage multiple devices and the author ended up writing a simple CV2/PyQT utility to suit their own esoteric requirements.
 
 ## CNC Control System
-The CNC Controller needs to drive 3 x NEMA17 400 step/rev motors with 5mm diameter output shafts approximately 23mm long. The shafts can be round or have a flat. If motors with a different shaft length are used, the 5mm thick NEMA Plate can be omitted, a different length Drive Screw used, the thickness of the Motor Pillar Mount's base changed in OpenSCAD (motor_base_thick, maus_axis_driver.scad) or a combination of those. Note that some adjustment of screw lengths will be required.
+The CNC Controller drives 3 x NEMA17 400 step/rev (0.9 deg) motors with 5mm diameter output shafts approximately 23mm long. The more common 200 step/rev (1.8 deg) motors will suffice for 1 micron positioning if used with quality micro-stepping motor drivers.
+
+The shafts can be round or have a flat. If motors with a different shaft length are used, the 5mm thick NEMA Plate can be omitted, a different length Drive Screw used, the thickness of the Motor Pillar Mount's base changed in OpenSCAD (motor_base_thick, maus_axis_driver.scad) or a combination of those. Note that some adjustment of mounting screw lengths will be required.
 
 For I/O the CNC Controller needs to support Normally Open max & min limit inputs, have one spare output capable of driving a 20mA UV LED, and optionally a Z Touch input.
 
-Note that the NEMA17 motors in the assembly instruction illustrations are somewhat over-specified, and smaller ones will suffice.
+The NEMA17 motors in the assembly instruction illustrations are somewhat over-specified, and smaller ones will suffice.
 
 ## Required Tools
 You will require:
