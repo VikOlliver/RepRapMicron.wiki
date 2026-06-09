@@ -3,6 +3,7 @@
 The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
 
 <p>
+
 ## PIKA Version
 
 Current [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. This is the current recommended build.
