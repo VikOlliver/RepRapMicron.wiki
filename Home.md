@@ -10,6 +10,7 @@ Current [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable pos
 
 <img width="439" height="439" alt="image" src="https://github.com/user-attachments/assets/f85252d6-99b2-4fa2-a942-6779b82f343e" />
 
+_PIKA V0.02 Complete_
 
 ## MAUS Version (Deprecated)
 
