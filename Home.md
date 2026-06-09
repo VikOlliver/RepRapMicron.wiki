@@ -8,6 +8,9 @@ The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of mi
 
 Current [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. This is the current recommended build.
 
+<img width="439" height="439" alt="image" src="https://github.com/user-attachments/assets/f85252d6-99b2-4fa2-a942-6779b82f343e" />
+
+
 ## MAUS Version (Deprecated)
 
 This was devised as a testbed for flexure components, and is only mentioned because it has been thoroughly documented with a bill of materials etc. It was updated to V0.05 to give compatibility with PIKA Axis Drivers, but the full documentation is for the "MAUS C" V0.04 (essentially a debugged V0.03). This achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
