@@ -14,6 +14,10 @@ One drawback of this Touch Probe is that it is no longer possible to view from d
 
 The Touch Probe can be assembled with minimal hardware and effort.
 
+<img width="490" height="366" alt="image" src="https://github.com/user-attachments/assets/9177e581-cc1b-4d7c-9632-3f6a56a64e43" />
+
+_Basic tools and components for assembling a Touch Probe_
+
 ### 3D Printed Flexure
 
 The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the print does not successfully deposit the first layer but subsequent layers do connect the flexures, the part can still be used. Remove excess “hair” from the print, but do not attempt to remove any wayward material from the thin flexures.
@@ -50,17 +54,33 @@ A large bench magnifier and good lighting are highly desirable.
 
 Place the printed probe flexure flat on the work surface. It may be held still with a piece of tape if desired.
 
+<img width="482" height="296" alt="image" src="https://github.com/user-attachments/assets/47e930e5-07ef-4cba-824e-ef0ec5b4984b" />
+
+_Positioning the Probe Wire in the Flexure_
+
 Tear off a convenient length of tape and keep it to hand. Put the Probe wire in the right-angled groove in the printed part, with approximately 1.5mm-2mm of the tip overhanging the pointed end of the printed part.
 
 Ensure the wire is as flat as possible, and pushed up against the inside angle of the right angled groove. Secure the probe wire at the blunt end with the tape.
 
+<img width="499" height="361" alt="image" src="https://github.com/user-attachments/assets/785a0820-1f31-45f4-82f1-d640b69b8207" />
+
+_Applying adhesive to the taped-down assembly_
+
 The probe wire invariably moves a little at this point. Adjust it back into position and if necessary use more tape, but allow ~30mm of untaped probe at the pointy end.
+
+<img width="618" height="384" alt="image" src="https://github.com/user-attachments/assets/583a9354-6020-42c6-8f2e-f6deed7a190c" />
+
+_Working adhesive around the probe wire with a pointed tool_
 
 Place a drop or two of adhesive 15mm back from the probe tip. With your pointed tool, lead the adhesive under, over, and around the probe wire to secure at least 20mm of wire. Do not come within 5mm of the probe tip, as the adhesive will creep, and cyanoacrylate glue vapours may condense on it. Add extra adhesive as necessary, which may be done in stages if desired.
 
 Breathe on the adhesive to ensure there is trace moisture, which will initiate the curing of the adhesive under dry conditions. Due to the volume of adhesive used, it will take some time to cure and it is recommended that the adhesive be left for an hour to fully cure.
 
 Remove the tape. If any tape is trapped in the adhesive, leave it there.
+
+<img width="354" height="400" alt="image" src="https://github.com/user-attachments/assets/cbbe230a-b28f-41d7-9c1f-ef5f4fa08c49" />
+
+_Cutting the excess wire from the probe_
 
 If your experimentation requires an electrical connection, cut it 10mm or so away from the adhesive (this use case is not discussed further). Normally though it is sufficient to cut it closer to the adhesive.
 
