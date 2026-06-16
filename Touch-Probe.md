@@ -30,7 +30,7 @@ Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the pr
 
 ### Probe
 
-The Touch Probe is intended to be used with a standard etched μRepRap Probe Tip, though it can be used without for levelling Stages. Fabrication of the Probe Tip requires an assembled PIKA Z Axis and is [described here](https://github.com/VikOlliver/RepRapMicron/wiki/Touch-Probe).
+The Touch Probe is intended to be used with a standard etched μRepRap Probe Tip, though it can be used without for levelling Stages. Fabrication of the Probe Tip requires an assembled PIKA Z Axis and is [described here](https://github.com/VikOlliver/RepRapMicron/wiki/Probe-Tip-Fabrication-And-Assembly).
 
 The probe tip can be as fine as one needed to deposit a 4μm resin droplet, though a conical or ogival point is required. Suggested wire diameter is ~0.3mm
 
