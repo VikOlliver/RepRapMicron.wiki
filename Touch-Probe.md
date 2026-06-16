@@ -4,6 +4,10 @@
 
 ## Overview
 
+<img width="426" height="502" alt="image" src="https://github.com/user-attachments/assets/a09504c8-26fd-4b16-adc3-d82b9e1ef7cd" />
+
+_Assembled Touch Probe positioned over a PIKA Stage_
+
 The Touch Probe is a very sensitive flexure-based touch indicator that is attached to the PIKA Z Axis, and moves when its attached probe contacts the surface of the Stage. This allows the user to determine the Probe height during use, and to level the Stage during calibration.
 
 Technically it is a Scott-Russell flexure with the driving end attached to a flag. This flag terminates near the probe point so that it can be easily seen at the same time as the Probe’s point during use.
@@ -34,19 +38,19 @@ It is highly advantageous if the wire the probe is formed from is made perfectly
 
 You will require:
 
-*A clean, flat work surface
+* A clean, flat work surface
 
-*Fine tweezers
+* Fine tweezers
 
-*A tool with a fine point
+* A tool with a fine point
 
-*Cyanoacrylate adhesive (or thin epoxy resin)
+* Cyanoacrylate adhesive (or thin epoxy resin)
 
-*Low-tack adhesive paper tape (“Blue Tape”)
+* Low-tack adhesive paper tape (“Blue Tape”)
 
-*Sharp side-cutters
+* Sharp side-cutters
 
-*M3 x 16mm screw
+* M3 x 12mm screw
 
 A large bench magnifier and good lighting are highly desirable.
 
@@ -88,13 +92,17 @@ If your experimentation requires an electrical connection, cut it 10mm or so awa
 
 ### Integration With PIKA
 
-Insert an M3 x 16mm screw into the assembly’s 3mm hole, inserting from the pointy end. This screw is used to connect the assembly to the Z Axis Probe Shuttle.
+<img width="424" height="391" alt="image" src="https://github.com/user-attachments/assets/7ebc0d44-d83b-47b3-a999-a6d8583ee4fe" />
+
+_Attaching Touch Probe to Z Axis Probe Arm_
+
+Insert an M3 x 12mm screw into the assembly’s 3mm hole, inserting from the pointy end. This screw is used to connect the assembly to the Z Axis Probe Shuttle.
 
 Orient the assembly and Probe Shuttle so that the point is above the centre of the Stage, and so that you will be able to view the movement of the flag arm as it moves towards the wire probe.
 
 ### Determining Contact
 
-The Touch Probe’s flag arm will move when the Probe Tip contacts the surface. The flag’s motion caused by overshoot is magnified by at least a factor of 10. When trying to observe contact it is essential to move the probe in increments of at least 5μm, preferably 10μm. This allows the probe to accellerate, and a sudden movement of the flag arm is more easily percieved by the human eye than gradual movement. Simply put, the flag arm twangs when you thump it.
+The Touch Probe’s flag arm will move when the Probe Tip contacts the surface. The flag’s motion caused by overshoot is magnified by at least a factor of 10. When trying to observe contact it is essential to move the probe in increments of at least 5μm, preferably 10μm. This allows the probe to accelerate, and a sudden movement of the flag arm is more easily perceived by the human eye than gradual movement. Simply put, the flag arm twangs when you thump it.
 
 #### Initial Setup
 
@@ -110,13 +118,13 @@ Note: Depending on the quality of the 3D print, it is possible that the Probe Ti
 
 #### Fine Tuning
 
-Essentially, more accurate location of contact is determined by raising the probe 10μm, rasing or lowering it by 1μm, and then moving it down in a 10μm increment again until the difference between contact and not-contact can be observed.
+Essentially, more accurate location of contact is determined by raising the probe 10μm, raising or lowering it by 1μm, and then moving it down in a 10μm increment again until the difference between contact and not-contact can be observed.
 
 Depending on the accuracy of your specific hardware, this may be taken below 1μm. It is informative to know what level of precision can be achieved with your particular hardware
 
 #### Validation
 
-Positioning can be validated by seeing if it is possible to deposit a resin droplet or cause a scrath on an ink-covered glass slide at distances above and below what you believe to be zero.
+Positioning can be validated by seeing if it is possible to deposit a resin droplet or cause a scratch on an ink-covered glass slide at distances above and below what you believe to be zero.
 
 ### Stage Levelling (“Bed Levelling”)
 
