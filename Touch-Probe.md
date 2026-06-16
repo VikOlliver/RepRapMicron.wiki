@@ -24,13 +24,13 @@ _Basic tools and components for assembling a Touch Probe_
 
 ### 3D Printed Flexure
 
-The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Source code is [in gitgub as pika_touch_probe.scad](https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_touch_probe.scad and prebuilt STL files are found [here on Printables](https://www.printables.com/model/1755519).
+The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Source code is in gitgub as [pika_touch_probe.scad](https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_touch_probe.scad) and prebuilt STL files are found [here on Printables](https://www.printables.com/model/1755519).
 
 Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the print does not successfully deposit the first layer but subsequent layers do connect the flexures, the part can still be used. Remove excess “hair” from the print, but do not attempt to remove any wayward material from the thin flexures.
 
 ### Probe
 
-The Touch Probe is intended to be used with a standard etched μRepRap Probe Tip, though it can be used without for levelling Stages. Fabrication of the Probe Tip requires an assembled PIKA Z Axis and is described here.
+The Touch Probe is intended to be used with a standard etched μRepRap Probe Tip, though it can be used without for levelling Stages. Fabrication of the Probe Tip requires an assembled PIKA Z Axis and is [described here](https://github.com/VikOlliver/RepRapMicron/wiki/Touch-Probe).
 
 The probe tip can be as fine as one needed to deposit a 4μm resin droplet, though a conical or ogival point is required. Suggested wire diameter is ~0.3mm
 
