@@ -98,6 +98,10 @@ _Attaching Touch Probe to Z Axis Probe Arm_
 
 Insert an M3 x 12mm screw into the assembly’s 3mm hole, inserting from the pointy end. This screw is used to connect the assembly to the Z Axis Probe Shuttle.
 
+<img width="426" height="502" alt="image" src="https://github.com/user-attachments/assets/a09504c8-26fd-4b16-adc3-d82b9e1ef7cd" />
+
+_Assembled Touch Probe positioned over a PIKA Stage_
+
 Orient the assembly and Probe Shuttle so that the point is above the centre of the Stage, and so that you will be able to view the movement of the flag arm as it moves towards the wire probe.
 
 ### Determining Contact
