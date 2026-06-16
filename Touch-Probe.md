@@ -24,7 +24,9 @@ _Basic tools and components for assembling a Touch Probe_
 
 ### 3D Printed Flexure
 
-The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the print does not successfully deposit the first layer but subsequent layers do connect the flexures, the part can still be used. Remove excess “hair” from the print, but do not attempt to remove any wayward material from the thin flexures.
+The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Source code is [in gitgub as pika_touch_probe.scad](https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_touch_probe.scad and prebuilt STL files are found [here on Printables](https://www.printables.com/model/1755519).
+
+Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the print does not successfully deposit the first layer but subsequent layers do connect the flexures, the part can still be used. Remove excess “hair” from the print, but do not attempt to remove any wayward material from the thin flexures.
 
 ### Probe
 
