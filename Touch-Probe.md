@@ -4,7 +4,7 @@
 
 _Assembled Touch Probe positioned over a PIKA Stage_
 
-## Overview
+# Overview
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 The Touch Probe is a very sensitive flexure-based touch indicator that is attached to the PIKA Z Axis, and moves when its attached probe contacts the surface of the Stage. This allows the user to determine the Probe height during use, and to level the Stage during calibration.
@@ -13,7 +13,7 @@ Technically it is a Scott-Russell flexure with the driving end attached to a fla
 
 One drawback of this Touch Probe is that it is no longer possible to view the Stage from directly above the Probe with a microscope.
 
-## Hardware
+# Hardware
 
 The Touch Probe can be assembled with minimal hardware and effort.
 
@@ -21,13 +21,13 @@ The Touch Probe can be assembled with minimal hardware and effort.
 
 _Basic tools and components for assembling a Touch Probe_
 
-### 3D Printed Flexure
+## 3D Printed Flexure
 
 The flexure is a single piece print. It requires a good 3D printer and good PLA or PETG filament to be fabricated. Source code is in gitgub as [pika_touch_probe.scad](https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_touch_probe.scad) and prebuilt STL files are found [here on Printables](https://www.printables.com/model/1755519).
 
 Examples have been successfully printed on a Prusa Mk4 and a Prusa XL. If the print does not successfully deposit the first layer but subsequent layers do connect the flexures, the part can still be used. Remove excess “hair” from the print, but do not attempt to remove any wayward material from the thin flexures.
 
-### Probe
+## Probe
 
 The Touch Probe is intended to be used with a standard etched μRepRap Probe Tip, though it can be used without for levelling Stages. Fabrication of the Probe Tip requires an assembled PIKA Z Axis and is [described here](https://github.com/VikOlliver/RepRapMicron/wiki/Probe-Tip-Fabrication-And-Assembly).
 
@@ -35,7 +35,7 @@ The probe tip can be as fine as one needed to deposit a 4μm resin droplet, thou
 
 It is highly advantageous if the wire the probe is formed from is made perfectly straight.
 
-### Tools And Consumables
+## Tools And Consumables
 
 You will require:
 
@@ -55,7 +55,7 @@ You will require:
 
 A large bench magnifier and good lighting are highly desirable.
 
-## Assembly
+# Assembly
 
 Place the printed probe flexure flat on the work surface. It may be held still with a piece of tape if desired.
 
@@ -89,9 +89,9 @@ _Cutting the excess wire from the probe_
 
 If your experimentation requires an electrical connection, cut it 10mm or so away from the adhesive (this use case is not discussed further). Normally though it is sufficient to cut it closer to the adhesive.
 
-## Use
+# Use
 
-### Integration With PIKA
+## Integration With PIKA
 
 <img width="424" height="391" alt="image" src="https://github.com/user-attachments/assets/7ebc0d44-d83b-47b3-a999-a6d8583ee4fe" />
 
@@ -105,15 +105,15 @@ _Assembled Touch Probe positioned over a PIKA Stage_
 
 Orient the assembly and Probe Shuttle so that the point is above the centre of the Stage, and so that you will be able to view the movement of the flag arm as it moves towards the wire probe.
 
-### Determining Contact
+## Determining Contact
 
 The Touch Probe’s flag arm will move when the Probe Tip contacts the surface. The flag’s motion caused by overshoot is magnified by at least a factor of 10. When trying to observe contact it is essential to move the probe in increments of at least 5μm, preferably 10μm. This allows the probe to accelerate, and a sudden movement of the flag arm is more easily perceived by the human eye than gradual movement. Simply put, the flag arm twangs when you thump it.
 
-#### Initial Setup
+### Initial Setup
 
 Home the PIKA axes. Manually position the probe to within 1mm of the Stage surface (or rather the well-cleaned slide placed on it). Viewing through the microscope, lower the Probe Tip as close as possible to the surface while being able to determine that it is not in contact.
 
-#### Moving Towards Contact
+### Moving Towards Contact
 
 Lower the probe in steps of 10μm until movement is seen on the assembly’s flag arm (it is not necessary to have the tip in sight at this point).
 
@@ -121,17 +121,17 @@ Back up 15μm. Lower the probe in a 10μm increment again, watching the flag arm
 
 Note: Depending on the quality of the 3D print, it is possible that the Probe Tip may in fact contact the surface a few microns before the flag can be seen to move. If you determine this e.g. by observing marks on an ink-coated slide, note the discrepancy and take this offset into account.
 
-#### Fine Tuning
+### Fine Tuning
 
 Essentially, more accurate location of contact is determined by raising the probe 10μm, raising or lowering it by 1μm, and then moving it down in a 10μm increment again until the difference between contact and not-contact can be observed.
 
 Depending on the accuracy of your specific hardware, this may be taken below 1μm. It is informative to know what level of precision can be achieved with your particular hardware
 
-#### Validation
+### Validation
 
 Positioning can be validated by seeing if it is possible to deposit a resin droplet or cause a scratch on an ink-covered glass slide at distances above and below what you believe to be zero.
 
-### Stage Levelling (“Bed Levelling”)
+## Stage Levelling (“Bed Levelling”)
 
 The Stage is supported at three points by adjustable screws. Start by ensuring that the Stage is evenly separated from the base’s Stage Pillar by 3mm on each side (M3 screw shafts are an acceptable spacing guide). Wind each adjustment screw up and down several times during this process to bed the screws in. This should level the Stage to 100μm-200μm.
 
@@ -139,7 +139,7 @@ It is strongly recommended that only the pair of adjustment screws on the left s
 
 The process described here levels a 4000μm square area. Once you have found the operational envelope of your particular μRepRap the principle can be applied to larger areas.
 
-#### Determine Initial Approximate Zero
+### Determine Initial Approximate Zero
 
 As a first pass, we will only level the Stage to the nearest 50μm. With a glass slide in place and the axes Homed, probe (4000,2000) – that’s microns - and use this as our initial zero Z height.
 
@@ -147,15 +147,15 @@ Raise the probe by 300μm and move to (0,0). Determine the Z height. Raise the p
 
 Move to (4000,0), probe the Z height, raise the probe, and adjust the far left-hand screw. You may wish to note how much you turned the screws and their deviation from zero.
 
-#### Refining Zero
+### Refining Zero
 
 Go back to (4000,2000) and determine Z=0. It will have moved slightly. Raise the probe, determine adjustments to (0,0) and (4000,0).
 
-#### Repeat Until Level
+### Repeat Until Level
 
 Keep repeating this until you have achieved the desired accuracy of level. You will find yourself making smaller and smaller adjustments to the Z levelling with each repetition. If you can get to within 4μm (approximately 1/64 turn) then each square mm will now be level to within 1 micron.
 
-### Suitability For Deposition And Etching
+## Suitability For Deposition And Etching
 
 Any wire probe can be used for deposition, but long, thin probe points will flex excessively when used for etching. The Touch Probe has an advantage in that contact with the Stage causes it to rise vertically slightly, rather than immediately skidding sideways as angled Probe Tips are wont to do.
 
