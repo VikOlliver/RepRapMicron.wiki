@@ -1,13 +1,12 @@
-# Touch Probe
-
 # Under Construction
-
-## Overview
 
 <img width="426" height="502" alt="image" src="https://github.com/user-attachments/assets/a09504c8-26fd-4b16-adc3-d82b9e1ef7cd" />
 
 _Assembled Touch Probe positioned over a PIKA Stage_
 
+## Overview
+
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 The Touch Probe is a very sensitive flexure-based touch indicator that is attached to the PIKA Z Axis, and moves when its attached probe contacts the surface of the Stage. This allows the user to determine the Probe height during use, and to level the Stage during calibration.
 
 Technically it is a Scott-Russell flexure with the driving end attached to a flag. This flag terminates near the probe point so that it can be easily seen at the same time as the Probe’s point during use.
