@@ -12,7 +12,7 @@ The Touch Probe is a very sensitive flexure-based touch indicator that is attach
 
 Technically it is a Scott-Russell flexure with the driving end attached to a flag. This flag terminates near the probe point so that it can be easily seen at the same time as the Probe’s point during use.
 
-One drawback of this Touch Probe is that it is no longer possible to view from directly above the Probe with a microscope.
+One drawback of this Touch Probe is that it is no longer possible to view the Stage from directly above the Probe with a microscope.
 
 ## Hardware
 
