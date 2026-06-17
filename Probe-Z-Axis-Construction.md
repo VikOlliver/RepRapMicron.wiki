@@ -108,7 +108,7 @@ Tighten all screws, taking care not to stress the flexures.
 
 _Probe Tip in a Probe Jig_
 
-The process for fabricating a Probe an tbe use of the Probe Jig [[are found here|Probe-Tip-Fabrication-And-Assembly]].
+The process for fabricating a Probe an the use of the Probe Jig [[are found here|Probe-Tip-Fabrication-And-Assembly]].
 
 ![image](https://github.com/user-attachments/assets/f519a3cd-f388-49c0-b35e-86f0b32f91b8)
 
