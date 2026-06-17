@@ -103,7 +103,7 @@ Insert an M3 x 12mm screw into the assembly’s 3mm hole, inserting from the poi
 
 _Assembled Touch Probe positioned over a PIKA Stage_
 
-Orient the assembly and Probe Shuttle so that the point is above the centre of the Stage, and so that you will be able to view the movement of the flag arm as it moves towards the wire probe.
+Orient Probe Assembly so that the probe's point is above the centre of the Stage, and so that you will be able to view the movement of the flag arm as it moves towards the wire probe. Adjust the Assemby so that the Probe Tip is as vertical as possible.
 
 ## Determining Contact
 
