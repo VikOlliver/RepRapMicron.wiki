@@ -62,7 +62,7 @@ Similar issues will exist if and when a micron scale system is developed.
 
 While conventional optics are readily available to allow humans to initiate and inspect the fabrication processes, it is likely that some customisation of the optics will be desirable.
 
-For the moment USB microscopes are sufficient to observe the initial Z probe height during setup, and the XY positioning of the probe when commencing a print. A 2Mpixel microscope will suffice for the Z axis, but a minimum of 8Mpixels is recommended for the XY. Additionally a conventional bench microscope of 100x to 200x will be needed to examine the output.
+For the moment two USB microscopes are sufficient. One to observe the initial Z probe height during setup, and one for the XY positioning of the probe when commencing a print. A minimum of 8Mpixel resolution is recommended. Additionally a conventional bench microscope of 100x to 200x will be needed to examine the output.
 
 # 3-Axis Control
 
