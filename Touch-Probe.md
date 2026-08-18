@@ -1,5 +1,3 @@
-# Under Construction
-
 <img width="426" height="502" alt="image" src="https://github.com/user-attachments/assets/a09504c8-26fd-4b16-adc3-d82b9e1ef7cd" />
 
 _Assembled Touch Probe positioned over a PIKA Stage_
