@@ -148,7 +148,9 @@ Pull the wire through a tissue moistened with isopropyl alcohol to straighten an
 
 _Marking a cut wire_
 
-Make a mark 15 mm from the straight end. This area needs to be electrochemically roughened.
+**Note**: The 20 second roughening was originally found to be effective at causing the probe to hold on to more resin when it was done with 5% nitric acid. Its usefulness when you only have sodium chloride etchant available is questionable, and input is sought from anyone who experiments with it. If you choose not to roughen, continue as below but do not immerse the probe 15mm and do not do the 20 second etch.
+
+If doing the roughening etch anyway, make a mark 15 mm from the straight end to denote the area that needs to be electrochemically roughened.
 
 ## Prepare Anode Croc lead
 
@@ -164,7 +166,7 @@ _Immersing wire to 15mm in preparation for roughening etch_
 
 Using the bent end as a convenient handle for manual manipulation, clip the probe wire to the Probe Dipper so that it is immersed vertically in the electrolyte up to the 15mm mark using the aluminium covered croc clip.
 
-Turn on the power for 30 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. Turn the battery pack off.
+Turn on the power for 20 seconds. Within seconds a brown streak should be seen descending from the wire, and bubbles will appear at the cathode. This is material being removed from the probe wire walls. Turn the battery pack off.
 
 <img width="471" height="348" alt="image" src="https://github.com/user-attachments/assets/45254150-9bd8-4ca8-8d27-d440bcf0fb22" />
 
