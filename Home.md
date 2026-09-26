@@ -1,12 +1,12 @@
 # μRepRap - The RepRapMicron
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
-The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop.
+The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop. This goal has effectively been achieved.
 
 <p>
 
 ## PIKA Version
 
-Current [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. This is the current recommended build.
+[["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. With a fibre optic probe 9μm resin lines have been cured. This is the current recommended build.
 
 <img width="439" height="439" alt="image" src="https://github.com/user-attachments/assets/f85252d6-99b2-4fa2-a942-6779b82f343e" />
 
@@ -63,6 +63,12 @@ Similar issues will exist if and when a micron scale system is developed.
 While conventional optics are readily available to allow humans to initiate and inspect the fabrication processes, it is likely that some customisation of the optics will be desirable.
 
 For the moment two USB microscopes are sufficient. One to observe the initial Z probe height during setup, and one for the XY positioning of the probe when commencing a print. A minimum of 8Mpixel resolution is recommended. Additionally a conventional bench microscope of 100x to 200x will be needed to examine the output.
+
+<img width="564" height="651" alt="image" src="https://github.com/user-attachments/assets/3ec4efc2-0162-48ca-8936-6c8da4a4ccd7" />
+
+_"Hello, World" and a 100μm square set in resin using UV and a 125/9 optical fibre_
+
+Additionally, an optical fibre may be attached as the probe. This can be used to cure UV resin by projecting a sufficiently powerful UV source down the probe. This has not been fully documented but the process involved butting a 125/9 optical fibre patch lead against a 3W UV lamp and zip-tieing the other end of the lead to the probe holder.
 
 # 3-Axis Control
 
