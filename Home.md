@@ -3,6 +3,10 @@
 The µRepRap is intended to be a RepRap (a replicating 3D printer) capable of micron (1/1000th of a millimetre, or 1µm) and sub-micron fabrication, made with only common and easily accessible materials. This degree of accuracy was initially made possible by 3D printed microscope platforms designed by The OpenFlexure Project. Variations more suitable for prototyping and fabrication have since been developed, but kudos to them. Expectations for the initial μRepRap prototype were to demonstrate repeatable positioning to better than 3µm on a work area 10mm across and to produce a probe tip in lieu of a print head that is suitable for manufacture in a simple home workshop. This goal has effectively been achieved.
 
 <p>
+<img width="259" height="233" alt="image" src="https://github.com/user-attachments/assets/9ab74c35-6c5a-4132-b6c8-d0bddd409bd9" />
+
+_0.5mm "Benchy" 3D test model printed with μRepRap, 4μm layer height_
+<p>
 
 ## PIKA Version
 
