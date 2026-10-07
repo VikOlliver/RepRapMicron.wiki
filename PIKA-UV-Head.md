@@ -1,0 +1,19 @@
+# UV Print Head
+# UNDER CONSTRUCTION
+<img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
+
+## Overview
+
+An effective mechanism for curing UV resin in situ to make 3D structures can readily be implemented on the μRepRap using commonly available optical fibre leads and UV LED modules.
+
+## Background
+
+Optical fabrication techniques do not work well on scales smaller than the wavelength of light accessible to the typical workshop (~380nm) but using UV light patterning to cure resin in situ offers an effective way for the μRepRap to produce structures with members on the order of tens or hundreds of micrometres a side. These would otherwise be tedious to fabricate with dip-pen techniques.
+
+Work by [[Diffraction Limited|https://github.com/0x23/MicroManipulatorStepper]] demonstrated how a UV laser directed down an optical fibre could be used by a micromanipulator to print 3D objects on the micron scale. Their technique is more refined, using a 4μm fibre, and adding a readily available dye to the resin to prevent the UV beam from over-curing the depth of the resin. These may be implemented on the μRepRap, but the objective from μRepRap's perspective is to rapidly generate bulk material. Fine detail can be added with probe-based deposition later.
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/50a9f36d-7f76-4630-98c7-044efa8a38be" />
+<img width="234" height="399" alt="image" src="https://github.com/user-attachments/assets/3202c03e-21ec-4373-9b11-e162222b5355" />
+
+TBC
+<p>
