@@ -12,7 +12,7 @@ Optical fabrication techniques do not work well on scales smaller than the wavel
 
 Work by [[Diffraction Limited|https://github.com/0x23/MicroManipulatorStepper]] demonstrated how a UV laser directed down an optical fibre could be used by a micromanipulator to print 3D objects on the micron scale. Their technique is more refined, using a 4μm fibre, and adding a readily available dye to the resin to prevent the UV beam from over-curing the depth of the resin. These may be implemented on the μRepRap, but the objective from μRepRap's perspective is to rapidly generate bulk material. Fine detail can be added with probe-based deposition later.
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/50a9f36d-7f76-4630-98c7-044efa8a38be" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/9b095a2d-9eb4-4222-a6ca-268b53f1cb12" />
 <img width="234" height="399" alt="image" src="https://github.com/user-attachments/assets/3202c03e-21ec-4373-9b11-e162222b5355" />
 
 TBC
