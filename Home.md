@@ -72,7 +72,7 @@ For the moment two USB microscopes are sufficient. One to observe the initial Z 
 
 _"Hello, World" and a 100μm square set in resin using UV and a 125/9 optical fibre_
 
-Additionally, an optical fibre may be attached as the probe. This can be used to cure UV resin by projecting a sufficiently powerful UV source down the probe. This has not been fully documented but the process involved butting a 125/9 optical fibre patch lead against a 3W UV lamp and zip-tieing the other end of the lead to the probe holder.
+Additionally, an optical fibre may be attached as the probe. This can be used to cure UV resin by projecting a sufficiently powerful UV source down the probe. [[This section|PIKA-UV-Head]] describes how a 125/9 optical fibre patch lead and 3W UV LED module can be attached to the μRepRap as a print head.
 
 # 3-Axis Control
 
