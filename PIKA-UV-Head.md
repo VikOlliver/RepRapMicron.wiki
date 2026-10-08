@@ -19,6 +19,8 @@ However, using UV light patterning to cure resin in situ offers a rapid way to p
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/9b095a2d-9eb4-4222-a6ca-268b53f1cb12" />
 <img width="234" height="399" alt="image" src="https://github.com/user-attachments/assets/3202c03e-21ec-4373-9b11-e162222b5355" />
 
+_UV source and optical fibre parts described below (left), Optic Probe Holder on Z Axis (right)_
+
 TBC
 <p>
 
