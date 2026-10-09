@@ -1,7 +1,7 @@
 # UV Print Head
 # UNDER CONSTRUCTION
 
-Current source files are here https://github.com/VikOlliver/RepRapMicron/tree/main/UV_head
+Current source files are here https://github.com/VikOlliver/RepRapMicron/tree/main/UV_head and pre-built STLs here https://www.printables.com/model/1871410-high-resolution-resin-print-head-for-reprapmicron
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
