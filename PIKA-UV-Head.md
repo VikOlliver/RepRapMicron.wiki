@@ -45,6 +45,23 @@ TBC
 
 ...
 
+Fit the Optic Probe Holder to the Probe Assembly and fit that to the Z Axis. Ignore the Probe Wire, this is not used in the optical configuration. Fit a clean glass slide to the Stage and secure with the magnetic clamps. Run the homing sequence on the controller to reset the X, Y and Z axes.
+
+Adjust the Probe Arm such that the square hole for the Optical Fibre is centred over the centre of the Stage. Insert one end of the Optical Fibre into the Holder. Lower the Probe and adjust the height of the Probe Assembly so that the Optical Fibre contacts the Slide perpendicularly - use the microscope side view to confirm.
+
+Determine the point where the Optical Fibre touches the Slide By raising and lowering the Probe. Raise the Probe by 5μm and set that height as Z=0. Run the intended print and ensure that the Optical Fibre remains clear of the Slide. It is better to leave too much space than too little, and under most circumstances an extra 5μm will not cause the print to fail.
+
+Abort the print when satisfied. Raise the Z Axis to 200-300μm and using a pointed probe or hypodermic needle apply a droplet of standard 3D printer resin as close as possible to the area immediately under the Optical Fibre. Be careful not to move the Probe. Trail the droplet so that it contacts the side of the Optical Fibre, and forms a continuous blob from the Fibre to the Slide. You should be able to move the Probe 200μm in any direction, and still have it surrounded by copious quantities of resin.
+
+At this point the print can be run. When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this point the resin is not completely cured and is extremely soft.
+
+Undo the magnetic clamps and carefully remove the slide. Place the slide on an absorbent pad under a microscope and gently wash the print with isopropyl alcohol from a hypodermic syringe or fine pipette.
+
+Tilt the slide to remove excess alcohol, and gently wash again. With a fan, gently blow on the alcohol until it has evaporated enough to reveal the outline of the printed object, then repeat the washing process. Completely dry using the fan.
+
+Use a UV lamp or chamber to completely cure the printed structure.
+
+Do not forget to clean the Optical Fibre.
 
 <img width="959" height="443" alt="image" src="https://github.com/user-attachments/assets/335b6a94-1472-4450-9027-6ef5d87a0e3e" />
 
