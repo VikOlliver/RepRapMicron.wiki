@@ -69,7 +69,7 @@ _Pristine fibre optic end (left) and end covered with set resin film (right)_
 
 The end of the fibre optic should be cleaned with isopropyl alcohol and a cotton bud or lint-free cloth after each use. If this is not done, a film of cured resin will eventually build up on the end of the fibre causing prints to take the form of puddles.
 
-If this occurs, scrape the film from the end of the Fibre with an unadorned fimgernail, and then clean as usual.
+If this occurs, scrape the film from the end of the Fibre with an unadorned fingernail, and then clean as usual.
 
 # Notes
 
