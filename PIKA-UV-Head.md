@@ -48,7 +48,7 @@ TBC
 
 <img width="959" height="443" alt="image" src="https://github.com/user-attachments/assets/335b6a94-1472-4450-9027-6ef5d87a0e3e" />
 
-_Pristine fibre optic end (left) and end covered with set resin film (right)
+_Pristine fibre optic end (left) and end covered with set resin film (right)_
 
 The end of the fibre optic should be cleaned with isopropyl alcohol and a cotton bud or lint-free cloth after each use. If this is not done, a film of cured resin will eventually build up on the end of the fibre causing prints to take the form of puddles.
 
