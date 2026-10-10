@@ -39,6 +39,9 @@ A screw terminal block (D) is used to put a 56 Ohm 5W resistor in series with th
 
 TBC
 <p>
+## Software
+
+The ?? Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle.
 
 ## Operation
 
