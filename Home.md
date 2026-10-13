@@ -100,4 +100,6 @@ Materials that readily adhere to the resin (which may be partially cured first) 
 
 The current μRepRap 3D printer is intended to provide a platform for further hardware and software development on the micron scale.
 
+Much work remains to be done in determining what can be printed and in what materials. If objects cannot be printed high enough, or with overhangs, folded structures, hinges, and flexures will need to be developed to produce complex 3D shapes and mechanisms.
+
 It is hoped that μRepRap may be used to eventually construct useful devices in its own right, and an ecosystem of fabrication utilities that operate on a yet smaller scale.
