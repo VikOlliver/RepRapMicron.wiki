@@ -9,6 +9,10 @@ Current source files are here https://github.com/VikOlliver/RepRapMicron/tree/ma
 
 An existing method<SUP>[1](##Note1)</SUP> for curing UV resin in situ to make 3D structures can readily be implemented on the μRepRap using commonly available optical fibre leads and UV LED modules.
 
+## WARNING
+
+Do not look into UV source with remaining eye.
+
 ## Background
 
 <img width="218" height="154" alt="image" align="right" src="https://github.com/user-attachments/assets/67082d37-3468-47f4-b1b3-cccece78a67e" />
@@ -41,11 +45,11 @@ TBC
 <p>
 ## Software
 
-The ?? Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle.
+The fibre_process.py Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle, and the filter rescales this to microns (which are millimetres as far as GRBL is concerned - it's complicated).
 
 ## Operation
 
-...
+Take a clean glass microscope slide and cover an area approximately 1/3 the way up the slide with 12mm Kapton<sup>TM</sup> Tape (or one of the clones occasionally referred to as "Krapton Tape"). Take care when laying the tape down that no debris or air bubbles are trapped underneath. Smooth vigorously with a lint-free cloth and IPA. Dry with air blast if available. If desired, affix a ring binder reinforcement ring to the reverse of the slide. This can be helpful in defining an area where microscopic prints may be.
 
 Fit the Optic Probe Holder to the Probe Assembly and fit that to the Z Axis. Ignore the Probe Wire, this is not used in the optical configuration. Fit a clean glass slide to the Stage and secure with the magnetic clamps. Run the homing sequence on the controller to reset the X, Y and Z axes.
 
@@ -53,7 +57,11 @@ Adjust the Probe Arm such that the square hole for the Optical Fibre is centred 
 
 Determine the point where the Optical Fibre touches the Slide By raising and lowering the Probe. Raise the Probe by 5μm and set that height as Z=0. Run the intended print and ensure that the Optical Fibre remains clear of the Slide. It is better to leave too much space than too little, and under most circumstances an extra 5μm will not cause the print to fail.
 
-Abort the print when satisfied. Raise the Z Axis to 200-300μm and using a pointed probe or hypodermic needle apply a droplet of standard 3D printer resin as close as possible to the area immediately under the Optical Fibre. Be careful not to move the Probe. Trail the droplet so that it contacts the side of the Optical Fibre, and forms a continuous blob from the Fibre to the Slide. You should be able to move the Probe 200μm in any direction, and still have it surrounded by copious quantities of resin.
+Abort the print when satisfied. Raise the Z Axis to 200-300μm and using a pointed probe or hypodermic needle apply a droplet of standard 3D printer resin as close as possible to the area immediately under the Optical Fibre. Be careful not to move the Probe. It is best to bring the needle alongside the fibre tip rather than try to go under it. Let surface tension do the distribution.
+
+If using a hypodermic syringe, fill the syringe with resin without the needle attached or it will be very slow and will probably foam. Then eject excess air and cap the needle. A 1ml syringe will last several days if stored in the dark and is ample for dozens of prints.
+
+Trail the droplet so that it contacts the side of the Optical Fibre, and forms a continuous blob from the Fibre to the Slide. You should be able to move the Probe 200μm in any direction, and still have it surrounded by copious quantities of resin.
 
 At this point the print can be run. When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this point the resin is not completely cured and is extremely soft.
 
