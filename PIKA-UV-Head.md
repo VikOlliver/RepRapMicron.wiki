@@ -43,9 +43,23 @@ A screw terminal block (D) is used to put a 56 Ohm 5W resistor in series with th
 
 TBC
 <p>
+
 ## Software
 
 The fibre_process.py Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle, and the filter rescales this to microns (which are millimetres as far as GRBL is concerned - it's complicated).
+
+The following parameters are set in Prusaslicer units (multiply by 100 to get microns):
+
+Extrusion speed: 12
+Perimeter speed:
+Movement speed:
+First layer: 0.6
+Extrusion width:
+Nozzle width:
+Subsequent layers: 0.4
+Perimeter overlap: 65%
+Splice overlap: -15%
+Fill before perimeter: True
 
 ## Operation
 
@@ -63,13 +77,15 @@ If using a hypodermic syringe, fill the syringe with resin without the needle at
 
 Trail the droplet so that it contacts the side of the Optical Fibre, and forms a continuous blob from the Fibre to the Slide. You should be able to move the Probe 200μm in any direction, and still have it surrounded by copious quantities of resin.
 
-At this point the print can be run. When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this point the resin is not completely cured and is extremely soft.
+At this point the print can be run.
 
-Undo the magnetic clamps and carefully remove the slide. Place the slide on an absorbent pad under a microscope and gently wash the print with isopropyl alcohol from a hypodermic syringe or fine pipette.
+When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this stage the resin is not completely cured and is extremely soft.
 
-Tilt the slide to remove excess alcohol, and gently wash again. With a fan, gently blow on the alcohol until it has evaporated enough to reveal the outline of the printed object, then repeat the washing process. Completely dry using the fan.
+Undo the magnetic clamps and carefully remove the slide. Place the slide on an absorbent pad under a microscope and gently wash the print with isopropyl alcohol from a hypodermic syringe or fine pipette. Apply the alcohol in drops, from close to the surface. Concentrate on the area known to hold the part.
 
-Use a UV lamp or chamber to completely cure the printed structure.
+Tilt the slide gently to remove excess alcohol, and carefully wash again. By now the printed object should be visible in the microscope. Put several drops of alcohol on it, then immediately expose to UV from a lamp. Repeat the washing process and completely dry using the fan.
+
+Use a UV lamp or chamber to completely cure the printed structure. Note that eSun Standard Resin fluoresces strongly in UV light.
 
 Do not forget to clean the Optical Fibre.
 
@@ -79,7 +95,7 @@ _Pristine fibre optic end (left) and end covered with set resin film (right)_
 
 The end of the fibre optic should be cleaned with isopropyl alcohol and a cotton bud or lint-free cloth after each use. If this is not done, a film of cured resin will eventually build up on the end of the fibre causing prints to take the form of puddles.
 
-If this occurs, scrape the film from the end of the Fibre with an unadorned fingernail, and then clean as usual.
+If this occurs, scrape the film from the end of the Fibre with an unadorned fingernail, and then clean as usual. Remember that an external UV lamp will make solidified resin visible.
 
 # Notes
 
