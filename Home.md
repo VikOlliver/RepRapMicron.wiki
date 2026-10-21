@@ -96,6 +96,10 @@ Other substances may be transferred. They key limitation is that their solvent s
 
 Materials that readily adhere to the resin (which may be partially cured first) such as gold leaf may be added.
 
+# Funding
+
+The RepRapMicron is not funded by any academic institution, or any organization. If you wish to collaborate on any part of the project, open a Github issue and be welcomed. If you wish to contribute financially, Vik's Wworkshop has a [Buy Me A Coffee](https://ko-fi.com/viksworkshop) link. Vik could do with quite a lot of coffee...
+
 # Summary
 
 The current μRepRap 3D printer is intended to provide a platform for further hardware and software development on the micron scale.
