@@ -10,7 +10,7 @@ _0.5mm "Benchy" 3D test model printed with μRepRap, 4μm layer height_
 
 ## PIKA Version
 
-[["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. With a fibre optic probe 9μm resin lines have been cured. This is the current recommended build.
+This is the current recommended build. [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. With a fibre optic probe 9μm resin lines have been cured.
 
 <img width="439" height="439" alt="image" src="https://github.com/user-attachments/assets/f85252d6-99b2-4fa2-a942-6779b82f343e" />
 
