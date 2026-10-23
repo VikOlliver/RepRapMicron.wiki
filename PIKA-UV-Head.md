@@ -49,7 +49,7 @@ A screw terminal block (D) is used to put a 56 Ohm 5W resistor in series with th
 
 The fibre_process.py Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle, and the filter rescales this to microns (which are millimetres as far as GRBL is concerned - it's complicated).
 
-The following parameters are set in Prusaslicer units (multiply by 100 to get microns):
+The following parameters are set in Prusaslicer units (multiply by 10 to get microns):
 
 Extrusion speed: 12
 Perimeter speed:
@@ -64,11 +64,11 @@ Fill before perimeter: True
 
 ## Operation
 
-Take a clean glass microscope slide and cover an area approximately 1/3 the way up the slide with 12mm Kapton<sup>TM</sup> Tape (or one of the clones occasionally referred to as "Krapton Tape"). Take care when laying the tape down that no debris or air bubbles are trapped underneath. Smooth vigorously with a lint-free cloth and IPA. Dry with air blast if available. If desired, affix a ring binder reinforcement ring to the reverse of the slide. This can be helpful in defining an area where microscopic prints may be.
+Take a clean glass microscope slide and cover an area approximately 40mm from on end the slide with 12mm Kapton<sup>TM</sup> Tape (or one of the clones occasionally referred to as "Krapton Tape"). Take care when laying the tape down that no debris or air bubbles are trapped underneath. Smooth vigorously with a lint-free cloth and IPA. Dry with air blast if available. If desired, affix a ring binder reinforcement ring to the reverse of the slide. This can be helpful in defining an area where microscopic prints may be.
 
-Fit the Optic Probe Holder to the Probe Assembly and fit that to the Z Axis. Ignore the Probe Wire, this is not used in the optical configuration. Fit a clean glass slide to the Stage and secure with the magnetic clamps. Run the homing sequence on the controller to reset the X, Y and Z axes.
+Fit the Optic Probe Holder to the Probe Assembly and fit that to the Z Axis. Ignore the Probe Wire, this is not used in the optical configuration. Fit the glass Slide to the Stage and secure with the magnetic clamps. Run the homing sequence on the controller to reset the X, Y and Z axes.
 
-Adjust the Probe Arm such that the square hole for the Optical Fibre is centred over the centre of the Stage. Insert one end of the Optical Fibre into the Holder. Lower the Probe and adjust the height of the Probe Assembly so that the Optical Fibre contacts the Slide perpendicularly - use the microscope side view to confirm.
+Adjust the Probe Arm such that the square hole for the Optical Fibre is centred over the centre of the Stage. Remove any protective end cap and insert one end of the Optical Fibre into the Holder. Lower the Probe and adjust the height of the Probe Assembly so that the Optical Fibre contacts the Slide perpendicularly - use the microscope side view to confirm, with the microscope looking straight along the Slide's surface.
 
 Determine the point where the Optical Fibre touches the Slide By raising and lowering the Probe. Raise the Probe by 5μm and set that height as Z=0. Run the intended print and ensure that the Optical Fibre remains clear of the Slide. It is better to leave too much space than too little, and under most circumstances an extra 5μm will not cause the print to fail.
 
