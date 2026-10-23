@@ -80,6 +80,10 @@ Trail the droplet so that it contacts the side of the Optical Fibre, and forms a
 
 At this point the print can be run.
 
+<img width="457" height="350" alt="image" src="https://github.com/user-attachments/assets/231259b9-7a2a-4566-aff9-c197dc616e13" />
+
+_A 0.5mm "Benchy" benchmark model_
+
 ## Post Processing
 
 When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this stage the resin is not completely cured and is extremely soft.
