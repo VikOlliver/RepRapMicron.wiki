@@ -17,8 +17,8 @@ Optical fabrication techniques are not a primary aim for μRepRap as they do not
 
 However, using UV light patterning to cure resin in situ offers a rapid way to produce structures with members on the order of tens or hundreds of micrometres a side. These would otherwise be tedious to fabricate with dip-pen techniques.
 
+<img width="862" height="460" alt="image" src="https://github.com/user-attachments/assets/652db645-756a-48c4-a080-0aeaf7bc1b6d" />
 
-<img width="1743" height="930" alt="image" src="https://github.com/user-attachments/assets/137c62fe-79b8-4954-a14a-4392ac02eb66" />
 _Real world resin curing results when attempting an overhanging bridge ~200μm tall_
 
 The UV beam will cure resin to a depth of 100μm or so. When printing overhanging detail this is problematic, and a UV absorbing dye such as curcumin may be added. But this can be used as a feature, enabling a considerable volume of structual resin to be cured relatively rapidly.
