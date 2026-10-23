@@ -47,7 +47,7 @@ A screw terminal block (D) is used to put a 56 Ohm 5W resistor in series with th
 
 ## Software
 
-The fibre_process.py Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle, and the filter rescales this to microns (which are millimetres as far as GRBL is concerned - it's complicated).
+The [fibre_process.py](https://github.com/VikOlliver/RepRapMicron/blob/main/UV_head/fibre_process.py) Python filter converts GCODE output by Prusaslicer in "Marlin" mode. As there is no extruder, the filter detects any GCODE movement where the extruder A Axis is being driven forward and uses M7/M9 to turn the Coolant Mist driver on and off appropriately. It also scales the print up by 10x. Prusaslicer needs to run at a scale of 1mm to 10μm as it will not permit the use of a "9mm" nozzle, and the filter rescales this to microns (which are millimetres as far as GRBL is concerned - it's complicated).
 
 The following parameters are set in Prusaslicer units (multiply by 10 to get microns):
 
