@@ -1,13 +1,10 @@
 # UV Print Head
-# UNDER CONSTRUCTION
-
-Current source files are here https://github.com/VikOlliver/RepRapMicron/tree/main/UV_head and pre-built STLs here https://www.printables.com/model/1871410-high-resolution-resin-print-head-for-reprapmicron
 
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right">
 
 ## Overview
 
-An existing method<SUP>[1](##Note1)</SUP> for curing UV resin in situ to make 3D structures can readily be implemented on the μRepRap using commonly available optical fibre leads and UV LED modules.
+An existing method<SUP>[1](##Note1)</SUP> for curing UV resin in situ to make 3D structures can readily be implemented on the μRepRap using commonly available optical fibre leads and UV LED modules. Current source files are here https://github.com/VikOlliver/RepRapMicron/tree/main/UV_head and pre-built STLs here https://www.printables.com/model/1871410-high-resolution-resin-print-head-for-reprapmicron
 
 ## WARNING
 
@@ -41,7 +38,6 @@ The LED Module is held in alignment with the Optical Fibre by an adaptor (C) usi
 
 A screw terminal block (D) is used to put a 56 Ohm 5W resistor in series with the LED module. The resistor is required in this case as the RAMPS 1.4 CNC controller is driving the D9 output pin ("Coolant Mist", GCODE M7) at 12V and the module is rated at 5V. The terminal block is used instead of solder because the 5W resistor gets exceedingly warm.
 
-TBC
 <p>
 
 ## Software
@@ -78,6 +74,8 @@ If using a hypodermic syringe, fill the syringe with resin without the needle at
 Trail the droplet so that it contacts the side of the Optical Fibre, and forms a continuous blob from the Fibre to the Slide. You should be able to move the Probe 200μm in any direction, and still have it surrounded by copious quantities of resin.
 
 At this point the print can be run.
+
+## Post Processing
 
 When complete, raise the Z Axis 200-300μm and manually lift the Probe clear of the resin. At this stage the resin is not completely cured and is extremely soft.
 
