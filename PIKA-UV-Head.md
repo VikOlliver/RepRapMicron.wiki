@@ -17,6 +17,8 @@ Optical fabrication techniques are not a primary aim for μRepRap as they do not
 
 However, using UV light patterning to cure resin in situ offers a rapid way to produce structures with members on the order of tens or hundreds of micrometres a side. These would otherwise be tedious to fabricate with dip-pen techniques.
 
+Another advantage is the tolerance for unevenness or poor levelling of the print bed, as a few tens of microns is quite a lot of leeway for a μRepRap.
+
 <img width="862" height="460" alt="image" src="https://github.com/user-attachments/assets/652db645-756a-48c4-a080-0aeaf7bc1b6d" />
 
 _Real world resin curing results when attempting an overhanging bridge ~200μm tall_
