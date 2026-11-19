@@ -13,13 +13,21 @@ Note that the Flexure Coupling will likely need to be printed with a brim, and s
 
 Three of these completed assemblies are needed, and they are identical. However PIKA and MAUS drivers have a few different parts:
 
-### The Motor Pillar (top right of image below)
+### The Frame Trio and Motor Pillar have fewer confusing holes
 
-On MAUS this has three rows of holes on its Metriccano blocks, and on PIKA 2 rows. The assembly process is exactly the same for either variant.
+Many of the holes relate to development hangovers and most have been removed
+
+### Z Flexure retaining nuts now in nut slots
+
+The Z Flexures can now be bolted on the Frame Trio by conveniently accessible nuts in slots, with M3 screws ranging from 15-20mm long.
 
 ### The Top Nut Bar and Booster
 
 As of PIKA V0.03 these have horn-like hooks that allow the anti-backlash bands to be fitted and removed at any point. On previous versions the Loom Bands are built in during assembly and require dismantling of the Axis Driver to replace. There are minor changes to the Frame Trio to accommodate this.
+
+### The Motor Pillar (top right of image below)
+
+On MAUS this has three rows of holes on its Metriccano blocks, and on PIKA 2 rows. The assembly process is exactly the same for either variant.
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
