@@ -10,7 +10,7 @@ _0.5mm "Benchy" 3D test model printed with μRepRap, 4μm layer height_
 
 ## PIKA Version
 
-This is the current recommended build. [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. With a fibre optic probe 9μm resin lines have been cured.
+This is the current recommended build. [["PIKA" V0.02 hardware|PIKA-Build-Process]] is producing repeatable positioning of approximately 1μm and reliable 10μm or better accuracy in an approximately 8mm cubic volume. Using a fine probe etched with the PIKA mechanism itself, UV resin droplets as small as 4μm have been deposited. With a fibre optic probe 9μm resin lines have been cured. Day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
 
 <img width="439" height="439" alt="image" src="https://github.com/user-attachments/assets/f85252d6-99b2-4fa2-a942-6779b82f343e" />
 
@@ -18,7 +18,7 @@ _PIKA V0.02 Complete Circa May 2026_
 
 ## MAUS Version (Deprecated)
 
-This was devised as a testbed for flexure components, and is only mentioned because it has been thoroughly documented with a bill of materials etc. It was updated to V0.05 to give compatibility with PIKA Axis Drivers, but the full documentation is for the "MAUS C" V0.04 (essentially a debugged V0.03). This achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer) and day-to-day progress is detailed on [the RepRap blog](http://blog.reprap.org).
+This was devised as a testbed for flexure components, and is only mentioned because it has been thoroughly documented with a bill of materials etc. It was updated to V0.05 to give compatibility with PIKA Axis Drivers, but the full documentation is for the "MAUS C" V0.04 (essentially a debugged V0.03). This achieved approximately 5μm positioning best case over a 4mm square, though motion is not linear.  [[Maus-C-Build-Process]] instructions have been created. If you want to download the pre-built STL files [go here to Printables](https://www.printables.com/model/1286343-reprapmicron-micron-accurate-3d-printer).
 
 <br clear=all>
 
@@ -76,11 +76,11 @@ Additionally, an optical fibre may be attached as the probe. This can be used to
 
 # 3-Axis Control
 
-The axes are driven by 400-step NEMA17 stepper motors, but 200-step motors will get quite close to 1μm. The driving hardware and firmware is left to user preference, though existing developments assume interactive control using GCODE on a serial connection. Arduino GRBL is adequate.
+The axes are driven by 400-step NEMA17 stepper motors, but 200-step motors will get quite close to 1μm. The driving hardware and firmware is deliberately left to user preference. If you wish to follow suit, the lead developer assumes interactive control using GCODE on a serial connection, and uses an Arduino Mega2560 with a V1.4 RAMPS stepper controller which runs standard GRBL. At time of writing this pair of boards is selling for US$20 on Amazon. It's an older controller, sir, but it checks out.
 
 # Probe Print Head
 
-The probe is used as a Z touch sensor, engraving tool, and deposition head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently robust to use subtractively on resist-covered surfaces such as Sharpie marker on a glass slide.
+The probe is used as a Z touch sensor, engraving tool, and construction head. A robust probe for initial testing can be made from a 0.5mm hypodermic needle or 0.25mm accupuncture needle. These are sufficiently tough to use subtractively on resist-covered surfaces such as Sharpie/Vivid permanent marker on a glass slide.
 
 For fine deposition an electrochemically etched wire point is recommended. Instructions for fabrication with minimal equipment are in the Probe documentation. The PIKA is capable of etching its own probes.
 
