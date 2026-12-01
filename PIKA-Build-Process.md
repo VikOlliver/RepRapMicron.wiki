@@ -9,7 +9,7 @@ PIKA (Printable In-place Kinematic Assembly) is a µRepRap with the majority of 
 
 # TL;DR
 
-Start [[here|PIKA-XY-Flexure-Table-Construction]].
+Start building [[here|PIKA-XY-Flexure-Table-Construction]], YouTube videos [here](https://youtu.be/JwNy73c8Wak).
 
 # Constructing A PIKA
 
