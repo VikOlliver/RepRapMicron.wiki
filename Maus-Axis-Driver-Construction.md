@@ -1,13 +1,13 @@
 ## V0.05 Axis Driver
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right" />
 
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> and <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/model/1577934). Ensure that you pick the MAUS or PIKA variant as appropriate. Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA filament is adequate.
-
-PIKA Has its own version of the Axis Driver in development [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly is similar and performance is identical to the MAUS version, except that both NEMA14 and NEMA17 stepper motors are supported.
-
-The earlier V0.04 Axis Driver Instructions still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
+The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> or <i>pika_axis_driver.stl</i>,and a <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/@Vik/collections/1321008). Ensure that you pick the MAUS or PIKA variant as appropriate. Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA or PLA+ filament is adequate.
 
 If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
+
+PIKA Axis Driver development continues [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly is similar and performance is extremely similar to the MAUS version, except that both NEMA14 and NEMA17 stepper motors are supported and the bands are fitted differently ([pre-built STLs](https://www.printables.com/model/1894754-pika-v003-axis-driver) and [assembly video](https://youtu.be/CjuYhQDyJkw) available).
+
+The earlier deprecated V0.04 Axis Driver's Instructions are still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
 Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Ideally the NEMA17 should have 400 steps/rev. 200 steps/rev will give adequate horizontal spacing but will not allow as much flexibility in creating the desired thickness of a resin layer.
 
@@ -27,7 +27,7 @@ As of PIKA V0.03 these have horn-like hooks that allow the anti-backlash bands t
 
 ### The Motor Pillar (top right of image below)
 
-On MAUS this has three rows of holes on its Metriccano blocks, and on PIKA 2 rows. The assembly process is exactly the same for either variant.
+On MAUS this has three rows of holes on its Metriccano blocks, and on PIKA 2 rows with many unused holes blocked. The assembly process is exactly the same for either variant.
 
 <br clear="all">
 <img width="652" height="479" alt="image" src="https://github.com/user-attachments/assets/62d06aa7-cdba-4c17-b433-8510a8fd5271" />
