@@ -1,7 +1,9 @@
-## V0.05 Axis Driver
+## RepRapMicron Axis Driver
 <img src="https://github.com/user-attachments/assets/59e6d080-767b-4553-bd26-09339e65fa82" width="100" alt="μRepRap Logo" align="right" />
 
-The 3D printed parts for a V0.05 Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> or <i>pika_axis_driver.stl</i>,and a <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/@Vik/collections/1321008). Ensure that you pick the MAUS or PIKA variant as appropriate. Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA or PLA+ filament is adequate.
+You most likely want to build a PIKA. This document tries to cover both MAUS and PIKA variants and will have to do until a PIKA-only set of documentation can be prepared.
+
+The 3D printed parts for an Axis Driver are on two 3D print sheets. The required files are <i>maus_parallelogram_axis_driver.stl</i> or <i>pika_axis_driver.stl</i>,and a <i>flexure_coupling.stl</i> which are built from the RepRapMicron Github repository or can be downloaded as printable STLs [here](https://www.printables.com/@Vik/collections/1321008). Ensure that you pick the MAUS or PIKA variant as appropriate. Parts are printed with 2 or 3 shell layers, and 5 top and bottom layers. The latter ensures that all horizontal flexures are printed with fully solid infill. Plain PLA or PLA+ filament is adequate.
 
 If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
 
