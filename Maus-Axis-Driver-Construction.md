@@ -7,21 +7,23 @@ The 3D printed parts for an Axis Driver are on two 3D print sheets. The required
 
 If there should be any dangling pieces of filament on the Axis Driver flexures, do not attempt to remove them. They should not affect the operation of the flexure and removal may inflict damage.
 
-PIKA Axis Driver development continues [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly is similar and performance is extremely similar to the MAUS version, except that both NEMA14 and NEMA17 stepper motors are supported and the bands are fitted differently ([pre-built STLs](https://www.printables.com/model/1894754-pika-v003-axis-driver) and [assembly video](https://youtu.be/CjuYhQDyJkw) available).
+PIKA Axis Driver development continues [[here|https://github.com/VikOlliver/RepRapMicron/blob/main/pika/pika_axis_driver.scad]]. Assembly is similar and performance is extremely similar to the MAUS version, except that both NEMA14 and NEMA17 stepper motors are supported and the bands are fitted differently ([PIKA pre-built STLs](https://www.printables.com/model/1894754-pika-v003-axis-driver) and an [assembly video](https://youtu.be/CjuYhQDyJkw) available).
 
 The earlier deprecated V0.04 Axis Driver's Instructions are still [available on the wiki](https://github.com/VikOlliver/RepRapMicron/wiki/MAUS-V0.04-Axis-Driver-Construction-(Deprecated)).
 
 Note that the Flexure Coupling will likely need to be printed with a brim, and so is kept separate. The mechanism's essentials are spacers and mounting for a NEMA17 stepper, a coupling, a supported drive screw, an endstop, and a frame containing a pantograph-like flexure mechanism. Ideally the NEMA17 should have 400 steps/rev. 200 steps/rev will give adequate horizontal spacing but will not allow as much flexibility in creating the desired thickness of a resin layer.
 
-Three of these completed assemblies are needed, and they are identical. However PIKA and MAUS drivers have a few different parts:
+## Key PIKA/MAUS Differences
+
+Three of these completed assemblies are needed for whichever build. However PIKA and MAUS drivers have a few different parts:
 
 ### The Frame Trio and Motor Pillar have fewer confusing holes
 
-Many of the holes relate to development hangovers and most have been removed
+Many of the holes relate to development hangovers and most have been removed on PIKA
 
 ### Z Flexure retaining nuts now in nut slots
 
-The Z Flexures can now be bolted on the Frame Trio by conveniently accessible nuts in slots, with M3 screws ranging from 15-20mm long.
+The PIKA Z Flexures can now be bolted on the Frame Trio by conveniently accessible nuts in slots, with M3 screws ranging from 15-20mm long.
 
 ### The Top Nut Bar and Booster
 
