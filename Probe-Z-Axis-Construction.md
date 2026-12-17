@@ -59,7 +59,7 @@ Carefully remove the central nut from the driving end of the Axis Driver. It wou
 
 _Inserting Probe Beam into Probe Shuttle along with two washers_
 
-Hold two M3 7mm x 0.6mm washers on the end of the Probe Beam as shown - up to 10mm diameter is fine. They should rest in partially circular depressions, one each side the Beam. Slide this into the Beam Shuttle (pinching the Shuttle slightly will help hold them in place) using the depressions to help guide the washers into place. Ensure you have the Shuttle in the correct orientation as per image above.
+Hold two M3 7mm x 0.6mm washers on the end of the Probe Beam as shown - up to 10mm diameter is fine. They should rest in partially circular depressions, one each side the Beam. Tip: Stick them in place with petroleum jelly if they keep falling out. Slide the washered end into the Beam Shuttle (pinching the Shuttle slightly will help hold them in place) using the depressions to help guide the washers into place. Ensure you have the Shuttle in the correct orientation as per image above.
 
 <img width="425" height="483" alt="image" src="https://github.com/user-attachments/assets/ebf1470b-8f3d-4b25-a5d7-74ca01f92c44" />
 
